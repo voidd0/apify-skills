@@ -141,6 +141,30 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `salaryMin`, `salaryMax`, `salaryCurrency`, `sourceName`, `publishedAt`, `url`
 
+## Jobs.ch & Jobup.ch Scraper: Swiss Jobs
+
+- Actor ID: `v0iddo/jobs-ch-scraper`
+- Store page: https://apify.com/v0iddo/jobs-ch-scraper
+- Price: $0.90 per 1,000 results, nothing per run
+
+Scrape Swiss job postings from jobs.ch and jobup.ch: title, company, address, canton, workload percent, employment type, position, posting dates, weekly hours, industry, category, skills, benefits, the employer's website and the description.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "data analyst"
+  ],
+  "location": "Zürich",
+  "site": "jobs.ch",
+  "includeDetails": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `place`, `canton`, `workload`, `employmentType`, `position`, `postedAt`, `weeklyHours`, `industry`, `site`, `url`
+
 ## Instahyre Jobs Scraper: India Jobs, Skills
 
 - Actor ID: `v0iddo/instahyre-jobs-scraper`
@@ -166,66 +190,19 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `skills`, `companyEmployees`, `postedDate`, `url`
 
-## Jobs.ch & Jobup.ch Scraper: Swiss Jobs
-
-- Actor ID: `v0iddo/jobs-ch-scraper`
-- Store page: https://apify.com/v0iddo/jobs-ch-scraper
-- Price: $0.90 per 1,000 results, nothing per run
-
-Scrape Swiss job postings from jobs.ch and jobup.ch: title, company, address, canton, workload percent, employment type, position, posting dates, weekly hours, industry, category, skills, benefits, the employer's website and the description.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "data analyst"
-  ],
-  "location": "Zürich",
-  "site": "jobs.ch",
-  "includeDetails": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `place`, `canton`, `workload`, `employmentType`, `position`, `postedAt`, `weeklyHours`, `industry`, `site`, `url`
-
-## Rozee.pk Jobs Scraper
-
-- Actor ID: `v0iddo/rozeepk-jobs-scraper`
-- Store page: https://apify.com/v0iddo/rozeepk-jobs-scraper
-- Price: $0.79 per 1,000 results, nothing per run
-
-Scrape job listings from Rozee.pk by keyword and optional city.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "developer"
-  ],
-  "city": "",
-  "maxPages": 1,
-  "maxItems": 20
-}
-```
-
-Output fields: `jobId`, `title`, `company`, `city`, `jobType`, `experience`, `salaryMin`, `salaryMax`, `currency`, `skills`, `postedDate`, `applyBy`, `url`
-
 ## Reed Jobs Scraper: UK Jobs and Salaries
 
 - Actor ID: `v0iddo/reed-jobs-scraper`
 - Store page: https://apify.com/v0iddo/reed-jobs-scraper
 - Price: $0.45 per 1,000 results, nothing per run
 
-Scrape UK job postings from reed.co.uk: title, company, agency or employer, place, county, region, postcode, salary range with the period, job type, full or part time, remote or hybrid, posting and expiry dates, sector, skills and the description.
+Reed jobs scraper for UK job postings from reed.co.uk: title, company, agency or employer, place, county, region, postcode, salary range and period, job type, full or part time, remote or hybrid, posting and expiry dates, sector, skills and the description.
 
 Example input:
 
 ```json
 {
-  "keywords": [
+  "searchTerms": [
     "data analyst"
   ],
   "location": "London",
@@ -236,11 +213,35 @@ Example input:
 
 Output fields: `title`, `company`, `advertiser`, `location`, `salaryText`, `salaryMin`, `salaryMax`, `salaryPeriod`, `salaryCurrency`, `jobType`, `workingOption`, `postedAt`, `expiresAt`, `url`
 
+## Workday Jobs Scraper: Salary, Dates, Remote
+
+- Actor ID: `v0iddo/workday-jobs-scraper`
+- Store page: https://apify.com/v0iddo/workday-jobs-scraper
+- Price: $0.90 per 1,000 results, nothing per run
+
+Collect every open job from any Workday careers site (myworkdayjobs.com): title, location, country, remote or on site, employment type, real posting date, pay range where the posting states it, and the description as plain text.
+
+Example input:
+
+```json
+{
+  "companies": [
+    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+    "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site"
+  ],
+  "includeDescription": true,
+  "maxItems": 50,
+  "maxJobsPerCompany": 25
+}
+```
+
+Output fields: `ats`, `company`, `title`, `location`, `country`, `remote`, `workplaceType`, `employmentType`, `postedAt`, `salaryMin`, `salaryMax`, `salaryCurrency`, `url`
+
 ## ATS Jobs Scraper: Greenhouse, Lever, Workday, Ashby
 
 - Actor ID: `v0iddo/ats-jobs-scraper`
 - Store page: https://apify.com/v0iddo/ats-jobs-scraper
-- Price: $0.84 per 1,000 results, nothing per run
+- Price: $1.53 per 1,000 results, nothing per run
 
 Collect public job postings from Greenhouse, Lever, Workday, Workable, Ashby, Recruitee, Personio and BambooHR with one consistent schema.
 
@@ -285,6 +286,51 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `salaryMinLakhs`, `salaryMaxLakhs`, `skills`, `companyRating`, `postedAt`, `url`
+
+## We Work Remotely Jobs Scraper
+
+- Actor ID: `v0iddo/weworkremotely-jobs-scraper`
+- Store page: https://apify.com/v0iddo/weworkremotely-jobs-scraper
+- Price: $0.85 per 1,000 results, nothing per run
+
+WeWorkRemotely jobs scraper for remote job listings from weworkremotely.com by category or keyword.
+
+Example input:
+
+```json
+{
+  "categoryUrls": [
+    "https://weworkremotely.com/categories/remote-devops-sysadmin-jobs",
+    "https://weworkremotely.com/categories/remote-customer-support-jobs"
+  ],
+  "maxItems": 20
+}
+```
+
+Output fields: `jobId`, `title`, `company`, `category`, `jobType`, `region`, `salary`, `postedDate`, `url`
+
+## Rozee.pk Jobs Scraper
+
+- Actor ID: `v0iddo/rozeepk-jobs-scraper`
+- Store page: https://apify.com/v0iddo/rozeepk-jobs-scraper
+- Price: $0.79 per 1,000 results, nothing per run
+
+Scrape job listings from Rozee.pk by keyword and optional city.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "developer"
+  ],
+  "city": "",
+  "maxPages": 1,
+  "maxItems": 20
+}
+```
+
+Output fields: `jobId`, `title`, `company`, `city`, `jobType`, `experience`, `salaryMin`, `salaryMax`, `currency`, `skills`, `postedDate`, `applyBy`, `url`
 
 ## Pracuj.pl Scraper: Poland Jobs, Salaries, Contract Type
 
@@ -515,30 +561,6 @@ Example input:
 
 Output fields: `jobTitle`, `location`, `listingsOnSite`, `salariesUsed`, `salaryMin`, `salaryMedian`, `salaryMax`, `salarySharePercent`, `directEmployerPercent`, `searchUrl`
 
-## Workday Jobs Scraper: Salary, Dates, Remote
-
-- Actor ID: `v0iddo/workday-jobs-scraper`
-- Store page: https://apify.com/v0iddo/workday-jobs-scraper
-- Price: $0.90 per 1,000 results, nothing per run
-
-Collect every open job from any Workday careers site (myworkdayjobs.com): title, location, country, remote or on site, employment type, real posting date, pay range where the posting states it, and the description as plain text.
-
-Example input:
-
-```json
-{
-  "companies": [
-    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
-    "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site"
-  ],
-  "includeDescription": true,
-  "maxItems": 50,
-  "maxJobsPerCompany": 25
-}
-```
-
-Output fields: `ats`, `company`, `title`, `location`, `country`, `remote`, `workplaceType`, `employmentType`, `postedAt`, `salaryMin`, `salaryMax`, `salaryCurrency`, `url`
-
 ## Computrabajo Job Alerts: New Jobs to Slack or Webhook
 
 - Actor ID: `v0iddo/computrabajo-job-alerts`
@@ -614,28 +636,6 @@ Example input:
 
 Output fields: `changeType`, `title`, `company`, `location`, `salaryText`, `workModes`, `changedFields`, `firstSeenAt`, `url`
 
-## Freelancer.com Jobs and Projects Scraper
-
-- Actor ID: `v0iddo/freelancer-jobs-projects-scraper`
-- Store page: https://apify.com/v0iddo/freelancer-jobs-projects-scraper
-- Price: $0.09 per 1,000 results, nothing per run
-
-Scrape Freelancer.com job listings by skill: project title, description, average bid and whether it is hourly, bid count, required skills, payment verification status, and project URL.
-
-Example input:
-
-```json
-{
-  "skills": [
-    "python"
-  ],
-  "maxPages": 1,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `description`, `avgBid`, `hourly`, `currency`, `bidCount`, `skills`, `paymentVerified`, `daysLeft`, `url`
-
 ## No Fluff Jobs Scraper: Polish IT Jobs and Salaries
 
 - Actor ID: `v0iddo/nofluffjobs`
@@ -658,24 +658,24 @@ Example input:
 
 Output fields: `title`, `companyName`, `category`, `seniority`, `workMode`, `city`, `skills`, `salaryFrom`, `salaryTo`, `currency`, `salaryInterval`, `salaryType`, `contractType`, `postedAt`, `url`
 
-## We Work Remotely Jobs Scraper
+## Freelancer.com Jobs and Projects Scraper
 
-- Actor ID: `v0iddo/weworkremotely-jobs-scraper`
-- Store page: https://apify.com/v0iddo/weworkremotely-jobs-scraper
-- Price: $0.85 per 1,000 results, nothing per run
+- Actor ID: `v0iddo/freelancer-jobs-projects-scraper`
+- Store page: https://apify.com/v0iddo/freelancer-jobs-projects-scraper
+- Price: $0.09 per 1,000 results, nothing per run
 
-WeWorkRemotely jobs scraper for remote job listings from weworkremotely.com by category or keyword.
+Scrape Freelancer.com job listings by skill: project title, description, average bid and whether it is hourly, bid count, required skills, payment verification status, and project URL.
 
 Example input:
 
 ```json
 {
-  "categoryUrls": [
-    "https://weworkremotely.com/categories/remote-devops-sysadmin-jobs",
-    "https://weworkremotely.com/categories/remote-customer-support-jobs"
+  "skills": [
+    "python"
   ],
+  "maxPages": 1,
   "maxItems": 20
 }
 ```
 
-Output fields: `jobId`, `title`, `company`, `category`, `jobType`, `region`, `salary`, `postedDate`, `url`
+Output fields: `title`, `description`, `avgBid`, `hourly`, `currency`, `bidCount`, `skills`, `paymentVerified`, `daysLeft`, `url`

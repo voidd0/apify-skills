@@ -76,28 +76,6 @@ Example input:
 
 Output fields: `symbol`, `name`, `quoteType`, `price`, `currency`, `changePercent`, `dayLow`, `dayHigh`, `volume`, `marketCap`, `trailingPE`, `fiftyTwoWeekLow`, `fiftyTwoWeekHigh`, `regularMarketTime`, `url`
 
-## Currency Exchange Rates (ECB)
-
-- Actor ID: `v0iddo/currency-exchange-rates`
-- Store page: https://apify.com/v0iddo/currency-exchange-rates
-- Price: $3.40 per 1,000 results, nothing per run
-
-Latest and historical euro foreign exchange reference rates from the European Central Bank, with conversion between any two of its currencies.
-
-Example input:
-
-```json
-{
-  "op": "convert",
-  "amount": "100",
-  "from": "EUR",
-  "to": "USD",
-  "date": "2026-01-02"
-}
-```
-
-Output fields: `index`, `amount`, `from`, `to`, `rate`, `result`, `date_used`, `source`
-
 ## CoinGecko Tokens Scraper: Token List by Category
 
 - Actor ID: `v0iddo/coingecko-tokens-by-category`
@@ -119,3 +97,25 @@ Example input:
 ```
 
 Output fields: `category`, `coin_id`, `symbol`, `name`, `price_usd`, `market_cap_usd`, `rank`, `volume_24h_usd`, `change_pct_24h`, `circulating_supply`, `all_time_high_usd`, `logo_url`
+
+## Currency Exchange Rates (ECB)
+
+- Actor ID: `v0iddo/currency-exchange-rates`
+- Store page: https://apify.com/v0iddo/currency-exchange-rates
+- Price: $3.40 per 1,000 results, nothing per run
+
+Latest and historical euro foreign exchange reference rates from the European Central Bank, with conversion between any two of its currencies.
+
+Example input:
+
+```json
+{
+  "op": "convert",
+  "amount": "100",
+  "from": "EUR",
+  "to": "USD",
+  "date": "2026-01-02"
+}
+```
+
+Output fields: `index`, `amount`, `from`, `to`, `rate`, `result`, `date_used`, `source`

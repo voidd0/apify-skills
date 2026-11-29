@@ -28,7 +28,7 @@ Output fields: `plugin_id`, `name`, `xml_id`, `link`, `description`, `vendor_nam
 
 - Actor ID: `v0iddo/google-play-scraper`
 - Store page: https://apify.com/v0iddo/google-play-scraper
-- Price: $1.50 per 1,000 results, nothing per run
+- Price: $0.75 per 1,000 results, nothing per run
 
 Google Play scraper for app details: title, developer, rating, ratings count, installs, price, genre, content rating, last update, version and icon for any list of package names or Play Store links.
 
@@ -94,7 +94,7 @@ Output fields: `snapshotAt`, `country`, `appId`, `appName`, `artistId`, `develop
 
 - Actor ID: `v0iddo/app-store-app-metadata`
 - Store page: https://apify.com/v0iddo/app-store-app-metadata
-- Price: $0.50 per 1,000 results, nothing per run
+- Price: $0.41 per 1,000 results, nothing per run
 
 Snapshot Apple App Store app metadata via the public iTunes Lookup API.
 
