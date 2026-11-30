@@ -28,7 +28,7 @@ Output fields: `plugin_id`, `name`, `xml_id`, `link`, `description`, `vendor_nam
 
 - Actor ID: `v0iddo/google-play-scraper`
 - Store page: https://apify.com/v0iddo/google-play-scraper
-- Price: $0.75 per 1,000 results, nothing per run
+- Price: $0.38 per 1,000 results, nothing per run
 
 Google Play scraper for app details: title, developer, rating, ratings count, installs, price, genre, content rating, last update, version and icon for any list of package names or Play Store links.
 
