@@ -2,28 +2,6 @@
 
 Every Actor below is public on the Apify Store. The example input is the one on its Store page, run every day by Apify's own test; output fields are the Actor's overview columns.
 
-## SEC 13D/13G Beneficial Ownership Filings Scraper
-
-- Actor ID: `v0iddo/sec-13d-13g-beneficial-ownership`
-- Store page: https://apify.com/v0iddo/sec-13d-13g-beneficial-ownership
-- Price: $4.89 per 1,000 results, nothing per run
-
-Scrape SEC EDGAR 13D and 13G beneficial ownership filings by company CIK.
-
-Example input:
-
-```json
-{
-  "cik": [
-    "0000320193",
-    "0001318605",
-    "0001067983"
-  ]
-}
-```
-
-Output fields: `cik`, `company_name`, `accession_number`, `form`, `filing_date`, `report_date`, `primary_document`, `primary_doc_description`
-
 ## SEC 8-K Scraper: Material Events by Ticker
 
 - Actor ID: `v0iddo/sec-8k-material-events-tracker`
@@ -45,6 +23,61 @@ Example input:
 
 Output fields: `ticker`, `companyCik`, `companyName`, `filingDate`, `reportDate`, `accessionNumber`, `items`, `itemSummaries`, `primaryDocument`, `filingUrl`, `indexUrl`
 
+## NIH RePORTER Scraper: Research Grants by Query
+
+- Actor ID: `v0iddo/nih-reporter-grants`
+- Store page: https://apify.com/v0iddo/nih-reporter-grants
+- Price: $3.00 per 1,000 results, nothing per run
+
+Pull recent NIH research grants from RePORTER.
+
+Example input:
+
+```json
+{
+  "sinceProjectStartDays": 90,
+  "maxResults": 20
+}
+```
+
+Output fields: `applId`, `projectNum`, `projectTitle`, `fiscalYear`, `activityCode`, `awardType`, `awardAmount`, `isActive`, `projectStartDate`, `projectEndDate`, `organizationName`, `organizationCity`
+
+## openFDA Drug Recalls Scraper: Enforcement Reports
+
+- Actor ID: `v0iddo/openfda-drug-recalls`
+- Store page: https://apify.com/v0iddo/openfda-drug-recalls
+- Price: $5.00 per 1,000 results, nothing per run
+
+Pull recent FDA drug recall actions.
+
+Example input:
+
+```json
+{
+  "maxResults": 20
+}
+```
+
+Output fields: `recallNumber`, `eventId`, `status`, `classification`, `productType`, `recallingFirm`, `firmAddress`, `productDescription`, `productQuantity`, `reasonForRecall`, `voluntaryMandated`, `initialFirmNotification`
+
+## USAspending Awards Scraper: Federal Contracts and Grants
+
+- Actor ID: `v0iddo/usaspending-federal-awards`
+- Store page: https://apify.com/v0iddo/usaspending-federal-awards
+- Price: $1.61 per 1,000 results, nothing per run
+
+Pull recent federal contract and grant awards from USAspending.gov.
+
+Example input:
+
+```json
+{
+  "maxResults": 20
+}
+```
+
+Output fields: `awardId`, `internalId`, `detailUrl`, `recipientName`, `recipientUei`, `awardAmount`, `description`, `awardingAgency`, `awardingSubAgency`, `actionDate`, `startDate`, `endDate`
+
 ## Federal Register Scraper: Rules, Proposed Rules, Notices
 
 - Actor ID: `v0iddo/federal-register-tracker`
@@ -62,6 +95,26 @@ Example input:
 ```
 
 Output fields: `snapshotAt`, `documentNumber`, `title`, `type`, `subtype`, `action`, `abstract`, `publicationDate`, `signingDate`, `effectiveOn`, `commentsCloseOn`, `agencies`
+
+## SEC 13F Scraper: Institutional Holdings by Filer
+
+- Actor ID: `v0iddo/sec-13f-institutional-holdings`
+- Store page: https://apify.com/v0iddo/sec-13f-institutional-holdings
+- Price: $0.34 per 1,000 results, nothing per run
+
+Pull SEC Form 13F quarterly holdings for any institutional manager by CIK.
+
+Example input:
+
+```json
+{
+  "filerCiks": [
+    "1067983"
+  ]
+}
+```
+
+Output fields: `filerCik`, `filerName`, `filingManager`, `form`, `accessionNumber`, `filingDate`, `periodOfReport`, `isAmendment`, `nameOfIssuer`, `titleOfClass`, `cusip`, `valueUsd`
 
 ## Insider Trades Scraper: SEC EDGAR Form 4 by Ticker
 
@@ -106,77 +159,24 @@ Example input:
 
 Output fields: `snapshotAt`, `filing_id`, `date_received`, `submission_type`, `filer_name`, `proceeding`, `allProceedings`, `document_filename`, `document_url`, `city`, `state`, `text_snippet`
 
-## USAspending Awards Scraper: Federal Contracts and Grants
+## SEC 13D/13G Beneficial Ownership Filings Scraper
 
-- Actor ID: `v0iddo/usaspending-federal-awards`
-- Store page: https://apify.com/v0iddo/usaspending-federal-awards
-- Price: $1.61 per 1,000 results, nothing per run
+- Actor ID: `v0iddo/sec-13d-13g-beneficial-ownership`
+- Store page: https://apify.com/v0iddo/sec-13d-13g-beneficial-ownership
+- Price: $4.89 per 1,000 results, nothing per run
 
-Pull recent federal contract and grant awards from USAspending.gov.
-
-Example input:
-
-```json
-{
-  "maxResults": 20
-}
-```
-
-Output fields: `awardId`, `internalId`, `detailUrl`, `recipientName`, `recipientUei`, `awardAmount`, `description`, `awardingAgency`, `awardingSubAgency`, `actionDate`, `startDate`, `endDate`
-
-## SEC 13F Scraper: Institutional Holdings by Filer
-
-- Actor ID: `v0iddo/sec-13f-institutional-holdings`
-- Store page: https://apify.com/v0iddo/sec-13f-institutional-holdings
-- Price: $0.34 per 1,000 results, nothing per run
-
-Pull SEC Form 13F quarterly holdings for any institutional manager by CIK.
+Scrape SEC EDGAR 13D and 13G beneficial ownership filings by company CIK.
 
 Example input:
 
 ```json
 {
-  "filerCiks": [
-    "1067983"
+  "cik": [
+    "0000320193",
+    "0001318605",
+    "0001067983"
   ]
 }
 ```
 
-Output fields: `filerCik`, `filerName`, `filingManager`, `form`, `accessionNumber`, `filingDate`, `periodOfReport`, `isAmendment`, `nameOfIssuer`, `titleOfClass`, `cusip`, `valueUsd`
-
-## NIH RePORTER Scraper: Research Grants by Query
-
-- Actor ID: `v0iddo/nih-reporter-grants`
-- Store page: https://apify.com/v0iddo/nih-reporter-grants
-- Price: $3.00 per 1,000 results, nothing per run
-
-Pull recent NIH research grants from RePORTER.
-
-Example input:
-
-```json
-{
-  "sinceProjectStartDays": 90,
-  "maxResults": 20
-}
-```
-
-Output fields: `applId`, `projectNum`, `projectTitle`, `fiscalYear`, `activityCode`, `awardType`, `awardAmount`, `isActive`, `projectStartDate`, `projectEndDate`, `organizationName`, `organizationCity`
-
-## openFDA Drug Recalls Scraper: Enforcement Reports
-
-- Actor ID: `v0iddo/openfda-drug-recalls`
-- Store page: https://apify.com/v0iddo/openfda-drug-recalls
-- Price: $5.00 per 1,000 results, nothing per run
-
-Pull recent FDA drug recall actions.
-
-Example input:
-
-```json
-{
-  "maxResults": 20
-}
-```
-
-Output fields: `recallNumber`, `eventId`, `status`, `classification`, `productType`, `recallingFirm`, `firmAddress`, `productDescription`, `productQuantity`, `reasonForRecall`, `voluntaryMandated`, `initialFirmNotification`
+Output fields: `cik`, `company_name`, `accession_number`, `form`, `filing_date`, `report_date`, `primary_document`, `primary_doc_description`

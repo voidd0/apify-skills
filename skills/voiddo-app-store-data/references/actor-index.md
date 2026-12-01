@@ -24,31 +24,6 @@ Example input:
 
 Output fields: `plugin_id`, `name`, `xml_id`, `link`, `description`, `vendor_name`, `rating`, `rating_votes`, `downloads`, `preview`, `family`
 
-## Google Play App Details Scraper: Installs, Ratings
-
-- Actor ID: `v0iddo/google-play-scraper`
-- Store page: https://apify.com/v0iddo/google-play-scraper
-- Price: $0.38 per 1,000 results, nothing per run
-
-Google Play scraper for app details: title, developer, rating, ratings count, installs, price, genre, content rating, last update, version and icon for any list of package names or Play Store links.
-
-Example input:
-
-```json
-{
-  "apps": [
-    "com.whatsapp",
-    "com.spotify.music",
-    "com.duolingo",
-    "com.budget.tracker_app",
-    "com.google.android.apps.maps"
-  ],
-  "maxItems": 20
-}
-```
-
-Output fields: `appId`, `title`, `developer`, `rating`, `ratingsCount`, `installs`, `price`, `free`, `genre`, `contentRating`, `updated`, `version`, `url`, `icon`
-
 ## App Store Reviews Scraper: Ratings and Reviews by Country
 
 - Actor ID: `v0iddo/app-store-reviews-tracker`
@@ -69,6 +44,31 @@ Example input:
 ```
 
 Output fields: `appName`, `country`, `rating`, `title`, `body`, `date`, `storefrontRating`, `storefrontRatingCount`, `stars5`, `stars1`, `url`
+
+## Google Play App Details Scraper: Installs, Ratings
+
+- Actor ID: `v0iddo/google-play-scraper`
+- Store page: https://apify.com/v0iddo/google-play-scraper
+- Price: $0.19 per 1,000 results, nothing per run
+
+Google Play scraper for app details: title, developer, rating, ratings count, installs, price, genre, content rating, last update, version and icon for any list of package names or Play Store links.
+
+Example input:
+
+```json
+{
+  "apps": [
+    "com.whatsapp",
+    "com.spotify.music",
+    "com.duolingo",
+    "com.budget.tracker_app",
+    "com.google.android.apps.maps"
+  ],
+  "maxItems": 20
+}
+```
+
+Output fields: `appId`, `title`, `developer`, `rating`, `ratingsCount`, `installs`, `price`, `free`, `genre`, `contentRating`, `updated`, `version`, `url`, `icon`
 
 ## App Store Developer Scraper: All Apps by Developer
 
@@ -136,26 +136,6 @@ Example input:
 
 Output fields: `rank`, `trackName`, `artistName`, `price`, `currency`, `rating`, `ratingCount`, `chart`, `country`, `appUrl`, `chartUpdatedAt`, `snapshotAt`
 
-## Chrome Web Store Scraper: Extension Details and Ratings
-
-- Actor ID: `v0iddo/chrome-webstore-extensions`
-- Store page: https://apify.com/v0iddo/chrome-webstore-extensions
-- Price: $0.50 per 1,000 results, nothing per run
-
-Snapshot Chrome Web Store extension metadata via the public listing page.
-
-Example input:
-
-```json
-{
-  "extensionIds": [
-    "bfbmjmiodbnnpllbbbfblcplfjjepjdn"
-  ]
-}
-```
-
-Output fields: `extensionId`, `snapshotAt`, `name`, `description`, `ratingValue`, `ratingCount`, `developerName`, `imageUrl`, `userCount`, `version`, `updatedAt`, `storeUrl`
-
 ## Android App Metadata Scraper: Google Play Details, Ratings
 
 - Actor ID: `v0iddo/google-play-app-metadata`
@@ -176,6 +156,26 @@ Example input:
 ```
 
 Output fields: `snapshotAt`, `packageName`, `country`, `language`, `name`, `description`, `applicationCategory`, `operatingSystem`, `contentRating`, `developerName`, `developerUrl`, `imageUrl`
+
+## Chrome Web Store Scraper: Extension Details and Ratings
+
+- Actor ID: `v0iddo/chrome-webstore-extensions`
+- Store page: https://apify.com/v0iddo/chrome-webstore-extensions
+- Price: $0.50 per 1,000 results, nothing per run
+
+Snapshot Chrome Web Store extension metadata via the public listing page.
+
+Example input:
+
+```json
+{
+  "extensionIds": [
+    "bfbmjmiodbnnpllbbbfblcplfjjepjdn"
+  ]
+}
+```
+
+Output fields: `extensionId`, `snapshotAt`, `name`, `description`, `ratingValue`, `ratingCount`, `developerName`, `imageUrl`, `userCount`, `version`, `updatedAt`, `storeUrl`
 
 ## Steam Game Reviews Scraper
 

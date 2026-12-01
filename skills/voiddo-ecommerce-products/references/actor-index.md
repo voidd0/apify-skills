@@ -72,6 +72,28 @@ Example input:
 
 Output fields: `rank`, `asin`, `title`, `price`, `rating`, `ratingsCount`, `category`, `listType`, `image`, `url`
 
+## Alibaba Scraper: Prices, MOQ, Suppliers, Trade Assurance
+
+- Actor ID: `v0iddo/alibaba-scraper`
+- Store page: https://apify.com/v0iddo/alibaba-scraper
+- Price: $0.75 per 1,000 results, nothing per run
+
+Alibaba scraper for Alibaba.com product offers by keyword: price range, minimum order, image and link, and the supplier's name, country, years on Alibaba, rating, reviews and Trade Assurance.
+
+Example input:
+
+```json
+{
+  "searchTerms": [
+    "led strip lights"
+  ],
+  "maxPages": 1,
+  "maxItems": 20
+}
+```
+
+Output fields: `productId`, `image`, `title`, `priceMin`, `priceMax`, `currency`, `minOrder`, `minOrderUnit`, `sold`, `supplierName`, `supplierCountry`, `verifiedSupplier`, `tradeAssurance`, `supplierReviews`, `url`
+
 ## TikTok Shop Scraper: Products, Prices, Units Sold, Shops
 
 - Actor ID: `v0iddo/tiktok-shop-product-scraper`
@@ -99,28 +121,6 @@ Example input:
 ```
 
 Output fields: `productId`, `title`, `price`, `originalPrice`, `currency`, `soldCount`, `rating`, `reviewCount`, `shopName`, `shopRating`, `status`, `mainImage`, `scrapedAt`, `url`
-
-## Alibaba Scraper: Prices, MOQ, Verified Suppliers
-
-- Actor ID: `v0iddo/alibaba-scraper`
-- Store page: https://apify.com/v0iddo/alibaba-scraper
-- Price: $0.75 per 1,000 results, nothing per run
-
-Alibaba scraper for Alibaba.com product offers by keyword: price range and price tiers, minimum order, units sold, ratings, certifications, and the supplier's name, country, years, verified badge and response rate.
-
-Example input:
-
-```json
-{
-  "searchTerms": [
-    "led strip lights"
-  ],
-  "maxPages": 1,
-  "maxItems": 20
-}
-```
-
-Output fields: `productId`, `image`, `title`, `priceMin`, `priceMax`, `currency`, `minOrder`, `minOrderUnit`, `sold`, `supplierName`, `supplierCountry`, `verifiedSupplier`, `tradeAssurance`, `supplierReviews`, `url`
 
 ## Alibaba Supplier Shortlist by Price, MOQ and Trust
 

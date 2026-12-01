@@ -2,26 +2,6 @@
 
 Every Actor below is public on the Apify Store. The example input is the one on its Store page, run every day by Apify's own test; output fields are the Actor's overview columns.
 
-## DefiLlama Scraper: Protocol TVL by Chain and Category
-
-- Actor ID: `v0iddo/defillama-protocols-snapshot`
-- Store page: https://apify.com/v0iddo/defillama-protocols-snapshot
-- Price: $0.10 per 1,000 results, nothing per run
-
-Snapshot every DefiLlama-tracked protocol filtered by chain, category, and TVL range.
-
-Example input:
-
-```json
-{
-  "chains": [
-    "Ethereum"
-  ]
-}
-```
-
-Output fields: `snapshotAt`, `id`, `slug`, `name`, `symbol`, `category`, `chain`, `allChains`, `url`, `description`, `logo`, `audits`
-
 ## Yahoo Finance Scraper
 
 - Actor ID: `v0iddo/yahoo-finance-scraper`
@@ -58,7 +38,7 @@ Output fields: `symbol`, `name`, `quoteType`, `price`, `currency`, `changePercen
 
 - Actor ID: `v0iddo/currency-exchange-rates`
 - Store page: https://apify.com/v0iddo/currency-exchange-rates
-- Price: $3.40 per 1,000 results, nothing per run
+- Price: $2.55 per 1,000 results, nothing per run
 
 Latest and historical euro foreign exchange reference rates from the European Central Bank, with conversion between any two of its currencies.
 
@@ -75,3 +55,23 @@ Example input:
 ```
 
 Output fields: `index`, `amount`, `from`, `to`, `rate`, `result`, `date_used`, `source`
+
+## DefiLlama Scraper: Protocol TVL by Chain and Category
+
+- Actor ID: `v0iddo/defillama-protocols-snapshot`
+- Store page: https://apify.com/v0iddo/defillama-protocols-snapshot
+- Price: $0.10 per 1,000 results, nothing per run
+
+Snapshot every DefiLlama-tracked protocol filtered by chain, category, and TVL range.
+
+Example input:
+
+```json
+{
+  "chains": [
+    "Ethereum"
+  ]
+}
+```
+
+Output fields: `snapshotAt`, `id`, `slug`, `name`, `symbol`, `category`, `chain`, `allChains`, `url`, `description`, `logo`, `audits`
