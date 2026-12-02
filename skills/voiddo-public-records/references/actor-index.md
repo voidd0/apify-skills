@@ -23,25 +23,6 @@ Example input:
 
 Output fields: `ticker`, `companyCik`, `companyName`, `filingDate`, `reportDate`, `accessionNumber`, `items`, `itemSummaries`, `primaryDocument`, `filingUrl`, `indexUrl`
 
-## NIH RePORTER Scraper: Research Grants by Query
-
-- Actor ID: `v0iddo/nih-reporter-grants`
-- Store page: https://apify.com/v0iddo/nih-reporter-grants
-- Price: $3.00 per 1,000 results, nothing per run
-
-Pull recent NIH research grants from RePORTER.
-
-Example input:
-
-```json
-{
-  "sinceProjectStartDays": 90,
-  "maxResults": 20
-}
-```
-
-Output fields: `applId`, `projectNum`, `projectTitle`, `fiscalYear`, `activityCode`, `awardType`, `awardAmount`, `isActive`, `projectStartDate`, `projectEndDate`, `organizationName`, `organizationCity`
-
 ## openFDA Drug Recalls Scraper: Enforcement Reports
 
 - Actor ID: `v0iddo/openfda-drug-recalls`
@@ -77,6 +58,25 @@ Example input:
 ```
 
 Output fields: `awardId`, `internalId`, `detailUrl`, `recipientName`, `recipientUei`, `awardAmount`, `description`, `awardingAgency`, `awardingSubAgency`, `actionDate`, `startDate`, `endDate`
+
+## NIH RePORTER Scraper: Research Grants by Query
+
+- Actor ID: `v0iddo/nih-reporter-grants`
+- Store page: https://apify.com/v0iddo/nih-reporter-grants
+- Price: $3.00 per 1,000 results, nothing per run
+
+Pull recent NIH research grants from RePORTER.
+
+Example input:
+
+```json
+{
+  "sinceProjectStartDays": 90,
+  "maxResults": 20
+}
+```
+
+Output fields: `applId`, `projectNum`, `projectTitle`, `fiscalYear`, `activityCode`, `awardType`, `awardAmount`, `isActive`, `projectStartDate`, `projectEndDate`, `organizationName`, `organizationCity`
 
 ## Federal Register Scraper: Rules, Proposed Rules, Notices
 

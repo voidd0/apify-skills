@@ -2,28 +2,6 @@
 
 Every Actor below is public on the Apify Store. The example input is the one on its Store page, run every day by Apify's own test; output fields are the Actor's overview columns.
 
-## JetBrains Marketplace Plugin Scraper
-
-- Actor ID: `v0iddo/jetbrains-marketplace-plugins`
-- Store page: https://apify.com/v0iddo/jetbrains-marketplace-plugins
-- Price: $1.00 per 1,000 results, nothing per run
-
-Scrape JetBrains Marketplace plugins by numeric ID: name, vendor, rating, downloads, description, link, preview, family.
-
-Example input:
-
-```json
-{
-  "plugin_id": [
-    "164",
-    "6610",
-    "7973"
-  ]
-}
-```
-
-Output fields: `plugin_id`, `name`, `xml_id`, `link`, `description`, `vendor_name`, `rating`, `rating_votes`, `downloads`, `preview`, `family`
-
 ## App Store Reviews Scraper: Ratings and Reviews by Country
 
 - Actor ID: `v0iddo/app-store-reviews-tracker`
@@ -49,7 +27,7 @@ Output fields: `appName`, `country`, `rating`, `title`, `body`, `date`, `storefr
 
 - Actor ID: `v0iddo/google-play-scraper`
 - Store page: https://apify.com/v0iddo/google-play-scraper
-- Price: $0.19 per 1,000 results, nothing per run
+- Price: $0.18 per 1,000 results, nothing per run
 
 Google Play scraper for app details: title, developer, rating, ratings count, installs, price, genre, content rating, last update, version and icon for any list of package names or Play Store links.
 
@@ -199,6 +177,28 @@ Example input:
 ```
 
 Output fields: `appid`, `app_name`, `recommendationid`, `voted_up`, `review_text`, `date_posted`, `hours_on_record`, `votes_up`, `votes_funny`, `awards`, `comment_count`, `author_num_games_owned`
+
+## JetBrains Marketplace Plugin Scraper
+
+- Actor ID: `v0iddo/jetbrains-marketplace-plugins`
+- Store page: https://apify.com/v0iddo/jetbrains-marketplace-plugins
+- Price: $1.00 per 1,000 results, nothing per run
+
+Scrape JetBrains Marketplace plugins by numeric ID: name, vendor, rating, downloads, description, link, preview, family.
+
+Example input:
+
+```json
+{
+  "plugin_id": [
+    "164",
+    "6610",
+    "7973"
+  ]
+}
+```
+
+Output fields: `plugin_id`, `name`, `xml_id`, `link`, `description`, `vendor_name`, `rating`, `rating_votes`, `downloads`, `preview`, `family`
 
 ## VS Code Extension Scraper: Open VSX Registry Metadata
 

@@ -2,28 +2,6 @@
 
 Every Actor below is public on the Apify Store. The example input is the one on its Store page, run every day by Apify's own test; output fields are the Actor's overview columns.
 
-## PyPI Scraper: Python Package Details and Stats
-
-- Actor ID: `v0iddo/pypi-package-tracker`
-- Store page: https://apify.com/v0iddo/pypi-package-tracker
-- Price: $0.20 per 1,000 results, nothing per run
-
-Snapshot PyPI package metadata using the public pypi.org/pypi/<pkg>/json endpoint.
-
-Example input:
-
-```json
-{
-  "packages": [
-    "requests",
-    "numpy",
-    "pandas"
-  ]
-}
-```
-
-Output fields: `snapshotAt`, `name`, `latestVersion`, `summary`, `author`, `license`, `homepage`, `projectUrls`, `requiresPython`, `classifiers`, `keywords`, `releaseCount`
-
 ## Hacker News Scraper: Stories and Comments by Query
 
 - Actor ID: `v0iddo/hn-algolia-search`
@@ -45,28 +23,27 @@ Example input:
 
 Output fields: `objectID`, `storyId`, `title`, `author`, `url`, `points`, `numComments`, `createdAt`, `createdAtUnix`, `tags`, `commentText`, `permalink`
 
-## npm Package Stats Scraper: Metadata and Downloads
+## PyPI Scraper: Python Package Details and Stats
 
-- Actor ID: `v0iddo/npm-package-tracker`
-- Store page: https://apify.com/v0iddo/npm-package-tracker
+- Actor ID: `v0iddo/pypi-package-tracker`
+- Store page: https://apify.com/v0iddo/pypi-package-tracker
 - Price: $0.20 per 1,000 results, nothing per run
 
-Snapshot npm package stats from the public registry and downloads APIs.
+Snapshot PyPI package metadata using the public pypi.org/pypi/<pkg>/json endpoint.
 
 Example input:
 
 ```json
 {
   "packages": [
-    "react",
-    "next",
-    "vue",
-    "svelte"
+    "requests",
+    "numpy",
+    "pandas"
   ]
 }
 ```
 
-Output fields: `snapshotAt`, `name`, `description`, `latestVersion`, `createdAt`, `modifiedAt`, `license`, `homepage`, `repositoryUrl`, `maintainers`, `keywords`, `dependenciesCount`
+Output fields: `snapshotAt`, `name`, `latestVersion`, `summary`, `author`, `license`, `homepage`, `projectUrls`, `requiresPython`, `classifiers`, `keywords`, `releaseCount`
 
 ## NVD CVE Scraper: Vulnerabilities by Vendor and Severity
 
@@ -107,3 +84,26 @@ Example input:
 ```
 
 Output fields: `ghsaId`, `summary`, `description`, `severity`, `classification`, `publishedAt`, `updatedAt`, `withdrawnAt`, `url`, `cves`, `references`, `cwes`
+
+## npm Package Stats Scraper: Metadata and Downloads
+
+- Actor ID: `v0iddo/npm-package-tracker`
+- Store page: https://apify.com/v0iddo/npm-package-tracker
+- Price: $0.20 per 1,000 results, nothing per run
+
+Snapshot npm package stats from the public registry and downloads APIs.
+
+Example input:
+
+```json
+{
+  "packages": [
+    "react",
+    "next",
+    "vue",
+    "svelte"
+  ]
+}
+```
+
+Output fields: `snapshotAt`, `name`, `description`, `latestVersion`, `createdAt`, `modifiedAt`, `license`, `homepage`, `repositoryUrl`, `maintainers`, `keywords`, `dependenciesCount`

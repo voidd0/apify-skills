@@ -67,27 +67,6 @@ Example input:
 
 Output fields: `title`, `subtitle`, `date`, `audience`, `reactions`, `comments`, `wordCount`, `section`, `url`
 
-## PubMed Scraper: New Citations by Query
-
-- Actor ID: `v0iddo/pubmed-daily-citations-tracker`
-- Store page: https://apify.com/v0iddo/pubmed-daily-citations-tracker
-- Price: $1.00 per 1,000 results, nothing per run
-
-Pull daily-new PubMed citations matching any query.
-
-Example input:
-
-```json
-{
-  "queries": [
-    "CRISPR[ti]"
-  ],
-  "maxResultsPerQuery": 20
-}
-```
-
-Output fields: `pmid`, `title`, `authors`, `journal`, `year`, `publicationDate`, `entrezDate`, `doi`, `issn`, `volume`, `issue`, `pages`
-
 ## Crossref Scraper: Recent Publications by Query
 
 - Actor ID: `v0iddo/crossref-recent-publications`
