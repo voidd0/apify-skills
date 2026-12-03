@@ -25,7 +25,7 @@ Example input:
 
 Output fields: `name`, `category`, `address`, `city`, `rating`, `reviewsCount`, `phone`, `website`, `latitude`, `longitude`, `permanentlyClosed`, `placeId`, `url`
 
-## Website Content Crawler: Pages to Clean Text
+## Website Content Crawler
 
 - Actor ID: `v0iddo/website-content-crawler`
 - Store page: https://apify.com/v0iddo/website-content-crawler
@@ -246,7 +246,7 @@ Example input:
 
 Output fields: `handle`, `rowType`, `displayName`, `subscriberCount`, `videoTitle`, `viewCount`, `likeCount`, `uploadDate`, `highlightTitle`, `snapCount`, `thumbnailUrl`, `url`, `mediaUrls`
 
-## PDF Text Extractor: Extract Text from PDF
+## PDF Text Extractor: PDF to Text, OCR for Scanned PDFs
 
 - Actor ID: `v0iddo/pdf-text-extractor`
 - Store page: https://apify.com/v0iddo/pdf-text-extractor
@@ -458,30 +458,6 @@ Example input:
 
 Output fields: `name`, `batch`, `status`, `industries`, `location`, `website`, `oneLiner`, `teamSize`, `jobCount`, `url`
 
-## SEO Audit Tool (On-Page Checker, Canonical, Alt Text)
-
-- Actor ID: `v0iddo/seo-audit`
-- Store page: https://apify.com/v0iddo/seo-audit
-- Price: $6.80 per 1,000 results, nothing per run
-
-Audit the on-page SEO of any public web pages: title, meta description, headings, canonical, indexability, structured data types, image alt text, link counts and social tags, with a list of issues and a 0 to 100 score per page.
-
-Example input:
-
-```json
-{
-  "startUrls": [
-    "https://www.python.org/",
-    "https://docs.python.org/3/",
-    "https://www.joelonsoftware.com/"
-  ],
-  "maxPagesPerSite": 5,
-  "maxItems": 20
-}
-```
-
-Output fields: `url`, `statusCode`, `score`, `indexable`, `title`, `titleLength`, `metaDescriptionLength`, `h1Count`, `wordCount`, `imagesMissingAlt`, `internalLinks`, `externalLinks`, `canonicalIsSelf`, `issues`
-
 ## Apna.co Scraper: India Jobs and Monthly Salaries
 
 - Actor ID: `v0iddo/apna-co-scraper`
@@ -526,6 +502,30 @@ Example input:
 ```
 
 Output fields: `index`, `file_url`, `filename`, `mime`, `bytes`, `credits`, `ms`
+
+## SEO Audit Tool (On-Page Checker, Canonical, Alt Text)
+
+- Actor ID: `v0iddo/seo-audit`
+- Store page: https://apify.com/v0iddo/seo-audit
+- Price: $6.80 per 1,000 results, nothing per run
+
+Audit the on-page SEO of any public web pages: title, meta description, headings, canonical, indexability, structured data types, image alt text, link counts and social tags, with a list of issues and a 0 to 100 score per page.
+
+Example input:
+
+```json
+{
+  "startUrls": [
+    "https://www.python.org/",
+    "https://docs.python.org/3/",
+    "https://www.joelonsoftware.com/"
+  ],
+  "maxPagesPerSite": 5,
+  "maxItems": 20
+}
+```
+
+Output fields: `url`, `statusCode`, `score`, `indexable`, `title`, `titleLength`, `metaDescriptionLength`, `h1Count`, `wordCount`, `imagesMissingAlt`, `internalLinks`, `externalLinks`, `canonicalIsSelf`, `issues`
 
 ## North Data Scraper
 
@@ -600,27 +600,6 @@ Example input:
 
 Output fields: `keyword`, `page`, `position`, `name`, `category`, `lowPriceUsd`, `highPriceUsd`, `supplierName`, `inStock`, `image`, `url`
 
-## Reclame Aqui Scraper: Complaints and Company Reputation
-
-- Actor ID: `v0iddo/reclame-aqui-scraper`
-- Store page: https://apify.com/v0iddo/reclame-aqui-scraper
-- Price: $8.50 per 1,000 results, nothing per run
-
-Reclame Aqui scraper for Brazilian companies: every complaint with its title, full text, status, category, problem, product, city and date, newest first, plus each company's RA reputation, score and answer rates over 6 and 12 months.
-
-Example input:
-
-```json
-{
-  "companyUrls": [
-    "nubank"
-  ],
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `companyName`, `status`, `createdAt`, `category`, `problem`, `product`, `city`, `state`, `score`, `text`, `url`
-
 ## Bluesky Scraper
 
 - Actor ID: `v0iddo/bluesky-scraper`
@@ -667,6 +646,27 @@ Example input:
 
 Output fields: `jobId`, `title`, `employer`, `location`, `salaryMin`, `salaryMax`, `salaryUnit`, `postingDate`, `remote`, `directApply`, `source`, `jobUrl`
 
+## Reclame Aqui Scraper: Complaints and Company Reputation
+
+- Actor ID: `v0iddo/reclame-aqui-scraper`
+- Store page: https://apify.com/v0iddo/reclame-aqui-scraper
+- Price: $8.50 per 1,000 results, nothing per run
+
+Reclame Aqui scraper for Brazilian companies: every complaint with its title, full text, status, category, problem, product, city and date, newest first, plus each company's RA reputation, score and answer rates over 6 and 12 months.
+
+Example input:
+
+```json
+{
+  "companyUrls": [
+    "nubank"
+  ],
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `companyName`, `status`, `createdAt`, `category`, `problem`, `product`, `city`, `state`, `score`, `text`, `url`
+
 ## Substack Newsletter Scraper
 
 - Actor ID: `v0iddo/creator-leads-scraper`
@@ -696,6 +696,24 @@ Example input:
 ```
 
 Output fields: `handle`, `publicationName`, `publicationUrl`, `subdomain`, `description`, `hasPaidTier`, `paymentsState`, `homepageType`, `communityEnabled`, `createdAt`, `logoUrl`
+
+## WHOIS Domain Lookup: Registrar, Age, Expiry, Name Servers
+
+- Actor ID: `v0iddo/whois-domain-lookup`
+- Store page: https://apify.com/v0iddo/whois-domain-lookup
+- Price: $2.29 per 1,000 results, nothing per run
+
+WHOIS lookup for any domain: registrar, creation and expiry dates, domain age, days to expiry, name servers, status and DNSSEC, read live from the registry's RDAP service.
+
+Example input:
+
+```json
+{
+  "query": "github.com"
+}
+```
+
+Output fields: `index`, `query`, `ldhName`, `registrar`, `events`, `age_days`, `days_to_expiry`, `status`, `nameservers`, `dnssec`
 
 ## Talabat Scraper
 
@@ -854,28 +872,6 @@ Example input:
 
 Output fields: `jobId`, `title`, `company`, `location`, `contractType`, `postedAt`, `easyApply`, `featured`, `companyLogoUrl`, `url`
 
-## PeoplePerHour Job Scraper
-
-- Actor ID: `v0iddo/peopleperhour-job-scraper`
-- Store page: https://apify.com/v0iddo/peopleperhour-job-scraper
-- Price: $0.85 per 1,000 results, nothing per run
-
-PeoplePerHour job scraper for freelance job listings from category pages, or the jobs that hold your search words: title, description, budget, currency, project type, category, proposal count, posted date, expiry date and job URL.
-
-Example input:
-
-```json
-{
-  "categorySlugs": [
-    "technology"
-  ],
-  "maxPages": 1,
-  "maxItems": 20
-}
-```
-
-Output fields: `jobId`, `title`, `budget`, `currency`, `projectType`, `category`, `subCategory`, `proposalCount`, `postedAt`, `expiresAt`, `description`, `url`, `searchTerm`
-
 ## Tennis Scores and Results Scraper: ATP, WTA, Odds, Rankings
 
 - Actor ID: `v0iddo/tennis-scores-api`
@@ -897,23 +893,27 @@ Example input:
 
 Output fields: `date`, `time`, `tournamentName`, `player1`, `player2`, `score`, `winner`, `odds1`, `odds2`, `rank`, `playerName`, `rankingPoints`, `tour`, `url`
 
-## WHOIS Domain Lookup: Registrar, Age, Expiry, Name Servers
+## PeoplePerHour Job Scraper
 
-- Actor ID: `v0iddo/whois-domain-lookup`
-- Store page: https://apify.com/v0iddo/whois-domain-lookup
-- Price: $2.55 per 1,000 results, nothing per run
+- Actor ID: `v0iddo/peopleperhour-job-scraper`
+- Store page: https://apify.com/v0iddo/peopleperhour-job-scraper
+- Price: $0.85 per 1,000 results, nothing per run
 
-WHOIS lookup for any domain: registrar, creation and expiry dates, domain age, days to expiry, name servers, status and DNSSEC, read live from the registry's RDAP service.
+PeoplePerHour job scraper for freelance job listings from category pages, or the jobs that hold your search words: title, description, budget, currency, project type, category, proposal count, posted date, expiry date and job URL.
 
 Example input:
 
 ```json
 {
-  "query": "github.com"
+  "categorySlugs": [
+    "technology"
+  ],
+  "maxPages": 1,
+  "maxItems": 20
 }
 ```
 
-Output fields: `index`, `query`, `ldhName`, `registrar`, `events`, `age_days`, `days_to_expiry`, `status`, `nameservers`, `dnssec`
+Output fields: `jobId`, `title`, `budget`, `currency`, `projectType`, `category`, `subCategory`, `proposalCount`, `postedAt`, `expiresAt`, `description`, `url`, `searchTerm`
 
 ## JustJoin.it Scraper: Poland IT Jobs and Salaries
 
@@ -958,25 +958,6 @@ Example input:
 
 Output fields: `restaurantId`, `name`, `cuisine`, `address`, `rating`, `reviewCount`, `avgPriceEur`, `priceRangeLevel`, `distinctions`, `imageUrl`, `url`
 
-## Royal Caribbean Ships Scraper
-
-- Actor ID: `v0iddo/royal-caribbean-scraper`
-- Store page: https://apify.com/v0iddo/royal-caribbean-scraper
-- Price: $1.02 per 1,000 results, nothing per run
-
-Scrape the Royal Caribbean fleet directory: every cruise ship with its class, name, description, image, and direct link.
-
-Example input:
-
-```json
-{
-  "shipClasses": [],
-  "maxItems": 20
-}
-```
-
-Output fields: `shipName`, `shipClass`, `description`, `imageUrl`, `position`, `url`
-
 ## elempleo Scraper: Colombia Jobs and Salaries
 
 - Actor ID: `v0iddo/elempleo-scraper`
@@ -999,6 +980,25 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `city`, `salaryText`, `salaryMin`, `salaryMax`, `contractType`, `workMode`, `postedText`, `url`
+
+## Royal Caribbean Ships Scraper
+
+- Actor ID: `v0iddo/royal-caribbean-scraper`
+- Store page: https://apify.com/v0iddo/royal-caribbean-scraper
+- Price: $1.02 per 1,000 results, nothing per run
+
+Scrape the Royal Caribbean fleet directory: every cruise ship with its class, name, description, image, and direct link.
+
+Example input:
+
+```json
+{
+  "shipClasses": [],
+  "maxItems": 20
+}
+```
+
+Output fields: `shipName`, `shipClass`, `description`, `imageUrl`, `position`, `url`
 
 ## Sitemap URL Extractor: Robots.txt and Sitemap Index to URLs
 
@@ -1111,6 +1111,28 @@ Example input:
 
 Output fields: `templateId`, `title`, `category`, `useCount`, `likeCount`, `durationMs`, `description`, `coverImageUrl`, `previewVideoUrl`, `templateUrl`, `createdAt`
 
+## Nykaa Scraper: Beauty Products, Prices, Ratings
+
+- Actor ID: `v0iddo/nykaa-scraper`
+- Store page: https://apify.com/v0iddo/nykaa-scraper
+- Price: $2.07 per 1,000 results, nothing per run
+
+Nykaa scraper for beauty products on nykaa.com.
+
+Example input:
+
+```json
+{
+  "categoryUrls": [
+    "https://www.nykaa.com/makeup/eyes/c/14"
+  ],
+  "maxPages": 1,
+  "maxItems": 20
+}
+```
+
+Output fields: `productId`, `name`, `brand`, `category`, `price`, `mrp`, `discountPercent`, `rating`, `ratingCount`, `inStock`, `imageUrl`, `productUrl`
+
 ## Screener.in Stock Fundamentals Scraper
 
 - Actor ID: `v0iddo/screener-in-scraper`
@@ -1141,28 +1163,6 @@ Example input:
 ```
 
 Output fields: `ticker`, `name`, `currentPrice`, `marketCapCr`, `stockPE`, `roce`, `roe`, `bookValue`, `dividendYield`, `high52w`, `low52w`, `faceValue`, `nseCode`, `bseCode`, `url`
-
-## Nykaa Scraper: Beauty Products, Prices, Ratings
-
-- Actor ID: `v0iddo/nykaa-scraper`
-- Store page: https://apify.com/v0iddo/nykaa-scraper
-- Price: $2.07 per 1,000 results, nothing per run
-
-Nykaa scraper for beauty products on nykaa.com.
-
-Example input:
-
-```json
-{
-  "categoryUrls": [
-    "https://www.nykaa.com/makeup/eyes/c/14"
-  ],
-  "maxPages": 1,
-  "maxItems": 20
-}
-```
-
-Output fields: `productId`, `name`, `brand`, `category`, `price`, `mrp`, `discountPercent`, `rating`, `ratingCount`, `inStock`, `imageUrl`, `productUrl`
 
 ## meinestadt.de Jobs Scraper
 
@@ -1269,6 +1269,31 @@ Example input:
 ```
 
 Output fields: `jobId`, `title`, `employer`, `location`, `remote`, `salaryMin`, `salaryMax`, `topEmployer`, `snippet`, `lastSeen`, `url`
+
+## FreeWork Scraper: French IT Missions and Day Rates
+
+- Actor ID: `v0iddo/freework-scraper`
+- Store page: https://apify.com/v0iddo/freework-scraper
+- Price: $2.12 per 1,000 results, nothing per run
+
+FreeWork scraper for French IT job postings and contractor missions: title, company, place, contract types, remote mode, day rate and salary ranges, mission length, skills, the full description and date posted.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "Python",
+    "DevOps"
+  ],
+  "contracts": [
+    "contractor"
+  ],
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `location`, `contracts`, `remoteMode`, `dailyRateMin`, `dailyRateMax`, `salaryMin`, `salaryMax`, `durationText`, `postedDate`, `url`
 
 ## HTML to Image Converter: Convert HTML to PNG, JPG and WEBP
 

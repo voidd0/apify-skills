@@ -72,7 +72,7 @@ Example input:
 
 Output fields: `rank`, `asin`, `title`, `price`, `rating`, `ratingsCount`, `category`, `listType`, `image`, `url`
 
-## Alibaba Scraper: Prices, MOQ, Suppliers, Trade Assurance
+## Alibaba Scraper
 
 - Actor ID: `v0iddo/alibaba-scraper`
 - Store page: https://apify.com/v0iddo/alibaba-scraper
