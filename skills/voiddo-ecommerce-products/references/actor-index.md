@@ -122,6 +122,27 @@ Example input:
 
 Output fields: `productId`, `title`, `price`, `originalPrice`, `currency`, `soldCount`, `rating`, `reviewCount`, `shopName`, `shopRating`, `status`, `mainImage`, `scrapedAt`, `url`
 
+## Vinted Product Scraper: Search Listings, Prices, Brands, Sizes
+
+- Actor ID: `v0iddo/vinted-scraper`
+- Store page: https://apify.com/v0iddo/vinted-scraper
+- Price: $0.85 per 1,000 results, nothing per run
+
+Vinted scraper for public listings by search word or catalog link: title, brand, size, condition, price with currency, total with the buyer fee, favourites, photo and link.
+
+Example input:
+
+```json
+{
+  "searchTerms": [
+    "nike"
+  ],
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `brand`, `size`, `condition`, `price`, `currency`, `totalPrice`, `favourites`, `photo`, `url`
+
 ## Alibaba Supplier Shortlist by Price, MOQ and Trust
 
 - Actor ID: `v0iddo/alibaba-supplier-shortlist`
@@ -146,27 +167,6 @@ Example input:
 ```
 
 Output fields: `rank`, `score`, `supplierName`, `supplierCountry`, `bestPrice`, `bestMinOrder`, `fitsTargets`, `verifiedSupplier`, `supplierYears`, `why`, `bestOfferUrl`
-
-## Vinted Product Scraper: Search Listings, Prices, Brands, Sizes
-
-- Actor ID: `v0iddo/vinted-scraper`
-- Store page: https://apify.com/v0iddo/vinted-scraper
-- Price: $0.85 per 1,000 results, nothing per run
-
-Vinted scraper for public listings by search word or catalog link: title, brand, size, condition, price with currency, total with the buyer fee, favourites, photo and link.
-
-Example input:
-
-```json
-{
-  "searchTerms": [
-    "nike"
-  ],
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `brand`, `size`, `condition`, `price`, `currency`, `totalPrice`, `favourites`, `photo`, `url`
 
 ## Shopify Scraper: Products, Prices, Stock
 

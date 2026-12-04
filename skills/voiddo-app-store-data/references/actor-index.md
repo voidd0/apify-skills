@@ -2,27 +2,6 @@
 
 Every Actor below is public on the Apify Store. The example input is the one on its Store page, run every day by Apify's own test; output fields are the Actor's overview columns.
 
-## App Store Reviews Scraper: Ratings and Reviews by Country
-
-- Actor ID: `v0iddo/app-store-reviews-tracker`
-- Store page: https://apify.com/v0iddo/app-store-reviews-tracker
-- Price: $0.09 per 1,000 results, nothing per run
-
-Scrape Apple App Store reviews and ratings for any iOS app, storefront by storefront.
-
-Example input:
-
-```json
-{
-  "appIds": [
-    "389801252",
-    "544007664"
-  ]
-}
-```
-
-Output fields: `appName`, `country`, `rating`, `title`, `body`, `date`, `storefrontRating`, `storefrontRatingCount`, `stars5`, `stars1`, `url`
-
 ## Google Play App Details Scraper: Installs, Ratings
 
 - Actor ID: `v0iddo/google-play-scraper`
@@ -47,6 +26,27 @@ Example input:
 ```
 
 Output fields: `appId`, `title`, `developer`, `rating`, `ratingsCount`, `installs`, `price`, `free`, `genre`, `contentRating`, `updated`, `version`, `url`, `icon`
+
+## App Store Reviews Scraper: Ratings and Reviews by Country
+
+- Actor ID: `v0iddo/app-store-reviews-tracker`
+- Store page: https://apify.com/v0iddo/app-store-reviews-tracker
+- Price: $0.09 per 1,000 results, nothing per run
+
+Scrape Apple App Store reviews and ratings for any iOS app, storefront by storefront.
+
+Example input:
+
+```json
+{
+  "appIds": [
+    "389801252",
+    "544007664"
+  ]
+}
+```
+
+Output fields: `appName`, `country`, `rating`, `title`, `body`, `date`, `storefrontRating`, `storefrontRatingCount`, `stars5`, `stars1`, `url`
 
 ## App Store Developer Scraper: All Apps by Developer
 
