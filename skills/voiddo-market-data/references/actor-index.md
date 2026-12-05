@@ -38,7 +38,7 @@ Output fields: `symbol`, `name`, `quoteType`, `price`, `currency`, `changePercen
 
 - Actor ID: `v0iddo/currency-exchange-rates`
 - Store page: https://apify.com/v0iddo/currency-exchange-rates
-- Price: $2.55 per 1,000 results, nothing per run
+- Price: $1.70 per 1,000 results, nothing per run
 
 Latest and historical euro foreign exchange reference rates from the European Central Bank, with conversion between any two of its currencies.
 
