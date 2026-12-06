@@ -25,7 +25,7 @@ Example input:
 
 Output fields: `query`, `title`, `startDate`, `endDate`, `isOnline`, `venueName`, `city`, `url`, `id`
 
-## Eventbrite Event Data Scraper: City, Dates, Ticket Prices
+## Eventbrite Scraper: Event Data, City, Dates, Ticket Prices
 
 - Actor ID: `v0iddo/eventbrite-scraper`
 - Store page: https://apify.com/v0iddo/eventbrite-scraper

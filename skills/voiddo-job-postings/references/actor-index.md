@@ -66,6 +66,29 @@ Example input:
 
 Output fields: `title`, `company`, `city`, `source`, `salaryMin`, `salaryMax`, `salaryCurrency`, `salaryInterval`, `contractTypes`, `seniority`, `workModes`, `postedAt`, `url`
 
+## Remote Jobs Scraper: RemoteOK, WWR, Jobicy
+
+- Actor ID: `v0iddo/remote-jobs-scraper`
+- Store page: https://apify.com/v0iddo/remote-jobs-scraper
+- Price: $0.50 per 1,000 results, nothing per run
+
+Scrape remote jobs from Remote OK, We Work Remotely, Jobicy, Working Nomads and Arbeitnow in one feed: title, company, location, eligible countries, salary, job type, level, tags, posted date and description.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "engineer",
+    "developer"
+  ],
+  "maxItems": 20,
+  "maxJobsPerBoard": 6
+}
+```
+
+Output fields: `title`, `company`, `location`, `salaryMin`, `salaryMax`, `salaryCurrency`, `sourceName`, `publishedAt`, `url`
+
 ## Wellfound Jobs Scraper: Salary, Equity, Stage
 
 - Actor ID: `v0iddo/wellfound-jobs-scraper`
@@ -90,29 +113,6 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `locations`, `workplace`, `salaryMin`, `salaryMax`, `salaryCurrency`, `equityMin`, `companyStage`, `postedAt`, `url`
-
-## Remote Jobs Scraper: RemoteOK, WWR, Jobicy
-
-- Actor ID: `v0iddo/remote-jobs-scraper`
-- Store page: https://apify.com/v0iddo/remote-jobs-scraper
-- Price: $0.50 per 1,000 results, nothing per run
-
-Scrape remote jobs from Remote OK, We Work Remotely, Jobicy, Working Nomads and Arbeitnow in one feed: title, company, location, eligible countries, salary, job type, level, tags, posted date and description.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "engineer",
-    "developer"
-  ],
-  "maxItems": 20,
-  "maxJobsPerBoard": 6
-}
-```
-
-Output fields: `title`, `company`, `location`, `salaryMin`, `salaryMax`, `salaryCurrency`, `sourceName`, `publishedAt`, `url`
 
 ## Instahyre Jobs Scraper
 
@@ -283,7 +283,7 @@ Example input:
 
 Output fields: `company`, `companyName`, `jobId`, `internalJobId`, `title`, `location`, `departments`, `offices`, `language`, `requisitionId`, `firstPublished`, `updatedAt`
 
-## Freelancer.com Jobs and Projects Scraper
+## Freelancer Jobs Scraper: Freelancer.com Projects
 
 - Actor ID: `v0iddo/freelancer-jobs-projects-scraper`
 - Store page: https://apify.com/v0iddo/freelancer-jobs-projects-scraper
@@ -352,7 +352,7 @@ Example input:
 
 Output fields: `changeType`, `title`, `company`, `location`, `salaryText`, `workModes`, `changedFields`, `firstSeenAt`, `url`
 
-## IrishJobs.ie and Jobs.ie Scraper: Ireland Jobs and Salaries
+## IrishJobs Scraper: IrishJobs.ie and Jobs.ie, Ireland Jobs
 
 - Actor ID: `v0iddo/irishjobs-scraper`
 - Store page: https://apify.com/v0iddo/irishjobs-scraper
@@ -420,28 +420,6 @@ Example input:
 
 Output fields: `jobId`, `title`, `department`, `employmentType`, `workplaceType`, `location`, `isRemote`, `publishedAt`, `compensationSummary`, `compensationMin`, `compensationMax`, `compensationCurrency`, `description`, `url`, `applyUrl`
 
-## Lever Jobs API and Scraper: Job Postings by Company
-
-- Actor ID: `v0iddo/lever-public-jobs`
-- Store page: https://apify.com/v0iddo/lever-public-jobs
-- Price: $0.20 per 1,000 results, nothing per run
-
-Lever jobs API and scraper.
-
-Example input:
-
-```json
-{
-  "companies": [
-    "spotify",
-    "palantir"
-  ],
-  "maxJobsPerCompany": 20
-}
-```
-
-Output fields: `company`, `jobId`, `title`, `team`, `department`, `location`, `allLocations`, `country`, `workplaceType`, `commitment`, `createdAtMs`, `createdAt`
-
 ## No Fluff Jobs Scraper: Polish IT Jobs and Salaries
 
 - Actor ID: `v0iddo/nofluffjobs`
@@ -485,6 +463,28 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `workModel`, `employmentType`, `sector`, `age`, `dateStatus`, `sponsored`, `search`, `url`
+
+## Lever Jobs API and Scraper: Job Postings by Company
+
+- Actor ID: `v0iddo/lever-public-jobs`
+- Store page: https://apify.com/v0iddo/lever-public-jobs
+- Price: $0.20 per 1,000 results, nothing per run
+
+Lever jobs API and scraper.
+
+Example input:
+
+```json
+{
+  "companies": [
+    "spotify",
+    "palantir"
+  ],
+  "maxJobsPerCompany": 20
+}
+```
+
+Output fields: `company`, `jobId`, `title`, `team`, `department`, `location`, `allLocations`, `country`, `workplaceType`, `commitment`, `createdAtMs`, `createdAt`
 
 ## We Work Remotely Jobs Scraper
 

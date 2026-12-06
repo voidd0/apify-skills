@@ -8,7 +8,7 @@ Every Actor below is public on the Apify Store. The example input is the one on 
 - Store page: https://apify.com/v0iddo/zillow-scraper
 - Price: $1.50 per 1,000 results, nothing per run
 
-Scrape Zillow search results for homes for sale, rentals and recently sold properties: price, address, beds, baths, living area, lot size, home type, days on Zillow, coordinates and listing brokerage.
+Zillow scraper for homes for sale, rentals and recently sold properties from search results: price, address, beds, baths, living area, lot size, home type, days on Zillow, coordinates and listing brokerage.
 
 Example input:
 
@@ -30,7 +30,7 @@ Output fields: `address`, `priceText`, `price`, `beds`, `baths`, `livingArea`, `
 - Store page: https://apify.com/v0iddo/fotocasa-scraper
 - Price: $0.77 per 1,000 results, nothing per run
 
-Scrape Fotocasa property listings for sale or to rent across Spain: price, price drop, rooms, bathrooms, surface, floor, features, neighbourhood and city, coordinates, photos, agency and publication date.
+Fotocasa scraper for property listings for sale or to rent across Spain: price, price drop, rooms, bathrooms, surface, floor, features, neighbourhood and city, coordinates, photos, agency and publication date.
 
 Example input:
 
@@ -52,7 +52,7 @@ Output fields: `propertyId`, `address`, `price`, `rentPeriod`, `propertyType`, `
 - Store page: https://apify.com/v0iddo/rightmove-scraper
 - Price: $1.00 per 1,000 results, nothing per run
 
-Scrape Rightmove property listings for sale or to rent across the UK: price, address, bedrooms, bathrooms, property type, estate agent branch, added or reduced date, coordinates, photo and link.
+Rightmove scraper for property listings for sale or to rent across the UK: price, address, bedrooms, bathrooms, property type, estate agent branch, added or reduced date, coordinates, photo and link.
 
 Example input:
 

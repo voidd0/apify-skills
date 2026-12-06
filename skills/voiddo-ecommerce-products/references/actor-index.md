@@ -2,7 +2,7 @@
 
 Every Actor below is public on the Apify Store. The example input is the one on its Store page, run every day by Apify's own test; output fields are the Actor's overview columns.
 
-## Amazon Product Details Scraper: ASIN, Price, Sales Rank
+## Amazon Product Scraper: Details, ASIN, Price, Sales Rank
 
 - Actor ID: `v0iddo/amazon-product-scraper`
 - Store page: https://apify.com/v0iddo/amazon-product-scraper
