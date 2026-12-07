@@ -66,29 +66,6 @@ Example input:
 
 Output fields: `title`, `company`, `city`, `source`, `salaryMin`, `salaryMax`, `salaryCurrency`, `salaryInterval`, `contractTypes`, `seniority`, `workModes`, `postedAt`, `url`
 
-## Remote Jobs Scraper: RemoteOK, WWR, Jobicy
-
-- Actor ID: `v0iddo/remote-jobs-scraper`
-- Store page: https://apify.com/v0iddo/remote-jobs-scraper
-- Price: $0.50 per 1,000 results, nothing per run
-
-Scrape remote jobs from Remote OK, We Work Remotely, Jobicy, Working Nomads and Arbeitnow in one feed: title, company, location, eligible countries, salary, job type, level, tags, posted date and description.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "engineer",
-    "developer"
-  ],
-  "maxItems": 20,
-  "maxJobsPerBoard": 6
-}
-```
-
-Output fields: `title`, `company`, `location`, `salaryMin`, `salaryMax`, `salaryCurrency`, `sourceName`, `publishedAt`, `url`
-
 ## Wellfound Jobs Scraper: Salary, Equity, Stage
 
 - Actor ID: `v0iddo/wellfound-jobs-scraper`
@@ -113,6 +90,29 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `locations`, `workplace`, `salaryMin`, `salaryMax`, `salaryCurrency`, `equityMin`, `companyStage`, `postedAt`, `url`
+
+## Remote Jobs Scraper: RemoteOK, WWR, Jobicy
+
+- Actor ID: `v0iddo/remote-jobs-scraper`
+- Store page: https://apify.com/v0iddo/remote-jobs-scraper
+- Price: $0.50 per 1,000 results, nothing per run
+
+Scrape remote jobs from Remote OK, We Work Remotely, Jobicy, Working Nomads and Arbeitnow in one feed: title, company, location, eligible countries, salary, job type, level, tags, posted date and description.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "engineer",
+    "developer"
+  ],
+  "maxItems": 20,
+  "maxJobsPerBoard": 6
+}
+```
+
+Output fields: `title`, `company`, `location`, `salaryMin`, `salaryMax`, `salaryCurrency`, `sourceName`, `publishedAt`, `url`
 
 ## Instahyre Jobs Scraper
 
@@ -725,6 +725,27 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `salaryMinLakhs`, `salaryMaxLakhs`, `skills`, `companyRating`, `postedAt`, `url`
+
+## Mercor Jobs Scraper: Expert Work with Hourly Rates and Hours
+
+- Actor ID: `v0iddo/mercor-jobs-scraper`
+- Store page: https://apify.com/v0iddo/mercor-jobs-scraper
+- Price: $1.99 per 1,000 results, nothing per run
+
+Mercor jobs scraper for the open listings of work.mercor.com: title, field, commitment, hourly rate from and to, hours a week, place, countries it is open to, openings, referral bonus, full text and time posted.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "physician"
+  ],
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `domain`, `commitment`, `rateMin`, `rateMax`, `ratePer`, `hoursPerWeek`, `location`, `postedAt`, `url`
 
 ## Pracuj.pl Salary Benchmark by Job Title and City
 

@@ -20,6 +20,27 @@ Example input:
 
 Output fields: `awardId`, `internalId`, `detailUrl`, `recipientName`, `recipientUei`, `awardAmount`, `description`, `awardingAgency`, `awardingSubAgency`, `actionDate`, `startDate`, `endDate`
 
+## Insider Trades Scraper: SEC EDGAR Form 4 by Ticker
+
+- Actor ID: `v0iddo/sec-form4-insider-trades`
+- Store page: https://apify.com/v0iddo/sec-form4-insider-trades
+- Price: $1.70 per 1,000 results, nothing per run
+
+Pull clean, parsed Form 4 insider trades from SEC EDGAR by ticker.
+
+Example input:
+
+```json
+{
+  "tickers": [
+    "AAPL",
+    "META"
+  ]
+}
+```
+
+Output fields: `ticker`, `companyCik`, `companyName`, `insiderName`, `insiderCik`, `insiderRoles`, `officerTitle`, `accessionNumber`, `filingDate`, `periodOfReport`, `filingUrl`, `xmlUrl`
+
 ## Federal Register Scraper: Rules, Proposed Rules, Notices
 
 - Actor ID: `v0iddo/federal-register-tracker`
@@ -74,48 +95,6 @@ Example input:
 ```
 
 Output fields: `applId`, `projectNum`, `projectTitle`, `fiscalYear`, `activityCode`, `awardType`, `awardAmount`, `isActive`, `projectStartDate`, `projectEndDate`, `organizationName`, `organizationCity`
-
-## SEC 8-K Scraper: Material Events by Ticker
-
-- Actor ID: `v0iddo/sec-8k-material-events-tracker`
-- Store page: https://apify.com/v0iddo/sec-8k-material-events-tracker
-- Price: $10.00 per 1,000 results, nothing per run
-
-Pull recent SEC 8-K filings (Current Reports) by stock ticker.
-
-Example input:
-
-```json
-{
-  "tickers": [
-    "TSLA",
-    "JPM"
-  ]
-}
-```
-
-Output fields: `ticker`, `companyCik`, `companyName`, `filingDate`, `reportDate`, `accessionNumber`, `items`, `itemSummaries`, `primaryDocument`, `filingUrl`, `indexUrl`
-
-## Insider Trades Scraper: SEC EDGAR Form 4 by Ticker
-
-- Actor ID: `v0iddo/sec-form4-insider-trades`
-- Store page: https://apify.com/v0iddo/sec-form4-insider-trades
-- Price: $1.70 per 1,000 results, nothing per run
-
-Pull clean, parsed Form 4 insider trades from SEC EDGAR by ticker.
-
-Example input:
-
-```json
-{
-  "tickers": [
-    "AAPL",
-    "META"
-  ]
-}
-```
-
-Output fields: `ticker`, `companyCik`, `companyName`, `insiderName`, `insiderCik`, `insiderRoles`, `officerTitle`, `accessionNumber`, `filingDate`, `periodOfReport`, `filingUrl`, `xmlUrl`
 
 ## FCC ECFS Public Notices & Filings Scraper
 
@@ -180,3 +159,24 @@ Example input:
 ```
 
 Output fields: `filerCik`, `filerName`, `filingManager`, `form`, `accessionNumber`, `filingDate`, `periodOfReport`, `isAmendment`, `nameOfIssuer`, `titleOfClass`, `cusip`, `valueUsd`
+
+## SEC 8-K Scraper: Material Events by Ticker
+
+- Actor ID: `v0iddo/sec-8k-material-events-tracker`
+- Store page: https://apify.com/v0iddo/sec-8k-material-events-tracker
+- Price: $10.00 per 1,000 results, nothing per run
+
+Pull recent SEC 8-K filings (Current Reports) by stock ticker.
+
+Example input:
+
+```json
+{
+  "tickers": [
+    "TSLA",
+    "JPM"
+  ]
+}
+```
+
+Output fields: `ticker`, `companyCik`, `companyName`, `filingDate`, `reportDate`, `accessionNumber`, `items`, `itemSummaries`, `primaryDocument`, `filingUrl`, `indexUrl`

@@ -1,6 +1,6 @@
 ---
 name: voiddo-job-postings
-description: "Collect open job postings from company careers pages (Greenhouse, Lever, Ashby, Workday, Workable and more) and national job boards into one table: title, company, location, remote flag, posting date, salary where the employer publishes it, and the link. Routes to 32 pay-per-result Apify Actors by vøiddo. Use when the user asks to find jobs, scrape job postings, export a company's careers page, monitor new roles, collect salary data, build a job board feed, track hiring at competitors."
+description: "Collect open job postings from company careers pages (Greenhouse, Lever, Ashby, Workday, Workable and more) and national job boards into one table: title, company, location, remote flag, posting date, salary where the employer publishes it, and the link. Routes to 33 pay-per-result Apify Actors by vøiddo. Use when the user asks to find jobs, scrape job postings, export a company's careers page, monitor new roles, collect salary data, build a job board feed, track hiring at competitors."
 author: vøiddo
 author_url: https://voiddo.com
 license: MIT
@@ -57,8 +57,8 @@ Out of scope (the boundary): LinkedIn Jobs or Google Jobs: this skill does not c
 | All jobs scraper: one run over the job boards we read for a country, or over company career sites on Greenh... | `v0iddo/all-jobs-scraper` | $1.36 |
 | India jobs feed: one scraper run over Instahyre, Apna.co, Hirist, IIMJobs and Internshala. | `v0iddo/india-jobs-feed` | $1.50 |
 | Poland jobs feed: one scraper run over Pracuj.pl, JustJoin.it, No Fluff Jobs and RocketJobs.pl. | `v0iddo/poland-jobs-feed` | $2.00 + $0.010/start |
-| Scrape remote jobs from Remote OK, We Work Remotely, Jobicy, Working Nomads and Arbeitnow in one feed: titl... | `v0iddo/remote-jobs-scraper` | $0.50 |
 | Scrape startup jobs from Wellfound (AngelList Talent) by role and location, remote jobs or any search page:... | `v0iddo/wellfound-jobs-scraper` | $0.50 |
+| Scrape remote jobs from Remote OK, We Work Remotely, Jobicy, Working Nomads and Arbeitnow in one feed: titl... | `v0iddo/remote-jobs-scraper` | $0.50 |
 | Instahyre jobs scraper for India: title, company, locations, skills, experience in years, posting date, emp... | `v0iddo/instahyre-jobs-scraper` | $0.82 |
 | Collect every open job from any Workday careers site (myworkdayjobs.com): title, location, country, remote... | `v0iddo/workday-jobs-scraper` | $0.90 |
 | Ashby jobs API and scraper. | `v0iddo/ashby-public-jobs` | $1.70 |
@@ -85,11 +85,12 @@ Out of scope (the boundary): LinkedIn Jobs or Google Jobs: this skill does not c
 | Get a salary benchmark for any job title from Computrabajo postings in 18 Latin American countries: monthly... | `v0iddo/computrabajo-salary-benchmark` | $490.00 |
 | Scrape Brazilian job postings from Gupy, the hiring system of most large employers in Brazil: title, compan... | `v0iddo/gupy-scraper` | $0.50 |
 | Hirist jobs scraper for India tech jobs from hirist.tech: title, company, locations, experience in years, s... | `v0iddo/hirist-jobs-scraper` | $0.50 |
+| Mercor jobs scraper for the open listings of work.mercor.com: title, field, commitment, hourly rate from an... | `v0iddo/mercor-jobs-scraper` | $1.99 |
 | Get a salary benchmark for any job title from pracuj.pl postings in Poland: gross monthly median, quartiles... | `v0iddo/pracuj-pl-salary-benchmark` | $490.00 |
 
 ## Other ways to call them
 
-- Apify MCP server, only these Actors as tools: `https://mcp.apify.com/?actors=v0iddo/all-jobs-scraper,v0iddo/india-jobs-feed,v0iddo/poland-jobs-feed,v0iddo/remote-jobs-scraper,v0iddo/wellfound-jobs-scraper,v0iddo/instahyre-jobs-scraper,v0iddo/workday-jobs-scraper,v0iddo/ashby-public-jobs,v0iddo/reed-jobs-scraper,v0iddo/computrabajo-job-alerts`
+- Apify MCP server, only these Actors as tools: `https://mcp.apify.com/?actors=v0iddo/all-jobs-scraper,v0iddo/india-jobs-feed,v0iddo/poland-jobs-feed,v0iddo/wellfound-jobs-scraper,v0iddo/remote-jobs-scraper,v0iddo/instahyre-jobs-scraper,v0iddo/workday-jobs-scraper,v0iddo/ashby-public-jobs,v0iddo/reed-jobs-scraper,v0iddo/computrabajo-job-alerts`
 - One HTTP request, any language (returns the JSON rows):
 
       curl -X POST "https://api.apify.com/v2/acts/v0iddo~all-jobs-scraper/run-sync-get-dataset-items" \

@@ -6,7 +6,7 @@ Every Actor below is public on the Apify Store. The example input is the one on 
 
 - Actor ID: `v0iddo/google-play-scraper`
 - Store page: https://apify.com/v0iddo/google-play-scraper
-- Price: $0.18 per 1,000 results, nothing per run
+- Price: $0.17 per 1,000 results, nothing per run
 
 Google Play scraper for app details: title, developer, rating, ratings count, installs, price, genre, content rating, last update, version and icon for any list of package names or Play Store links.
 

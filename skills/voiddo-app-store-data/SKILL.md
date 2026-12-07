@@ -54,7 +54,7 @@ Out of scope (the boundary): Downloading app binaries: out of scope.
 
 | User need | Actor ID | Per 1,000 results |
 | --- | --- | --- |
-| Google Play scraper for app details: title, developer, rating, ratings count, installs, price, genre, conte... | `v0iddo/google-play-scraper` | $0.18 |
+| Google Play scraper for app details: title, developer, rating, ratings count, installs, price, genre, conte... | `v0iddo/google-play-scraper` | $0.17 |
 | Scrape Apple App Store reviews and ratings for any iOS app, storefront by storefront. | `v0iddo/app-store-reviews-tracker` | $0.09 |
 | Pull every app under an Apple App Store developer identifier (artistId). | `v0iddo/itunes-developer-portfolio` | $2.38 |
 | Snapshot Apple App Store app metadata via the public iTunes Lookup API. | `v0iddo/app-store-app-metadata` | $0.41 |
