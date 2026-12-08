@@ -6,7 +6,7 @@ Every Actor below is public on the Apify Store. The example input is the one on 
 
 - Actor ID: `v0iddo/all-jobs-scraper`
 - Store page: https://apify.com/v0iddo/all-jobs-scraper
-- Price: $1.36 per 1,000 results, nothing per run
+- Price: $1.00 per 1,000 results, nothing per run
 
 All jobs scraper: one run over the job boards we read for a country, or over company career sites on Greenhouse, Lever, Ashby and Workday.
 
@@ -66,31 +66,6 @@ Example input:
 
 Output fields: `title`, `company`, `city`, `source`, `salaryMin`, `salaryMax`, `salaryCurrency`, `salaryInterval`, `contractTypes`, `seniority`, `workModes`, `postedAt`, `url`
 
-## Wellfound Jobs Scraper: Salary, Equity, Stage
-
-- Actor ID: `v0iddo/wellfound-jobs-scraper`
-- Store page: https://apify.com/v0iddo/wellfound-jobs-scraper
-- Price: $0.50 per 1,000 results, nothing per run
-
-Scrape startup jobs from Wellfound (AngelList Talent) by role and location, remote jobs or any search page: title, salary and equity ranges, experience, job type, remote policy, description, and the startup's size, stage, pitch and badges.
-
-Example input:
-
-```json
-{
-  "roles": [
-    "Software Engineer"
-  ],
-  "locations": [
-    "New York"
-  ],
-  "includeDetails": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `locations`, `workplace`, `salaryMin`, `salaryMax`, `salaryCurrency`, `equityMin`, `companyStage`, `postedAt`, `url`
-
 ## Remote Jobs Scraper: RemoteOK, WWR, Jobicy
 
 - Actor ID: `v0iddo/remote-jobs-scraper`
@@ -113,6 +88,31 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `salaryMin`, `salaryMax`, `salaryCurrency`, `sourceName`, `publishedAt`, `url`
+
+## Wellfound Jobs Scraper: Salary, Equity, Stage
+
+- Actor ID: `v0iddo/wellfound-jobs-scraper`
+- Store page: https://apify.com/v0iddo/wellfound-jobs-scraper
+- Price: $0.50 per 1,000 results, nothing per run
+
+Wellfound jobs scraper for startups (AngelList Talent) by role and location, remote jobs or a search page: title, salary and equity ranges, experience, job type, remote policy, description, and the startup's size, stage, pitch and badges.
+
+Example input:
+
+```json
+{
+  "roles": [
+    "Software Engineer"
+  ],
+  "locations": [
+    "New York"
+  ],
+  "includeDetails": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `locations`, `workplace`, `salaryMin`, `salaryMax`, `salaryCurrency`, `equityMin`, `companyStage`, `postedAt`, `url`
 
 ## Instahyre Jobs Scraper
 
@@ -305,6 +305,29 @@ Example input:
 
 Output fields: `title`, `description`, `avgBid`, `hourly`, `currency`, `bidCount`, `skills`, `paymentVerified`, `daysLeft`, `url`
 
+## Pracuj.pl Job Alerts: New Offers to Slack, Telegram, Webhook
+
+- Actor ID: `v0iddo/pracuj-pl-job-alerts`
+- Store page: https://apify.com/v0iddo/pracuj-pl-job-alerts
+- Price: $2.00 per 1,000 results, nothing per run
+
+Watch pracuj.pl searches and get only new, changed or expired job offers, with salary and link, in one alert per run to Slack, Telegram or a webhook.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "księgowa"
+  ],
+  "location": "Warszawa",
+  "includeDetails": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `changeType`, `title`, `company`, `location`, `salaryText`, `workModes`, `changedFields`, `firstSeenAt`, `url`
+
 ## Jobs.ch & Jobup.ch Scraper: Swiss Jobs
 
 - Actor ID: `v0iddo/jobs-ch-scraper`
@@ -328,29 +351,6 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `place`, `canton`, `workload`, `employmentType`, `position`, `postedAt`, `weeklyHours`, `industry`, `site`, `url`
-
-## Pracuj.pl Job Alerts: New Offers to Slack, Telegram, Webhook
-
-- Actor ID: `v0iddo/pracuj-pl-job-alerts`
-- Store page: https://apify.com/v0iddo/pracuj-pl-job-alerts
-- Price: $2.00 per 1,000 results, nothing per run
-
-Watch pracuj.pl searches and get only new, changed or expired job offers, with salary and link, in one alert per run to Slack, Telegram or a webhook.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "księgowa"
-  ],
-  "location": "Warszawa",
-  "includeDetails": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `changeType`, `title`, `company`, `location`, `salaryText`, `workModes`, `changedFields`, `firstSeenAt`, `url`
 
 ## IrishJobs Scraper: IrishJobs.ie and Jobs.ie, Ireland Jobs
 
@@ -420,28 +420,6 @@ Example input:
 
 Output fields: `jobId`, `title`, `department`, `employmentType`, `workplaceType`, `location`, `isRemote`, `publishedAt`, `compensationSummary`, `compensationMin`, `compensationMax`, `compensationCurrency`, `description`, `url`, `applyUrl`
 
-## No Fluff Jobs Scraper: Polish IT Jobs and Salaries
-
-- Actor ID: `v0iddo/nofluffjobs`
-- Store page: https://apify.com/v0iddo/nofluffjobs
-- Price: $0.54 per 1,000 results, nothing per run
-
-Scrape IT job offers from No Fluff Jobs (nofluffjobs.com) in Poland: title, company, category, seniority, must have skills, work mode, city, salary from and to with currency and period, B2B or employment contract, date and link.
-
-Example input:
-
-```json
-{
-  "technologies": [
-    "Python"
-  ],
-  "salaryOnly": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `companyName`, `category`, `seniority`, `workMode`, `city`, `skills`, `salaryFrom`, `salaryTo`, `currency`, `salaryInterval`, `salaryType`, `contractType`, `postedAt`, `url`
-
 ## Kariyer Scraper: Kariyer.net Turkey Job Listings
 
 - Actor ID: `v0iddo/kariyer-scraper`
@@ -463,6 +441,28 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `workModel`, `employmentType`, `sector`, `age`, `dateStatus`, `sponsored`, `search`, `url`
+
+## No Fluff Jobs Scraper: Polish IT Jobs and Salaries
+
+- Actor ID: `v0iddo/nofluffjobs`
+- Store page: https://apify.com/v0iddo/nofluffjobs
+- Price: $0.54 per 1,000 results, nothing per run
+
+Scrape IT job offers from No Fluff Jobs (nofluffjobs.com) in Poland: title, company, category, seniority, must have skills, work mode, city, salary from and to with currency and period, B2B or employment contract, date and link.
+
+Example input:
+
+```json
+{
+  "technologies": [
+    "Python"
+  ],
+  "salaryOnly": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `companyName`, `category`, `seniority`, `workMode`, `city`, `skills`, `salaryFrom`, `salaryTo`, `currency`, `salaryInterval`, `salaryType`, `contractType`, `postedAt`, `url`
 
 ## Lever Jobs API and Scraper: Job Postings by Company
 
