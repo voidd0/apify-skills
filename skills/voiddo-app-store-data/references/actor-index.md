@@ -178,28 +178,6 @@ Example input:
 
 Output fields: `appid`, `app_name`, `recommendationid`, `voted_up`, `review_text`, `date_posted`, `hours_on_record`, `votes_up`, `votes_funny`, `awards`, `comment_count`, `author_num_games_owned`
 
-## JetBrains Marketplace Plugin Scraper
-
-- Actor ID: `v0iddo/jetbrains-marketplace-plugins`
-- Store page: https://apify.com/v0iddo/jetbrains-marketplace-plugins
-- Price: $1.00 per 1,000 results, nothing per run
-
-Scrape JetBrains Marketplace plugins by numeric ID: name, vendor, rating, downloads, description, link, preview, family.
-
-Example input:
-
-```json
-{
-  "plugin_id": [
-    "164",
-    "6610",
-    "7973"
-  ]
-}
-```
-
-Output fields: `plugin_id`, `name`, `xml_id`, `link`, `description`, `vendor_name`, `rating`, `rating_votes`, `downloads`, `preview`, `family`
-
 ## VS Code Extension Scraper: Open VSX Registry Metadata
 
 - Actor ID: `v0iddo/vscode-marketplace-extensions`
@@ -221,3 +199,25 @@ Example input:
 ```
 
 Output fields: `extension_id`, `namespace`, `name`, `version`, `display_name`, `description`, `published_by`, `download_count`, `average_rating`, `review_count`, `published_at`, `license`
+
+## JetBrains Marketplace Plugin Scraper
+
+- Actor ID: `v0iddo/jetbrains-marketplace-plugins`
+- Store page: https://apify.com/v0iddo/jetbrains-marketplace-plugins
+- Price: $1.00 per 1,000 results, nothing per run
+
+Scrape JetBrains Marketplace plugins by numeric ID: name, vendor, rating, downloads, description, link, preview, family.
+
+Example input:
+
+```json
+{
+  "plugin_id": [
+    "164",
+    "6610",
+    "7973"
+  ]
+}
+```
+
+Output fields: `plugin_id`, `name`, `xml_id`, `link`, `description`, `vendor_name`, `rating`, `rating_votes`, `downloads`, `preview`, `family`

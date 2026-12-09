@@ -54,7 +54,7 @@ Out of scope (the boundary): Trading or investment advice: out of scope.
 
 | User need | Actor ID | Per 1,000 results |
 | --- | --- | --- |
-| Yahoo Finance scraper for stocks, ETFs, indexes, crypto and currencies: quotes and key statistics (price, m... | `v0iddo/yahoo-finance-scraper` | $0.85 |
+| Yahoo Finance scraper for stocks, ETFs, indexes, crypto and currencies: quotes and key statistics (price, m... | `v0iddo/yahoo-finance-scraper` | $0.43 |
 | Latest and historical euro foreign exchange reference rates from the European Central Bank, with conversion... | `v0iddo/currency-exchange-rates` | $1.70 |
 | Snapshot every DefiLlama-tracked protocol filtered by chain, category, and TVL range. | `v0iddo/defillama-protocols-snapshot` | $0.10 |
 

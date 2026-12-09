@@ -50,50 +50,6 @@ Example input:
 
 Output fields: `productId`, `image`, `title`, `price`, `currency`, `discountPercent`, `rating`, `sold`, `choice`, `url`
 
-## Amazon Bestsellers Scraper: New Releases
-
-- Actor ID: `v0iddo/amazon-bestsellers-scraper`
-- Store page: https://apify.com/v0iddo/amazon-bestsellers-scraper
-- Price: $1.00 per 1,000 results, nothing per run
-
-Scrape Amazon.com Best Sellers and New Releases lists by category link: rank, ASIN, title, price, star rating, ratings count, image and product link.
-
-Example input:
-
-```json
-{
-  "categoryUrls": [
-    "https://www.amazon.com/gp/bestsellers/electronics"
-  ],
-  "maxPages": 1,
-  "maxItems": 20
-}
-```
-
-Output fields: `rank`, `asin`, `title`, `price`, `rating`, `ratingsCount`, `category`, `listType`, `image`, `url`
-
-## Alibaba Scraper
-
-- Actor ID: `v0iddo/alibaba-scraper`
-- Store page: https://apify.com/v0iddo/alibaba-scraper
-- Price: $0.75 per 1,000 results, nothing per run
-
-Alibaba scraper for Alibaba.com product offers by keyword: price range, minimum order, image and link, and the supplier's name, country, years on Alibaba, rating, reviews and Trade Assurance.
-
-Example input:
-
-```json
-{
-  "searchTerms": [
-    "led strip lights"
-  ],
-  "maxPages": 1,
-  "maxItems": 20
-}
-```
-
-Output fields: `productId`, `image`, `title`, `priceMin`, `priceMax`, `currency`, `minOrder`, `minOrderUnit`, `sold`, `supplierName`, `supplierCountry`, `verifiedSupplier`, `tradeAssurance`, `supplierReviews`, `url`
-
 ## TikTok Shop Scraper: Products, Prices, Units Sold, Shops
 
 - Actor ID: `v0iddo/tiktok-shop-product-scraper`
@@ -122,26 +78,27 @@ Example input:
 
 Output fields: `productId`, `title`, `price`, `originalPrice`, `currency`, `soldCount`, `rating`, `reviewCount`, `shopName`, `shopRating`, `status`, `mainImage`, `scrapedAt`, `url`
 
-## Vinted Product Scraper: Search Listings, Prices, Brands, Sizes
+## Amazon Bestsellers Scraper: New Releases
 
-- Actor ID: `v0iddo/vinted-scraper`
-- Store page: https://apify.com/v0iddo/vinted-scraper
-- Price: $0.85 per 1,000 results, nothing per run
+- Actor ID: `v0iddo/amazon-bestsellers-scraper`
+- Store page: https://apify.com/v0iddo/amazon-bestsellers-scraper
+- Price: $1.00 per 1,000 results, nothing per run
 
-Vinted scraper for public listings by search word or catalog link: title, brand, size, condition, price with currency, total with the buyer fee, favourites, photo and link.
+Scrape Amazon.com Best Sellers and New Releases lists by category link: rank, ASIN, title, price, star rating, ratings count, image and product link.
 
 Example input:
 
 ```json
 {
-  "searchTerms": [
-    "nike"
+  "categoryUrls": [
+    "https://www.amazon.com/gp/bestsellers/electronics"
   ],
+  "maxPages": 1,
   "maxItems": 20
 }
 ```
 
-Output fields: `title`, `brand`, `size`, `condition`, `price`, `currency`, `totalPrice`, `favourites`, `photo`, `url`
+Output fields: `rank`, `asin`, `title`, `price`, `rating`, `ratingsCount`, `category`, `listType`, `image`, `url`
 
 ## Alibaba Supplier Shortlist by Price, MOQ and Trust
 
@@ -167,6 +124,49 @@ Example input:
 ```
 
 Output fields: `rank`, `score`, `supplierName`, `supplierCountry`, `bestPrice`, `bestMinOrder`, `fitsTargets`, `verifiedSupplier`, `supplierYears`, `why`, `bestOfferUrl`
+
+## Alibaba Scraper
+
+- Actor ID: `v0iddo/alibaba-scraper`
+- Store page: https://apify.com/v0iddo/alibaba-scraper
+- Price: $0.75 per 1,000 results, nothing per run
+
+Alibaba scraper for Alibaba.com product offers by keyword: price range, minimum order, image and link, and the supplier's name, country, years on Alibaba, rating, reviews and Trade Assurance.
+
+Example input:
+
+```json
+{
+  "searchTerms": [
+    "led strip lights"
+  ],
+  "maxPages": 1,
+  "maxItems": 20
+}
+```
+
+Output fields: `productId`, `image`, `title`, `priceMin`, `priceMax`, `currency`, `minOrder`, `minOrderUnit`, `sold`, `supplierName`, `supplierCountry`, `verifiedSupplier`, `tradeAssurance`, `supplierReviews`, `url`
+
+## Vinted Product Scraper: Search Listings, Prices, Brands, Sizes
+
+- Actor ID: `v0iddo/vinted-scraper`
+- Store page: https://apify.com/v0iddo/vinted-scraper
+- Price: $0.85 per 1,000 results, nothing per run
+
+Vinted scraper for public listings by search word or catalog link: title, brand, size, condition, price with currency, total with the buyer fee, favourites, photo and link.
+
+Example input:
+
+```json
+{
+  "searchTerms": [
+    "nike"
+  ],
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `brand`, `size`, `condition`, `price`, `currency`, `totalPrice`, `favourites`, `photo`, `url`
 
 ## Shopify Scraper: Products, Prices, Stock
 
