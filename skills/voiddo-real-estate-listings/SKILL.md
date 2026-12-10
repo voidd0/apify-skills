@@ -55,12 +55,12 @@ Out of scope (the boundary): Owner phone numbers or agent contact details: never
 | User need | Actor ID | Per 1,000 results |
 | --- | --- | --- |
 | Zillow scraper for homes for sale, rentals and recently sold properties from search results: price, address... | `v0iddo/zillow-scraper` | $1.50 |
-| Fotocasa scraper for property listings for sale or to rent across Spain: price, price drop, rooms, bathroom... | `v0iddo/fotocasa-scraper` | $0.77 |
 | Rightmove scraper for property listings for sale or to rent across the UK: price, address, bedrooms, bathro... | `v0iddo/rightmove-scraper` | $1.00 |
+| Fotocasa scraper for property listings for sale or to rent across Spain: price, price drop, rooms, bathroom... | `v0iddo/fotocasa-scraper` | $0.77 |
 
 ## Other ways to call them
 
-- Apify MCP server, only these Actors as tools: `https://mcp.apify.com/?actors=v0iddo/zillow-scraper,v0iddo/fotocasa-scraper,v0iddo/rightmove-scraper`
+- Apify MCP server, only these Actors as tools: `https://mcp.apify.com/?actors=v0iddo/zillow-scraper,v0iddo/rightmove-scraper,v0iddo/fotocasa-scraper`
 - One HTTP request, any language (returns the JSON rows):
 
       curl -X POST "https://api.apify.com/v2/acts/v0iddo~zillow-scraper/run-sync-get-dataset-items" \

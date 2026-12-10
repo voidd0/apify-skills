@@ -23,6 +23,46 @@ Example input:
 
 Output fields: `objectID`, `storyId`, `title`, `author`, `url`, `points`, `numComments`, `createdAt`, `createdAtUnix`, `tags`, `commentText`, `permalink`
 
+## PyPI Scraper: Python Package Details and Stats
+
+- Actor ID: `v0iddo/pypi-package-tracker`
+- Store page: https://apify.com/v0iddo/pypi-package-tracker
+- Price: $0.20 per 1,000 results, nothing per run
+
+Snapshot PyPI package metadata using the public pypi.org/pypi/<pkg>/json endpoint.
+
+Example input:
+
+```json
+{
+  "packages": [
+    "requests",
+    "numpy",
+    "pandas"
+  ]
+}
+```
+
+Output fields: `snapshotAt`, `name`, `latestVersion`, `summary`, `author`, `license`, `homepage`, `projectUrls`, `requiresPython`, `classifiers`, `keywords`, `releaseCount`
+
+## NVD CVE Scraper: Vulnerabilities by Vendor and Severity
+
+- Actor ID: `v0iddo/nvd-cve-tracker`
+- Store page: https://apify.com/v0iddo/nvd-cve-tracker
+- Price: $2.00 per 1,000 results, nothing per run
+
+Pull new/modified CVEs from NIST NVD.
+
+Example input:
+
+```json
+{
+  "maxResultsPerQuery": 20
+}
+```
+
+Output fields: `cveId`, `published`, `lastModified`, `vulnStatus`, `description`, `cvssV3Version`, `cvssV3BaseScore`, `cvssV3Severity`, `cvssV3VectorString`, `exploitabilityScore`, `impactScore`, `cvssV4BaseScore`
+
 ## GitHub Security Advisories Scraper by Ecosystem
 
 - Actor ID: `v0iddo/github-security-advisories`
@@ -67,43 +107,3 @@ Example input:
 ```
 
 Output fields: `snapshotAt`, `name`, `description`, `latestVersion`, `createdAt`, `modifiedAt`, `license`, `homepage`, `repositoryUrl`, `maintainers`, `keywords`, `dependenciesCount`
-
-## NVD CVE Scraper: Vulnerabilities by Vendor and Severity
-
-- Actor ID: `v0iddo/nvd-cve-tracker`
-- Store page: https://apify.com/v0iddo/nvd-cve-tracker
-- Price: $2.00 per 1,000 results, nothing per run
-
-Pull new/modified CVEs from NIST NVD.
-
-Example input:
-
-```json
-{
-  "maxResultsPerQuery": 20
-}
-```
-
-Output fields: `cveId`, `published`, `lastModified`, `vulnStatus`, `description`, `cvssV3Version`, `cvssV3BaseScore`, `cvssV3Severity`, `cvssV3VectorString`, `exploitabilityScore`, `impactScore`, `cvssV4BaseScore`
-
-## PyPI Scraper: Python Package Details and Stats
-
-- Actor ID: `v0iddo/pypi-package-tracker`
-- Store page: https://apify.com/v0iddo/pypi-package-tracker
-- Price: $0.20 per 1,000 results, nothing per run
-
-Snapshot PyPI package metadata using the public pypi.org/pypi/<pkg>/json endpoint.
-
-Example input:
-
-```json
-{
-  "packages": [
-    "requests",
-    "numpy",
-    "pandas"
-  ]
-}
-```
-
-Output fields: `snapshotAt`, `name`, `latestVersion`, `summary`, `author`, `license`, `homepage`, `projectUrls`, `requiresPython`, `classifiers`, `keywords`, `releaseCount`

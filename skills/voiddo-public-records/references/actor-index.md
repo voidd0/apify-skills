@@ -84,6 +84,43 @@ Example input:
 
 Output fields: `awardId`, `internalId`, `detailUrl`, `recipientName`, `recipientUei`, `awardAmount`, `description`, `awardingAgency`, `awardingSubAgency`, `actionDate`, `startDate`, `endDate`
 
+## NIH RePORTER Scraper: Research Grants by Query
+
+- Actor ID: `v0iddo/nih-reporter-grants`
+- Store page: https://apify.com/v0iddo/nih-reporter-grants
+- Price: $3.00 per 1,000 results, nothing per run
+
+Pull recent NIH research grants from RePORTER.
+
+Example input:
+
+```json
+{
+  "sinceProjectStartDays": 90,
+  "maxResults": 20
+}
+```
+
+Output fields: `applId`, `projectNum`, `projectTitle`, `fiscalYear`, `activityCode`, `awardType`, `awardAmount`, `isActive`, `projectStartDate`, `projectEndDate`, `organizationName`, `organizationCity`
+
+## openFDA Drug Recalls Scraper: Enforcement Reports
+
+- Actor ID: `v0iddo/openfda-drug-recalls`
+- Store page: https://apify.com/v0iddo/openfda-drug-recalls
+- Price: $5.00 per 1,000 results, nothing per run
+
+Pull recent FDA drug recall actions.
+
+Example input:
+
+```json
+{
+  "maxResults": 20
+}
+```
+
+Output fields: `recallNumber`, `eventId`, `status`, `classification`, `productType`, `recallingFirm`, `firmAddress`, `productDescription`, `productQuantity`, `reasonForRecall`, `voluntaryMandated`, `initialFirmNotification`
+
 ## Federal Register Scraper: Rules, Proposed Rules, Notices
 
 - Actor ID: `v0iddo/federal-register-tracker`
@@ -121,43 +158,6 @@ Example input:
 ```
 
 Output fields: `filerCik`, `filerName`, `filingManager`, `form`, `accessionNumber`, `filingDate`, `periodOfReport`, `isAmendment`, `nameOfIssuer`, `titleOfClass`, `cusip`, `valueUsd`
-
-## openFDA Drug Recalls Scraper: Enforcement Reports
-
-- Actor ID: `v0iddo/openfda-drug-recalls`
-- Store page: https://apify.com/v0iddo/openfda-drug-recalls
-- Price: $5.00 per 1,000 results, nothing per run
-
-Pull recent FDA drug recall actions.
-
-Example input:
-
-```json
-{
-  "maxResults": 20
-}
-```
-
-Output fields: `recallNumber`, `eventId`, `status`, `classification`, `productType`, `recallingFirm`, `firmAddress`, `productDescription`, `productQuantity`, `reasonForRecall`, `voluntaryMandated`, `initialFirmNotification`
-
-## NIH RePORTER Scraper: Research Grants by Query
-
-- Actor ID: `v0iddo/nih-reporter-grants`
-- Store page: https://apify.com/v0iddo/nih-reporter-grants
-- Price: $3.00 per 1,000 results, nothing per run
-
-Pull recent NIH research grants from RePORTER.
-
-Example input:
-
-```json
-{
-  "sinceProjectStartDays": 90,
-  "maxResults": 20
-}
-```
-
-Output fields: `applId`, `projectNum`, `projectTitle`, `fiscalYear`, `activityCode`, `awardType`, `awardAmount`, `isActive`, `projectStartDate`, `projectEndDate`, `organizationName`, `organizationCity`
 
 ## SEC 13D/13G Beneficial Ownership Filings Scraper
 

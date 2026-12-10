@@ -140,9 +140,9 @@ Output fields: `company`, `jobId`, `title`, `location`, `employmentType`, `team`
 
 - Actor ID: `v0iddo/ats-jobs-scraper`
 - Store page: https://apify.com/v0iddo/ats-jobs-scraper
-- Price: $1.53 per 1,000 results, nothing per run
+- Price: $3.00 + $0.005/start per 1,000 results
 
-Collect public job postings from Greenhouse, Lever, Workday, Workable, Ashby, Recruitee, Personio and BambooHR with one consistent schema.
+ATS jobs scraper for career site jobs from 11 systems: Greenhouse, Lever, Workday, Ashby, SmartRecruiters, Workable and more.
 
 Example input:
 
@@ -192,7 +192,7 @@ Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`,
 - Store page: https://apify.com/v0iddo/workday-jobs-scraper
 - Price: $0.90 per 1,000 results, nothing per run
 
-Collect every open job from any Workday careers site (myworkdayjobs.com): title, location, country, remote or on site, employment type, real posting date, pay range where the posting states it, and the description as plain text.
+Workday jobs scraper for every open job on any Workday careers site (myworkdayjobs.com): title, location, country, remote or on site, employment type, real posting date, pay range where the posting states it, and the description as plain text.
 
 Example input:
 
@@ -333,27 +333,27 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `salaryMinLakhs`, `salaryMaxLakhs`, `skills`, `companyRating`, `postedAt`, `url`
 
-## Freelancer Jobs Scraper: Freelancer.com Projects
+## Lever Jobs API and Scraper: Job Postings by Company
 
-- Actor ID: `v0iddo/freelancer-jobs-projects-scraper`
-- Store page: https://apify.com/v0iddo/freelancer-jobs-projects-scraper
-- Price: $0.11 per 1,000 results, nothing per run
+- Actor ID: `v0iddo/lever-public-jobs`
+- Store page: https://apify.com/v0iddo/lever-public-jobs
+- Price: $0.20 per 1,000 results, nothing per run
 
-Scrape Freelancer.com job listings by skill: project title, description, average bid and whether it is hourly, bid count, required skills, payment verification status, and project URL.
+Lever jobs API and scraper.
 
 Example input:
 
 ```json
 {
-  "skills": [
-    "python"
+  "companies": [
+    "spotify",
+    "palantir"
   ],
-  "maxPages": 1,
-  "maxItems": 20
+  "maxJobsPerCompany": 20
 }
 ```
 
-Output fields: `title`, `description`, `avgBid`, `hourly`, `currency`, `bidCount`, `skills`, `paymentVerified`, `daysLeft`, `url`
+Output fields: `company`, `jobId`, `title`, `team`, `department`, `location`, `allLocations`, `country`, `workplaceType`, `commitment`, `createdAtMs`, `createdAt`
 
 ## Pracuj.pl Job Alerts: New Offers to Slack, Telegram, Webhook
 
@@ -377,6 +377,28 @@ Example input:
 ```
 
 Output fields: `changeType`, `title`, `company`, `location`, `salaryText`, `workModes`, `changedFields`, `firstSeenAt`, `url`
+
+## Freelancer Jobs Scraper: Freelancer.com Projects
+
+- Actor ID: `v0iddo/freelancer-jobs-projects-scraper`
+- Store page: https://apify.com/v0iddo/freelancer-jobs-projects-scraper
+- Price: $0.11 per 1,000 results, nothing per run
+
+Scrape Freelancer.com job listings by skill: project title, description, average bid and whether it is hourly, bid count, required skills, payment verification status, and project URL.
+
+Example input:
+
+```json
+{
+  "skills": [
+    "python"
+  ],
+  "maxPages": 1,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `description`, `avgBid`, `hourly`, `currency`, `bidCount`, `skills`, `paymentVerified`, `daysLeft`, `url`
 
 ## Jobs.ch & Jobup.ch Scraper: Swiss Jobs
 
@@ -492,6 +514,31 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `workModel`, `employmentType`, `sector`, `age`, `dateStatus`, `sponsored`, `search`, `url`
 
+## IIMJobs Scraper
+
+- Actor ID: `v0iddo/iimjobs-scraper`
+- Store page: https://apify.com/v0iddo/iimjobs-scraper
+- Price: $4.25 per 1,000 results, nothing per run
+
+iimjobs scraper for India finance, sales, consulting, HR and operations jobs from iimjobs.com: company, locations, experience, salary in lakhs when shown, skills, category, posting time, the employer's AmbitionBox rating and profile, and the description.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "finance manager"
+  ],
+  "locations": [
+    "Mumbai"
+  ],
+  "includeDetails": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `salaryMinLakhs`, `salaryMaxLakhs`, `skills`, `companyRating`, `postedAt`, `url`
+
 ## No Fluff Jobs Scraper: Polish IT Jobs and Salaries
 
 - Actor ID: `v0iddo/nofluffjobs`
@@ -514,53 +561,6 @@ Example input:
 
 Output fields: `title`, `companyName`, `category`, `seniority`, `workMode`, `city`, `skills`, `salaryFrom`, `salaryTo`, `currency`, `salaryInterval`, `salaryType`, `contractType`, `postedAt`, `url`
 
-## Lever Jobs API and Scraper: Job Postings by Company
-
-- Actor ID: `v0iddo/lever-public-jobs`
-- Store page: https://apify.com/v0iddo/lever-public-jobs
-- Price: $0.20 per 1,000 results, nothing per run
-
-Lever jobs API and scraper.
-
-Example input:
-
-```json
-{
-  "companies": [
-    "spotify",
-    "palantir"
-  ],
-  "maxJobsPerCompany": 20
-}
-```
-
-Output fields: `company`, `jobId`, `title`, `team`, `department`, `location`, `allLocations`, `country`, `workplaceType`, `commitment`, `createdAtMs`, `createdAt`
-
-## IIMJobs Scraper
-
-- Actor ID: `v0iddo/iimjobs-scraper`
-- Store page: https://apify.com/v0iddo/iimjobs-scraper
-- Price: $2.97 per 1,000 results, nothing per run
-
-iimjobs scraper for India finance, sales, consulting, HR and operations jobs from iimjobs.com: company, locations, experience, salary in lakhs when shown, skills, category, posting time, the employer's AmbitionBox rating and profile, and the description.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "finance manager"
-  ],
-  "locations": [
-    "Mumbai"
-  ],
-  "includeDetails": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `salaryMinLakhs`, `salaryMaxLakhs`, `skills`, `companyRating`, `postedAt`, `url`
-
 ## We Work Remotely Jobs Scraper
 
 - Actor ID: `v0iddo/weworkremotely-jobs-scraper`
@@ -582,6 +582,30 @@ Example input:
 ```
 
 Output fields: `jobId`, `title`, `company`, `category`, `jobType`, `region`, `salary`, `postedDate`, `url`
+
+## JobServe Scraper: UK Contract Jobs, Day Rates and IR35
+
+- Actor ID: `v0iddo/jobserve-scraper`
+- Store page: https://apify.com/v0iddo/jobserve-scraper
+- Price: $2.42 per 1,000 results, nothing per run
+
+JobServe scraper for UK IT, engineering and finance jobs: title, agency or employer, location, day rate or salary as numbers with currency and period, IR35 status, contract or permanent, start date, duration and date posted.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "python"
+  ],
+  "locations": [
+    "London"
+  ],
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `location`, `rateText`, `rateMin`, `rateMax`, `ratePeriod`, `ir35`, `jobType`, `startDate`, `postedDate`, `url`
 
 ## Catho Jobs Scraper: Brazil Jobs with Salaries
 
@@ -652,29 +676,52 @@ Example input:
 
 Output fields: `jobId`, `title`, `company`, `city`, `jobType`, `experience`, `salaryMin`, `salaryMax`, `currency`, `skills`, `postedDate`, `applyBy`, `url`
 
-## JobServe Scraper: UK Contract Jobs, Day Rates and IR35
+## Gupy Jobs Scraper: Brazil Job Vacancies
 
-- Actor ID: `v0iddo/jobserve-scraper`
-- Store page: https://apify.com/v0iddo/jobserve-scraper
-- Price: $2.42 per 1,000 results, nothing per run
+- Actor ID: `v0iddo/gupy-scraper`
+- Store page: https://apify.com/v0iddo/gupy-scraper
+- Price: $0.50 per 1,000 results, nothing per run
 
-JobServe scraper for UK IT, engineering and finance jobs: title, agency or employer, location, day rate or salary as numbers with currency and period, IR35 status, contract or permanent, start date, duration and date posted.
+Scrape Brazilian job postings from Gupy, the hiring system of most large employers in Brazil: title, company, city, state, job type, remote or hybrid, posted and deadline dates, requirements, hiring steps and the reason for the opening.
 
 Example input:
 
 ```json
 {
   "keywords": [
-    "python"
+    "analista de dados"
   ],
-  "locations": [
-    "London"
-  ],
+  "state": "São Paulo",
+  "includeDetails": true,
   "maxItems": 20
 }
 ```
 
-Output fields: `title`, `company`, `location`, `rateText`, `rateMin`, `rateMax`, `ratePeriod`, `ir35`, `jobType`, `startDate`, `postedDate`, `url`
+Output fields: `title`, `company`, `city`, `state`, `jobTypeLabel`, `workplaceType`, `hiringReason`, `publishedAt`, `applicationDeadline`, `url`
+
+## Pracuj.pl Salary Benchmark by Job Title and City
+
+- Actor ID: `v0iddo/pracuj-pl-salary-benchmark`
+- Store page: https://apify.com/v0iddo/pracuj-pl-salary-benchmark
+- Price: $490.00 per 1,000 results, nothing per run
+
+Get a salary benchmark for any job title from pracuj.pl postings in Poland: gross monthly median, quartiles and range in PLN, share of postings showing pay, listings, direct employers and agencies, top employers, work modes and contract types.
+
+Example input:
+
+```json
+{
+  "jobTitles": [
+    "księgowa"
+  ],
+  "location": "Warszawa",
+  "listingsPerBenchmark": 100,
+  "detailPages": 10,
+  "maxItems": 20
+}
+```
+
+Output fields: `jobTitle`, `location`, `listingsOnSite`, `salariesUsed`, `salaryMin`, `salaryMedian`, `salaryMax`, `salarySharePercent`, `directEmployerPercent`, `searchUrl`
 
 ## Computrabajo Salary Benchmark by Job Title and Country
 
@@ -703,34 +750,11 @@ Example input:
 
 Output fields: `jobTitle`, `country`, `location`, `listingsOnSite`, `salariesUsed`, `salaryP25`, `salaryMedian`, `salaryP75`, `currency`, `salarySharePercent`, `searchUrl`
 
-## Gupy Jobs Scraper: Brazil Job Vacancies
-
-- Actor ID: `v0iddo/gupy-scraper`
-- Store page: https://apify.com/v0iddo/gupy-scraper
-- Price: $0.50 per 1,000 results, nothing per run
-
-Scrape Brazilian job postings from Gupy, the hiring system of most large employers in Brazil: title, company, city, state, job type, remote or hybrid, posted and deadline dates, requirements, hiring steps and the reason for the opening.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "analista de dados"
-  ],
-  "state": "São Paulo",
-  "includeDetails": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `city`, `state`, `jobTypeLabel`, `workplaceType`, `hiringReason`, `publishedAt`, `applicationDeadline`, `url`
-
 ## Mercor Jobs Scraper: Expert Work with Hourly Rates and Hours
 
 - Actor ID: `v0iddo/mercor-jobs-scraper`
 - Store page: https://apify.com/v0iddo/mercor-jobs-scraper
-- Price: $1.99 per 1,000 results, nothing per run
+- Price: $1.17 per 1,000 results, nothing per run
 
 Mercor jobs scraper for the open listings of work.mercor.com: title, field, commitment, hourly rate from and to, hours a week, place, countries it is open to, openings, referral bonus, full text and time posted.
 
@@ -746,27 +770,3 @@ Example input:
 ```
 
 Output fields: `title`, `domain`, `commitment`, `rateMin`, `rateMax`, `ratePer`, `hoursPerWeek`, `location`, `postedAt`, `url`
-
-## Pracuj.pl Salary Benchmark by Job Title and City
-
-- Actor ID: `v0iddo/pracuj-pl-salary-benchmark`
-- Store page: https://apify.com/v0iddo/pracuj-pl-salary-benchmark
-- Price: $490.00 per 1,000 results, nothing per run
-
-Get a salary benchmark for any job title from pracuj.pl postings in Poland: gross monthly median, quartiles and range in PLN, share of postings showing pay, listings, direct employers and agencies, top employers, work modes and contract types.
-
-Example input:
-
-```json
-{
-  "jobTitles": [
-    "księgowa"
-  ],
-  "location": "Warszawa",
-  "listingsPerBenchmark": 100,
-  "detailPages": 10,
-  "maxItems": 20
-}
-```
-
-Output fields: `jobTitle`, `location`, `listingsOnSite`, `salariesUsed`, `salaryMin`, `salaryMedian`, `salaryMax`, `salarySharePercent`, `directEmployerPercent`, `searchUrl`

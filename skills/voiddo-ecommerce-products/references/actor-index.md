@@ -8,7 +8,7 @@ Every Actor below is public on the Apify Store. The example input is the one on 
 - Store page: https://apify.com/v0iddo/amazon-product-scraper
 - Price: $4.99 + $0.003/start per 1,000 results
 
-Scrape Amazon.com product pages from ASINs or links: title, brand, price, list price, rating, ratings count, stock status, features, description, images, categories, best sellers rank, variations and product details.
+Scrape product pages of Amazon.com and 4 more Amazon stores (Brazil, Australia, Japan, Singapore) from ASINs or links: title, brand, price, currency, list price, rating, ratings count, stock status, features, images, best sellers rank and product details.
 
 Example input:
 
@@ -26,7 +26,7 @@ Example input:
 }
 ```
 
-Output fields: `asin`, `title`, `brand`, `price`, `listPrice`, `rating`, `ratingsCount`, `inStock`, `mainImage`, `url`
+Output fields: `asin`, `title`, `brand`, `price`, `listPrice`, `discountPercent`, `rating`, `ratingsCount`, `starsBreakdown`, `boughtInPastMonth`, `boughtInPastMonthCount`, `inStock`, `mainImage`, `url`
 
 ## AliExpress Scraper: Prices, Sold Counts
 
@@ -56,7 +56,7 @@ Output fields: `productId`, `image`, `title`, `price`, `currency`, `discountPerc
 - Store page: https://apify.com/v0iddo/tiktok-shop-product-scraper
 - Price: $2.29 per 1,000 results, nothing per run
 
-TikTok Shop product scraper for product pages in the US and the UK from product links or IDs: title, price, original price, discount, units sold, rating, review count, stock, variants, images, category, shipping and shop details.
+TikTok Shop product scraper for product pages in the United States from product links or IDs: title, price, original price, discount, units sold, rating, review count, stock, variants, images, category, shipping and shop details.
 
 Example input:
 

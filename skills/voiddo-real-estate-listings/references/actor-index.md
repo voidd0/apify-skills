@@ -24,28 +24,6 @@ Example input:
 
 Output fields: `address`, `priceText`, `price`, `beds`, `baths`, `livingArea`, `homeType`, `status`, `daysOnZillow`, `brokerName`, `url`
 
-## Fotocasa Scraper: Spain Homes for Sale and Rent
-
-- Actor ID: `v0iddo/fotocasa-scraper`
-- Store page: https://apify.com/v0iddo/fotocasa-scraper
-- Price: $0.77 per 1,000 results, nothing per run
-
-Fotocasa scraper for property listings for sale or to rent across Spain: price, price drop, rooms, bathrooms, surface, floor, features, neighbourhood and city, coordinates, photos, agency and publication date.
-
-Example input:
-
-```json
-{
-  "searchUrls": [
-    "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/todas-las-zonas/l"
-  ],
-  "channel": "buy",
-  "maxItems": 20
-}
-```
-
-Output fields: `propertyId`, `address`, `price`, `rentPeriod`, `propertyType`, `rooms`, `bathrooms`, `surfaceM2`, `sellerType`, `agency`, `publishedAt`, `url`
-
 ## Rightmove Scraper: UK Property for Sale and to Rent
 
 - Actor ID: `v0iddo/rightmove-scraper`
@@ -67,3 +45,25 @@ Example input:
 ```
 
 Output fields: `propertyId`, `displayAddress`, `priceText`, `price`, `currency`, `bedrooms`, `bathrooms`, `propertyType`, `propertySubType`, `agent`, `addedOrReduced`, `image`, `url`
+
+## Fotocasa Scraper: Spain Homes for Sale and Rent
+
+- Actor ID: `v0iddo/fotocasa-scraper`
+- Store page: https://apify.com/v0iddo/fotocasa-scraper
+- Price: $0.77 per 1,000 results, nothing per run
+
+Fotocasa scraper for property listings for sale or to rent across Spain: price, price drop, rooms, bathrooms, surface, floor, features, neighbourhood and city, coordinates, photos, agency and publication date.
+
+Example input:
+
+```json
+{
+  "searchUrls": [
+    "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/todas-las-zonas/l"
+  ],
+  "channel": "buy",
+  "maxItems": 20
+}
+```
+
+Output fields: `propertyId`, `address`, `price`, `rentPeriod`, `propertyType`, `rooms`, `bathrooms`, `surfaceM2`, `sellerType`, `agency`, `publishedAt`, `url`
