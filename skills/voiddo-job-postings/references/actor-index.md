@@ -114,6 +114,29 @@ Example input:
 
 Output fields: `title`, `company`, `locations`, `workplace`, `salaryMin`, `salaryMax`, `salaryCurrency`, `equityMin`, `companyStage`, `postedAt`, `url`
 
+## Greenhouse Jobs API and Scraper: Job Postings by Company
+
+- Actor ID: `v0iddo/greenhouse-public-jobs`
+- Store page: https://apify.com/v0iddo/greenhouse-public-jobs
+- Price: $0.20 per 1,000 results, nothing per run
+
+Greenhouse jobs API and scraper.
+
+Example input:
+
+```json
+{
+  "companies": [
+    "stripe",
+    "airbnb",
+    "vercel"
+  ],
+  "maxJobsPerCompany": 20
+}
+```
+
+Output fields: `company`, `companyName`, `jobId`, `internalJobId`, `title`, `location`, `departments`, `offices`, `language`, `requisitionId`, `firstPublished`, `updatedAt`
+
 ## Ashby Jobs API and Scraper: Job Postings by Company
 
 - Actor ID: `v0iddo/ashby-public-jobs`
@@ -135,31 +158,6 @@ Example input:
 ```
 
 Output fields: `company`, `jobId`, `title`, `location`, `employmentType`, `team`, `department`, `applyUrl`, `publishedAt`, `updatedAt`, `isRemote`, `descriptionPlain`
-
-## ATS Jobs Scraper: Greenhouse, Lever, Workday, Ashby
-
-- Actor ID: `v0iddo/ats-jobs-scraper`
-- Store page: https://apify.com/v0iddo/ats-jobs-scraper
-- Price: $3.00 + $0.005/start per 1,000 results
-
-ATS jobs scraper for career site jobs from 11 systems: Greenhouse, Lever, Workday, Ashby, SmartRecruiters, Workable and more.
-
-Example input:
-
-```json
-{
-  "companies": [
-    "https://job-boards.greenhouse.io/discord",
-    "https://jobs.lever.co/spotify",
-    "https://apply.workable.com/huggingface"
-  ],
-  "includeDescription": true,
-  "maxItems": 50,
-  "maxJobsPerCompany": 20
-}
-```
-
-Output fields: `ats`, `company`, `title`, `department`, `location`, `remote`, `workplaceType`, `employmentType`, `postedAt`, `salaryMin`, `salaryMax`, `salaryCurrency`, `url`
 
 ## Instahyre Jobs Scraper
 
@@ -186,6 +184,31 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `skills`, `companyEmployees`, `postedDate`, `url`
 
+## ATS Jobs Scraper: Greenhouse, Lever, Workday, Ashby
+
+- Actor ID: `v0iddo/ats-jobs-scraper`
+- Store page: https://apify.com/v0iddo/ats-jobs-scraper
+- Price: $3.00 + $0.005/start per 1,000 results
+
+ATS jobs scraper for career site jobs from 11 systems: Greenhouse, Lever, Workday, Ashby, SmartRecruiters, Workable and more.
+
+Example input:
+
+```json
+{
+  "companies": [
+    "https://job-boards.greenhouse.io/discord",
+    "https://jobs.lever.co/spotify",
+    "https://apply.workable.com/huggingface"
+  ],
+  "includeDescription": true,
+  "maxItems": 50,
+  "maxJobsPerCompany": 20
+}
+```
+
+Output fields: `ats`, `company`, `title`, `department`, `location`, `remote`, `workplaceType`, `employmentType`, `postedAt`, `salaryMin`, `salaryMax`, `salaryCurrency`, `url`
+
 ## Workday Jobs Scraper: Salary, Dates, Remote
 
 - Actor ID: `v0iddo/workday-jobs-scraper`
@@ -209,52 +232,6 @@ Example input:
 ```
 
 Output fields: `ats`, `company`, `title`, `location`, `country`, `remote`, `workplaceType`, `employmentType`, `postedAt`, `salaryMin`, `salaryMax`, `salaryCurrency`, `url`
-
-## Greenhouse Jobs API and Scraper: Job Postings by Company
-
-- Actor ID: `v0iddo/greenhouse-public-jobs`
-- Store page: https://apify.com/v0iddo/greenhouse-public-jobs
-- Price: $0.20 per 1,000 results, nothing per run
-
-Greenhouse jobs API and scraper.
-
-Example input:
-
-```json
-{
-  "companies": [
-    "stripe",
-    "airbnb",
-    "vercel"
-  ],
-  "maxJobsPerCompany": 20
-}
-```
-
-Output fields: `company`, `companyName`, `jobId`, `internalJobId`, `title`, `location`, `departments`, `offices`, `language`, `requisitionId`, `firstPublished`, `updatedAt`
-
-## Reed Jobs Scraper
-
-- Actor ID: `v0iddo/reed-jobs-scraper`
-- Store page: https://apify.com/v0iddo/reed-jobs-scraper
-- Price: $0.42 per 1,000 results, nothing per run
-
-Reed jobs scraper for UK job postings from reed.co.uk: title, company, agency or employer, place, county, region, postcode, salary range and period, job type, full or part time, remote or hybrid, posting and expiry dates, sector, skills and the description.
-
-Example input:
-
-```json
-{
-  "searchTerms": [
-    "data analyst"
-  ],
-  "location": "London",
-  "includeDetails": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `advertiser`, `location`, `salaryText`, `salaryMin`, `salaryMax`, `salaryPeriod`, `salaryCurrency`, `jobType`, `workingOption`, `postedAt`, `expiresAt`, `url`
 
 ## Computrabajo Job Alerts: New Jobs to Slack or Webhook
 
@@ -281,6 +258,29 @@ Example input:
 ```
 
 Output fields: `changeType`, `title`, `company`, `city`, `country`, `salaryText`, `workMode`, `changedFields`, `firstSeenAt`, `url`
+
+## Reed Jobs Scraper
+
+- Actor ID: `v0iddo/reed-jobs-scraper`
+- Store page: https://apify.com/v0iddo/reed-jobs-scraper
+- Price: $0.42 per 1,000 results, nothing per run
+
+Reed jobs scraper for UK job postings from reed.co.uk: title, company, agency or employer, place, county, region, postcode, salary range and period, job type, full or part time, remote or hybrid, posting and expiry dates, sector, skills and the description.
+
+Example input:
+
+```json
+{
+  "searchTerms": [
+    "data analyst"
+  ],
+  "location": "London",
+  "includeDetails": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `advertiser`, `location`, `salaryText`, `salaryMin`, `salaryMax`, `salaryPeriod`, `salaryCurrency`, `jobType`, `workingOption`, `postedAt`, `expiresAt`, `url`
 
 ## Computrabajo Scraper
 
@@ -770,3 +770,25 @@ Example input:
 ```
 
 Output fields: `title`, `domain`, `commitment`, `rateMin`, `rateMax`, `ratePer`, `hoursPerWeek`, `location`, `postedAt`, `url`
+
+## Seek Scraper: Jobs in Australia and New Zealand with Salaries
+
+- Actor ID: `v0iddo/seek-scraper`
+- Store page: https://apify.com/v0iddo/seek-scraper
+- Price: $1.50 per 1,000 results, nothing per run
+
+Seek scraper for job ads on seek.com.au and seek.co.nz, no login: title, company, place, salary with min, max and period, work type, work arrangement, classification, listing date and link.
+
+Example input:
+
+```json
+{
+  "searchTerms": [
+    "developer"
+  ],
+  "location": "Sydney NSW",
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `location`, `salary`, `workType`, `workArrangement`, `classification`, `listedAt`, `url`

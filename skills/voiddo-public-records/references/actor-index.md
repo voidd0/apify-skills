@@ -2,27 +2,6 @@
 
 Every Actor below is public on the Apify Store. The example input is the one on its Store page, run every day by Apify's own test; output fields are the Actor's overview columns.
 
-## Insider Trades Scraper: SEC EDGAR Form 4 by Ticker
-
-- Actor ID: `v0iddo/sec-form4-insider-trades`
-- Store page: https://apify.com/v0iddo/sec-form4-insider-trades
-- Price: $1.70 per 1,000 results, nothing per run
-
-Pull clean, parsed Form 4 insider trades from SEC EDGAR by ticker.
-
-Example input:
-
-```json
-{
-  "tickers": [
-    "AAPL",
-    "META"
-  ]
-}
-```
-
-Output fields: `ticker`, `companyCik`, `companyName`, `insiderName`, `insiderCik`, `insiderRoles`, `officerTitle`, `accessionNumber`, `filingDate`, `periodOfReport`, `filingUrl`, `xmlUrl`
-
 ## SEC 8-K Scraper: Material Events by Ticker
 
 - Actor ID: `v0iddo/sec-8k-material-events-tracker`
@@ -138,6 +117,27 @@ Example input:
 ```
 
 Output fields: `snapshotAt`, `documentNumber`, `title`, `type`, `subtype`, `action`, `abstract`, `publicationDate`, `signingDate`, `effectiveOn`, `commentsCloseOn`, `agencies`
+
+## Insider Trades Scraper: SEC EDGAR Form 4 by Ticker
+
+- Actor ID: `v0iddo/sec-form4-insider-trades`
+- Store page: https://apify.com/v0iddo/sec-form4-insider-trades
+- Price: $1.70 per 1,000 results, nothing per run
+
+Pull clean, parsed Form 4 insider trades from SEC EDGAR by ticker.
+
+Example input:
+
+```json
+{
+  "tickers": [
+    "AAPL",
+    "META"
+  ]
+}
+```
+
+Output fields: `ticker`, `companyCik`, `companyName`, `insiderName`, `insiderCik`, `insiderRoles`, `officerTitle`, `accessionNumber`, `filingDate`, `periodOfReport`, `filingUrl`, `xmlUrl`
 
 ## SEC 13F Scraper: Institutional Holdings by Filer
 

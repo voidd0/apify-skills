@@ -149,7 +149,7 @@ Output fields: `country_currency_desc`, `exchange_rate`, `record_date`
 - Store page: https://apify.com/v0iddo/internshala-scraper
 - Price: $0.26 per 1,000 results, nothing per run
 
-Scrape internshala.com for internships and fresher jobs: title, company, location, stipend, duration, work-from-home flag, and direct URL.
+Internshala scraper for internships and fresher jobs on internshala.com: title, company, location, stipend, duration, work from home flag, and direct URL.
 
 Example input:
 
@@ -187,6 +187,30 @@ Example input:
 ```
 
 Output fields: `imageUrl`, `text`, `confidence`, `wordCount`, `width`, `height`, `language`, `imageEvents`, `error`, `source`
+
+## Bulk File Downloader and Image Downloader: Web Pages, PDFs
+
+- Actor ID: `v0iddo/bulk-file-downloader`
+- Store page: https://apify.com/v0iddo/bulk-file-downloader
+- Price: $2.00 per 1,000 results, nothing per run
+
+Bulk file downloader: saves the files of links, web pages, a CSV or Google Sheet, or another actor's dataset: images, video, audio, PDFs, documents, archives.
+
+Example input:
+
+```json
+{
+  "pageUrls": [
+    "https://en.wikipedia.org/wiki/Hummingbird"
+  ],
+  "fileTypes": [
+    "image"
+  ],
+  "maxItems": 20
+}
+```
+
+Output fields: `fileUrl`, `fileName`, `fileType`, `fileBytes`, `imageWidth`, `imageHeight`, `altText`, `url`, `error`
 
 ## Coles Scraper: Specials and Unit Prices
 
@@ -231,52 +255,6 @@ Example input:
 
 Output fields: `channel`, `postId`, `date`, `text`, `views`, `reactionsTotal`, `mediaType`, `forwardedFrom`, `url`
 
-## Bulk File Downloader and Image Downloader: Web Pages, PDFs
-
-- Actor ID: `v0iddo/bulk-file-downloader`
-- Store page: https://apify.com/v0iddo/bulk-file-downloader
-- Price: $2.00 per 1,000 results, nothing per run
-
-Bulk file downloader: saves the files of links, web pages, a CSV or Google Sheet, or another actor's dataset: images, video, audio, PDFs, documents, archives.
-
-Example input:
-
-```json
-{
-  "pageUrls": [
-    "https://en.wikipedia.org/wiki/Hummingbird"
-  ],
-  "fileTypes": [
-    "image"
-  ],
-  "maxItems": 20
-}
-```
-
-Output fields: `fileUrl`, `fileName`, `fileType`, `fileBytes`, `imageWidth`, `imageHeight`, `altText`, `url`, `error`
-
-## Google Autocomplete Scraper: Keyword Suggestions
-
-- Actor ID: `v0iddo/google-autocomplete-scraper`
-- Store page: https://apify.com/v0iddo/google-autocomplete-scraper
-- Price: $0.77 per 1,000 results, nothing per run
-
-Google Autocomplete scraper for search suggestions of any keyword list, with position and relevance score.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "running shoes"
-  ],
-  "expand": "alphabet",
-  "maxItems": 20
-}
-```
-
-Output fields: `seed`, `query`, `suggestion`, `position`, `relevance`, `type`, `language`, `country`
-
 ## Google Trends Trending Now
 
 - Actor ID: `v0iddo/google-trends-trending-now`
@@ -299,6 +277,28 @@ Example input:
 ```
 
 Output fields: `trend`, `geo`, `searchVolumeText`, `increasePercent`, `startedAt`, `active`, `category`, `relatedQueries`, `news`, `trendUrl`
+
+## Google Autocomplete Scraper: Keyword Suggestions
+
+- Actor ID: `v0iddo/google-autocomplete-scraper`
+- Store page: https://apify.com/v0iddo/google-autocomplete-scraper
+- Price: $0.77 per 1,000 results, nothing per run
+
+Google Autocomplete scraper for search suggestions of any keyword list, with position and relevance score.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "running shoes"
+  ],
+  "expand": "alphabet",
+  "maxItems": 20
+}
+```
+
+Output fields: `seed`, `query`, `suggestion`, `position`, `relevance`, `type`, `language`, `country`
 
 ## Video Frame Extractor: Extract Frames from Video, Thumbnails
 
@@ -441,7 +441,7 @@ Output fields: `rank`, `rootDomain`, `daScore`, `linkingRootDomains`, `externalU
 
 - Actor ID: `v0iddo/y-combinator-scraper`
 - Store page: https://apify.com/v0iddo/y-combinator-scraper
-- Price: $1.27 per 1,000 results, nothing per run
+- Price: $0.85 per 1,000 results, nothing per run
 
 Y Combinator scraper for the public company directory: name, batch, status, industries, location, website, one liner, team size, open job count, and YC profile link.
 
@@ -517,7 +517,7 @@ Output fields: `index`, `file_url`, `filename`, `mime`, `bytes`, `credits`, `ms`
 - Store page: https://apify.com/v0iddo/seo-audit
 - Price: $6.80 per 1,000 results, nothing per run
 
-Audit the on-page SEO of any public web pages: title, meta description, headings, canonical, indexability, structured data types, image alt text, link counts and social tags, with a list of issues and a 0 to 100 score per page.
+On page SEO audit for any public web pages: title, meta description, headings, canonical, indexability, structured data types, image alt text, link counts and social tags, with a list of issues and a 0 to 100 score per page.
 
 Example input:
 
@@ -652,7 +652,7 @@ Output fields: `name`, `startDate`, `endDate`, `locationType`, `city`, `fullAddr
 - Store page: https://apify.com/v0iddo/apna-co-scraper
 - Price: $0.78 per 1,000 results, nothing per run
 
-Scrape job listings from Apna.co in India: title, company, city and area, monthly salary range in INR, office, field or work from home, full or part time, experience and link.
+Apna.co scraper for job listings in India: title, company, city and area, monthly salary range in INR, office, field or work from home, full or part time, experience and link.
 
 Example input:
 
@@ -669,6 +669,48 @@ Example input:
 ```
 
 Output fields: `title`, `companyName`, `city`, `location`, `salaryMin`, `salaryMax`, `workMode`, `workType`, `experience`, `englishLevel`, `url`
+
+## Bluesky Scraper
+
+- Actor ID: `v0iddo/bluesky-scraper`
+- Store page: https://apify.com/v0iddo/bluesky-scraper
+- Price: $0.78 per 1,000 results, nothing per run
+
+Scrape public Bluesky accounts: posts with text, like count, repost count, reply count, language, media flag, and timestamp.
+
+Example input:
+
+```json
+{
+  "handles": [
+    "bsky.app"
+  ],
+  "postsPerHandle": 20,
+  "maxItems": 20
+}
+```
+
+Output fields: `postUri`, `url`, `handle`, `did`, `text`, `likeCount`, `repostCount`, `replyCount`, `indexedAt`, `hasMedia`, `lang`
+
+## ForexFactory Economic Calendar Scraper
+
+- Actor ID: `v0iddo/forexfactory-economic-calendar`
+- Store page: https://apify.com/v0iddo/forexfactory-economic-calendar
+- Price: $1.13 per 1,000 results, nothing per run
+
+Scrape the ForexFactory economic calendar into rows with date, time (ET), currency, impact level, event name, actual, forecast, and previous values.
+
+Example input:
+
+```json
+{
+  "dateFrom": "2026-11-10",
+  "dateTo": "2026-11-16",
+  "maxItems": 20
+}
+```
+
+Output fields: `eventDate`, `time`, `currency`, `impact`, `event`, `actual`, `forecast`, `previous`, `url`
 
 ## Made-in-China.com Product Scraper
 
@@ -711,26 +753,6 @@ Example input:
 
 Output fields: `index`, `query`, `ldhName`, `registrar`, `events`, `age_days`, `days_to_expiry`, `status`, `nameservers`, `dnssec`
 
-## ForexFactory Economic Calendar Scraper
-
-- Actor ID: `v0iddo/forexfactory-economic-calendar`
-- Store page: https://apify.com/v0iddo/forexfactory-economic-calendar
-- Price: $1.13 per 1,000 results, nothing per run
-
-Scrape the ForexFactory economic calendar into rows with date, time (ET), currency, impact level, event name, actual, forecast, and previous values.
-
-Example input:
-
-```json
-{
-  "dateFrom": "2026-11-10",
-  "dateTo": "2026-11-16",
-  "maxItems": 20
-}
-```
-
-Output fields: `eventDate`, `time`, `currency`, `impact`, `event`, `actual`, `forecast`, `previous`, `url`
-
 ## North Data Scraper
 
 - Actor ID: `v0iddo/north-data-scraper`
@@ -760,28 +782,6 @@ Example input:
 ```
 
 Output fields: `name`, `registerNumber`, `registerCourt`, `leiCode`, `street`, `city`, `postalCode`, `country`, `foundingDate`, `corporatePurpose`, `officerCount`, `url`
-
-## Bluesky Scraper
-
-- Actor ID: `v0iddo/bluesky-scraper`
-- Store page: https://apify.com/v0iddo/bluesky-scraper
-- Price: $0.78 per 1,000 results, nothing per run
-
-Scrape public Bluesky accounts: posts with text, like count, repost count, reply count, language, media flag, and timestamp.
-
-Example input:
-
-```json
-{
-  "handles": [
-    "bsky.app"
-  ],
-  "postsPerHandle": 20,
-  "maxItems": 20
-}
-```
-
-Output fields: `postUri`, `url`, `handle`, `did`, `text`, `likeCount`, `repostCount`, `replyCount`, `indexedAt`, `hasMedia`, `lang`
 
 ## Reclame Aqui Scraper: Complaints and Company Reputation
 
@@ -892,6 +892,29 @@ Example input:
 
 Output fields: `restaurantId`, `name`, `slug`, `country`, `cuisines`, `logoUrl`, `url`, `searchTerm`
 
+## Sitemap URL Extractor: Robots.txt and Sitemap Index to URLs
+
+- Actor ID: `v0iddo/sitemap-url-extractor`
+- Store page: https://apify.com/v0iddo/sitemap-url-extractor
+- Price: $1.00 per 1,000 results, nothing per run
+
+Sitemap URL extractor and sitemap index crawler.
+
+Example input:
+
+```json
+{
+  "domains": [
+    "stripe.com",
+    "shopify.com",
+    "vercel.com"
+  ],
+  "maxUrlsPerDomain": 20
+}
+```
+
+Output fields: `domain`, `url`, `lastmod`, `changefreq`, `priority`, `source`
+
 ## Karriere.at Scraper: Austrian Jobs with Salaries
 
 - Actor ID: `v0iddo/karriere-at-scraper`
@@ -916,29 +939,6 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `employmentType`, `salaryText`, `salaryMin`, `salaryMax`, `salaryPeriod`, `homeOffice`, `companySize`, `postedDate`, `url`
-
-## Sitemap URL Extractor: Robots.txt and Sitemap Index to URLs
-
-- Actor ID: `v0iddo/sitemap-url-extractor`
-- Store page: https://apify.com/v0iddo/sitemap-url-extractor
-- Price: $1.00 per 1,000 results, nothing per run
-
-Sitemap URL extractor and sitemap index crawler.
-
-Example input:
-
-```json
-{
-  "domains": [
-    "stripe.com",
-    "shopify.com",
-    "vercel.com"
-  ],
-  "maxUrlsPerDomain": 20
-}
-```
-
-Output fields: `domain`, `url`, `lastmod`, `changefreq`, `priority`, `source`
 
 ## Substack Newsletter Scraper
 
@@ -1079,28 +1079,6 @@ Example input:
 
 Output fields: `title`, `brandName`, `status`, `filedAt`, `topic`, `category`, `rating`, `replyMinutes`, `views`, `text`, `url`
 
-## PeoplePerHour Job Scraper
-
-- Actor ID: `v0iddo/peopleperhour-job-scraper`
-- Store page: https://apify.com/v0iddo/peopleperhour-job-scraper
-- Price: $0.85 per 1,000 results, nothing per run
-
-PeoplePerHour job scraper for freelance job listings from category pages, or the jobs that hold your search words: title, description, budget, currency, project type, category, proposal count, posted date, expiry date and job URL.
-
-Example input:
-
-```json
-{
-  "categorySlugs": [
-    "technology"
-  ],
-  "maxPages": 1,
-  "maxItems": 20
-}
-```
-
-Output fields: `jobId`, `title`, `budget`, `currency`, `projectType`, `category`, `subCategory`, `proposalCount`, `postedAt`, `expiresAt`, `description`, `url`, `searchTerm`
-
 ## JustJoin.it Scraper: Poland IT Jobs and Salaries
 
 - Actor ID: `v0iddo/justjoin-it`
@@ -1122,6 +1100,28 @@ Example input:
 ```
 
 Output fields: `title`, `companyName`, `city`, `workMode`, `seniority`, `skills`, `salaryFrom`, `salaryTo`, `currency`, `salaryInterval`, `salaryType`, `contractType`, `publishedAt`, `url`
+
+## PeoplePerHour Job Scraper
+
+- Actor ID: `v0iddo/peopleperhour-job-scraper`
+- Store page: https://apify.com/v0iddo/peopleperhour-job-scraper
+- Price: $0.85 per 1,000 results, nothing per run
+
+PeoplePerHour job scraper for freelance job listings from category pages, or the jobs that hold your search words: title, description, budget, currency, project type, category, proposal count, posted date, expiry date and job URL.
+
+Example input:
+
+```json
+{
+  "categorySlugs": [
+    "technology"
+  ],
+  "maxPages": 1,
+  "maxItems": 20
+}
+```
+
+Output fields: `jobId`, `title`, `budget`, `currency`, `projectType`, `category`, `subCategory`, `proposalCount`, `postedAt`, `expiresAt`, `description`, `url`, `searchTerm`
 
 ## StubHub Event and Ticket Scraper
 
@@ -1259,27 +1259,6 @@ Example input:
 
 Output fields: `productId`, `name`, `brand`, `category`, `price`, `mrp`, `discountPercent`, `rating`, `ratingCount`, `inStock`, `imageUrl`, `productUrl`
 
-## Time Zone Converter: IANA Zones, DST, Offsets, Batch
-
-- Actor ID: `v0iddo/time-zone-converter`
-- Store page: https://apify.com/v0iddo/time-zone-converter
-- Price: $1.17 per 1,000 results, nothing per run
-
-Convert a date and time between IANA time zones with exact daylight-saving handling, inspect a zone's offset and transitions, or list a country's zones.
-
-Example input:
-
-```json
-{
-  "op": "convert",
-  "datetime": "2026-03-29T01:30:00",
-  "from_tz": "Europe/Berlin",
-  "to_tz": "America/New_York"
-}
-```
-
-Output fields: `index`, `input`, `from_tz`, `output`, `offset_from`, `offset_to`, `dst_to`, `day_offset`
-
 ## TheFork Restaurant Reviews Scraper
 
 - Actor ID: `v0iddo/thefork-restaurant-reviews-scraper`
@@ -1300,6 +1279,27 @@ Example input:
 ```
 
 Output fields: `restaurantId`, `name`, `cuisine`, `address`, `rating`, `reviewCount`, `avgPriceEur`, `priceRangeLevel`, `distinctions`, `imageUrl`, `url`
+
+## Time Zone Converter: IANA Zones, DST, Offsets, Batch
+
+- Actor ID: `v0iddo/time-zone-converter`
+- Store page: https://apify.com/v0iddo/time-zone-converter
+- Price: $1.17 per 1,000 results, nothing per run
+
+Convert a date and time between IANA time zones with exact daylight-saving handling, inspect a zone's offset and transitions, or list a country's zones.
+
+Example input:
+
+```json
+{
+  "op": "convert",
+  "datetime": "2026-03-29T01:30:00",
+  "from_tz": "Europe/Berlin",
+  "to_tz": "America/New_York"
+}
+```
+
+Output fields: `index`, `input`, `from_tz`, `output`, `offset_from`, `offset_to`, `dst_to`, `day_offset`
 
 ## CarGurus Zipcode Search Scraper
 
@@ -1367,6 +1367,26 @@ Example input:
 
 Output fields: `productId`, `title`, `consoleName`, `loosePrice`, `cibPrice`, `newPrice`, `imageUrl`, `url`
 
+## Djinni.co Job Scraper: Tech Jobs with Salary
+
+- Actor ID: `v0iddo/djinni-co-job-scraper`
+- Store page: https://apify.com/v0iddo/djinni-co-job-scraper
+- Price: $0.81 per 1,000 results, nothing per run
+
+Djinni.co job scraper for tech job listings: title, company, category, salary range, experience, employment type, location, date posted, and direct link.
+
+Example input:
+
+```json
+{
+  "primaryKeyword": "Python",
+  "maxPages": 1,
+  "maxItems": 20
+}
+```
+
+Output fields: `jobId`, `title`, `companyName`, `category`, `employmentType`, `salaryMin`, `salaryMax`, `experienceMonths`, `location`, `datePosted`, `jobUrl`, `description`
+
 ## Meteojob Scraper: French Jobs with Salaries
 
 - Actor ID: `v0iddo/meteojob-scraper`
@@ -1392,6 +1412,28 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `contractType`, `salaryText`, `salaryMin`, `salaryMax`, `salaryPeriod`, `telework`, `experienceLevels`, `postedDate`, `url`
 
+## CapCut Trending Templates Scraper
+
+- Actor ID: `v0iddo/capcut-trending-templates-scraper`
+- Store page: https://apify.com/v0iddo/capcut-trending-templates-scraper
+- Price: $1.61 per 1,000 results, nothing per run
+
+Capcut trending templates scraper for category pages on capcut.com.
+
+Example input:
+
+```json
+{
+  "categories": [
+    "editors-pick"
+  ],
+  "maxPages": 1,
+  "maxItems": 20
+}
+```
+
+Output fields: `templateId`, `title`, `category`, `useCount`, `likeCount`, `durationMs`, `description`, `coverImageUrl`, `previewVideoUrl`, `templateUrl`, `createdAt`
+
 ## Posh.vip Scraper: Events, Ticket Prices and Organizers
 
 - Actor ID: `v0iddo/posh-vip-scraper`
@@ -1416,47 +1458,6 @@ Example input:
 
 Output fields: `title`, `startLocal`, `venueName`, `city`, `price`, `soldOut`, `organizerName`, `category`, `url`
 
-## Djinni.co Job Scraper: Tech Jobs with Salary
-
-- Actor ID: `v0iddo/djinni-co-job-scraper`
-- Store page: https://apify.com/v0iddo/djinni-co-job-scraper
-- Price: $0.81 per 1,000 results, nothing per run
-
-Djinni.co job scraper for tech job listings: title, company, category, salary range, experience, employment type, location, date posted, and direct link.
-
-Example input:
-
-```json
-{
-  "primaryKeyword": "Python",
-  "maxPages": 1,
-  "maxItems": 20
-}
-```
-
-Output fields: `jobId`, `title`, `companyName`, `category`, `employmentType`, `salaryMin`, `salaryMax`, `experienceMonths`, `location`, `datePosted`, `jobUrl`, `description`
-
-## Eluta.ca Job Scraper
-
-- Actor ID: `v0iddo/eluta-ca-job-scraper`
-- Store page: https://apify.com/v0iddo/eluta-ca-job-scraper
-- Price: $0.77 per 1,000 results, nothing per run
-
-Scrape Canadian job listings from eluta.ca by keyword and location.
-
-Example input:
-
-```json
-{
-  "keyword": "software developer",
-  "location": "Toronto ON",
-  "maxPages": 2,
-  "maxItems": 20
-}
-```
-
-Output fields: `jobId`, `title`, `employer`, `location`, `remote`, `salaryMin`, `salaryMax`, `topEmployer`, `snippet`, `lastSeen`, `url`
-
 ## Rbauction Scraper: Ritchie Bros Heavy Equipment Auction Lots
 
 - Actor ID: `v0iddo/rbauction-scraper`
@@ -1478,27 +1479,26 @@ Example input:
 
 Output fields: `title`, `make`, `model`, `year`, `usageHours`, `currentBid`, `currency`, `auctionEnd`, `city`, `country`, `url`
 
-## CapCut Trending Templates Scraper
+## Eluta.ca Job Scraper
 
-- Actor ID: `v0iddo/capcut-trending-templates-scraper`
-- Store page: https://apify.com/v0iddo/capcut-trending-templates-scraper
-- Price: $1.61 per 1,000 results, nothing per run
+- Actor ID: `v0iddo/eluta-ca-job-scraper`
+- Store page: https://apify.com/v0iddo/eluta-ca-job-scraper
+- Price: $0.77 per 1,000 results, nothing per run
 
-Capcut trending templates scraper for category pages on capcut.com.
+Scrape Canadian job listings from eluta.ca by keyword and location.
 
 Example input:
 
 ```json
 {
-  "categories": [
-    "editors-pick"
-  ],
-  "maxPages": 1,
+  "keyword": "software developer",
+  "location": "Toronto ON",
+  "maxPages": 2,
   "maxItems": 20
 }
 ```
 
-Output fields: `templateId`, `title`, `category`, `useCount`, `likeCount`, `durationMs`, `description`, `coverImageUrl`, `previewVideoUrl`, `templateUrl`, `createdAt`
+Output fields: `jobId`, `title`, `employer`, `location`, `remote`, `salaryMin`, `salaryMax`, `topEmployer`, `snippet`, `lastSeen`, `url`
 
 ## Screener.in Stock Fundamentals Scraper
 
@@ -1573,30 +1573,6 @@ Example input:
 ```
 
 Output fields: `name`, `brand`, `price`, `cardPrice`, `originalPrice`, `discountPercent`, `rating`, `reviewsCount`, `sellerName`, `url`
-
-## Wongnai Scraper: Thailand Restaurants, Ratings and Reviews
-
-- Actor ID: `v0iddo/wongnai-scraper`
-- Store page: https://apify.com/v0iddo/wongnai-scraper
-- Price: $2.55 per 1,000 results, nothing per run
-
-Wongnai scraper for Thailand: restaurants, cafes, spas, hotels and shops by keyword and place, with rating, review and rating counts, price range, categories, district, province, hours and ranking, or the reviews of each business with rating, date and text.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "sushi"
-  ],
-  "locations": [
-    "Chiang Mai"
-  ],
-  "maxItems": 20
-}
-```
-
-Output fields: `name`, `type`, `categories`, `rating`, `ratingCount`, `reviewCount`, `priceRange`, `district`, `province`, `rank`, `rankList`, `url`
 
 ## Homeless.co.il Scraper: Israel Homes for Sale and Rent
 
@@ -1687,6 +1663,30 @@ Example input:
 ```
 
 Output fields: `jobId`, `title`, `company`, `city`, `industry`, `employmentType`, `datePosted`, `validThrough`, `salaryMin`, `salaryMax`, `url`
+
+## Wongnai Scraper: Thailand Restaurants, Ratings and Reviews
+
+- Actor ID: `v0iddo/wongnai-scraper`
+- Store page: https://apify.com/v0iddo/wongnai-scraper
+- Price: $2.55 per 1,000 results, nothing per run
+
+Wongnai scraper for Thailand: restaurants, cafes, spas, hotels and shops by keyword and place, with rating, review and rating counts, price range, categories, district, province, hours and ranking, or the reviews of each business with rating, date and text.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "sushi"
+  ],
+  "locations": [
+    "Chiang Mai"
+  ],
+  "maxItems": 20
+}
+```
+
+Output fields: `name`, `type`, `categories`, `rating`, `ratingCount`, `reviewCount`, `priceRange`, `district`, `province`, `rank`, `rankList`, `url`
 
 ## FreeJobAlert Scraper: India Government Job Notifications
 
@@ -1805,6 +1805,25 @@ Example input:
 
 Output fields: `name`, `url`, `country`, `city`, `teamSize`, `avgRating`, `reviewCount`, `budgetMinEur`, `budgetMaxEur`, `services`, `languages`, `verified`
 
+## GeBIZ Scraper: Singapore Government Tenders and Awards
+
+- Actor ID: `v0iddo/gebiz-scraper`
+- Store page: https://apify.com/v0iddo/gebiz-scraper
+- Price: $2.00 per 1,000 results, nothing per run
+
+GeBIZ scraper for Singapore government procurement: open tenders and quotations with agency, category, published and closing time, plus awarded notices with the supplier company, award value and date.
+
+Example input:
+
+```json
+{
+  "status": "open",
+  "maxItems": 20
+}
+```
+
+Output fields: `documentNo`, `noticeType`, `status`, `title`, `agency`, `category`, `publishedAt`, `closingAt`, `awardedTo`, `awardValue`, `awardedAt`, `url`
+
 ## FreeWork Scraper: French IT Missions and Day Rates
 
 - Actor ID: `v0iddo/freework-scraper`
@@ -1830,24 +1849,26 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `contracts`, `remoteMode`, `dailyRateMin`, `dailyRateMax`, `salaryMin`, `salaryMax`, `durationText`, `postedDate`, `url`
 
-## GeBIZ Scraper: Singapore Government Tenders and Awards
+## Gumroad Scraper: Digital Products, Prices and Ratings
 
-- Actor ID: `v0iddo/gebiz-scraper`
-- Store page: https://apify.com/v0iddo/gebiz-scraper
-- Price: $2.00 per 1,000 results, nothing per run
+- Actor ID: `v0iddo/gumroad-scraper`
+- Store page: https://apify.com/v0iddo/gumroad-scraper
+- Price: $4.90 per 1,000 results, nothing per run
 
-GeBIZ scraper for Singapore government procurement: open tenders and quotations with agency, category, published and closing time, plus awarded notices with the supplier company, award value and date.
+Gumroad scraper for digital products on Discover: name, price and currency, pay what you want, type, rating and count, rank and link.
 
 Example input:
 
 ```json
 {
-  "status": "open",
+  "searchQueries": [
+    "notion template"
+  ],
   "maxItems": 20
 }
 ```
 
-Output fields: `documentNo`, `noticeType`, `status`, `title`, `agency`, `category`, `publishedAt`, `closingAt`, `awardedTo`, `awardValue`, `awardedAt`, `url`
+Output fields: `name`, `price`, `currency`, `isPayWhatYouWant`, `productType`, `ratingAverage`, `ratingCount`, `position`, `thumbnailUrl`, `url`
 
 ## HTML to Image Converter: Convert HTML to PNG, JPG and WEBP
 
