@@ -56,8 +56,8 @@ Out of scope (the boundary): Downloading app binaries: out of scope.
 | --- | --- | --- |
 | Google Play scraper for app details: title, developer, rating, ratings count, installs, price, genre, conte... | `v0iddo/google-play-scraper` | $0.17 |
 | Scrape Apple App Store reviews and ratings for any iOS app, storefront by storefront. | `v0iddo/app-store-reviews-tracker` | $0.09 |
+| Scrape the Apple App Store in one actor. | `v0iddo/app-store-app-metadata` | $0.41 |
 | Pull every app under an Apple App Store developer identifier (artistId). | `v0iddo/itunes-developer-portfolio` | $2.38 |
-| Snapshot Apple App Store app metadata via the public iTunes Lookup API. | `v0iddo/app-store-app-metadata` | $0.41 |
 | Pull the Apple App Store top charts of paid apps and apps at no cost for any storefront country, up to 100... | `v0iddo/app-store-top-charts` | $0.10 |
 | Snapshot Chrome Web Store extension metadata via the public listing page. | `v0iddo/chrome-webstore-extensions` | $0.50 |
 | Snapshot Android app metadata from Google Play for any package name, in any country. | `v0iddo/google-play-app-metadata` | $0.50 |
@@ -67,7 +67,7 @@ Out of scope (the boundary): Downloading app binaries: out of scope.
 
 ## Other ways to call them
 
-- Apify MCP server, only these Actors as tools: `https://mcp.apify.com/?actors=v0iddo/google-play-scraper,v0iddo/app-store-reviews-tracker,v0iddo/itunes-developer-portfolio,v0iddo/app-store-app-metadata,v0iddo/app-store-top-charts,v0iddo/chrome-webstore-extensions,v0iddo/google-play-app-metadata,v0iddo/steam-game-reviews,v0iddo/vscode-marketplace-extensions,v0iddo/jetbrains-marketplace-plugins`
+- Apify MCP server, only these Actors as tools: `https://mcp.apify.com/?actors=v0iddo/google-play-scraper,v0iddo/app-store-reviews-tracker,v0iddo/app-store-app-metadata,v0iddo/itunes-developer-portfolio,v0iddo/app-store-top-charts,v0iddo/chrome-webstore-extensions,v0iddo/google-play-app-metadata,v0iddo/steam-game-reviews,v0iddo/vscode-marketplace-extensions,v0iddo/jetbrains-marketplace-plugins`
 - One HTTP request, any language (returns the JSON rows):
 
       curl -X POST "https://api.apify.com/v2/acts/v0iddo~google-play-scraper/run-sync-get-dataset-items" \

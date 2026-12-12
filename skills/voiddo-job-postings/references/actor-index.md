@@ -114,29 +114,6 @@ Example input:
 
 Output fields: `title`, `company`, `locations`, `workplace`, `salaryMin`, `salaryMax`, `salaryCurrency`, `equityMin`, `companyStage`, `postedAt`, `url`
 
-## Greenhouse Jobs API and Scraper: Job Postings by Company
-
-- Actor ID: `v0iddo/greenhouse-public-jobs`
-- Store page: https://apify.com/v0iddo/greenhouse-public-jobs
-- Price: $0.20 per 1,000 results, nothing per run
-
-Greenhouse jobs API and scraper.
-
-Example input:
-
-```json
-{
-  "companies": [
-    "stripe",
-    "airbnb",
-    "vercel"
-  ],
-  "maxJobsPerCompany": 20
-}
-```
-
-Output fields: `company`, `companyName`, `jobId`, `internalJobId`, `title`, `location`, `departments`, `offices`, `language`, `requisitionId`, `firstPublished`, `updatedAt`
-
 ## Ashby Jobs API and Scraper: Job Postings by Company
 
 - Actor ID: `v0iddo/ashby-public-jobs`
@@ -159,30 +136,28 @@ Example input:
 
 Output fields: `company`, `jobId`, `title`, `location`, `employmentType`, `team`, `department`, `applyUrl`, `publishedAt`, `updatedAt`, `isRemote`, `descriptionPlain`
 
-## Instahyre Jobs Scraper
+## Greenhouse Jobs API and Scraper: Job Postings by Company
 
-- Actor ID: `v0iddo/instahyre-jobs-scraper`
-- Store page: https://apify.com/v0iddo/instahyre-jobs-scraper
-- Price: $0.82 per 1,000 results, nothing per run
+- Actor ID: `v0iddo/greenhouse-public-jobs`
+- Store page: https://apify.com/v0iddo/greenhouse-public-jobs
+- Price: $0.20 per 1,000 results, nothing per run
 
-Instahyre jobs scraper for India: title, company, locations, skills, experience in years, posting date, employment type, the description, and the employer's size, founding year, tagline and website.
+Greenhouse jobs API and scraper.
 
 Example input:
 
 ```json
 {
-  "keywords": [
-    "python"
+  "companies": [
+    "stripe",
+    "airbnb",
+    "vercel"
   ],
-  "locations": [
-    "Bangalore"
-  ],
-  "includeDetails": true,
-  "maxItems": 20
+  "maxJobsPerCompany": 20
 }
 ```
 
-Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `skills`, `companyEmployees`, `postedDate`, `url`
+Output fields: `company`, `companyName`, `jobId`, `internalJobId`, `title`, `location`, `departments`, `offices`, `language`, `requisitionId`, `firstPublished`, `updatedAt`
 
 ## ATS Jobs Scraper: Greenhouse, Lever, Workday, Ashby
 
@@ -209,6 +184,31 @@ Example input:
 
 Output fields: `ats`, `company`, `title`, `department`, `location`, `remote`, `workplaceType`, `employmentType`, `postedAt`, `salaryMin`, `salaryMax`, `salaryCurrency`, `url`
 
+## Instahyre Jobs Scraper
+
+- Actor ID: `v0iddo/instahyre-jobs-scraper`
+- Store page: https://apify.com/v0iddo/instahyre-jobs-scraper
+- Price: $0.82 per 1,000 results, nothing per run
+
+Instahyre jobs scraper for India: title, company, locations, skills, experience in years, posting date, employment type, the description, and the employer's size, founding year, tagline and website.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "python"
+  ],
+  "locations": [
+    "Bangalore"
+  ],
+  "includeDetails": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `skills`, `companyEmployees`, `postedDate`, `url`
+
 ## Workday Jobs Scraper: Salary, Dates, Remote
 
 - Actor ID: `v0iddo/workday-jobs-scraper`
@@ -232,6 +232,50 @@ Example input:
 ```
 
 Output fields: `ats`, `company`, `title`, `location`, `country`, `remote`, `workplaceType`, `employmentType`, `postedAt`, `salaryMin`, `salaryMax`, `salaryCurrency`, `url`
+
+## Seek Scraper: Jobs in Australia and New Zealand with Salaries
+
+- Actor ID: `v0iddo/seek-scraper`
+- Store page: https://apify.com/v0iddo/seek-scraper
+- Price: $1.02 per 1,000 results, nothing per run
+
+Seek scraper for job ads on seek.com.au and seek.co.nz, no login: title, company, place, salary with min, max and period, work type, work arrangement, classification, listing date and link.
+
+Example input:
+
+```json
+{
+  "searchTerms": [
+    "developer"
+  ],
+  "location": "Sydney NSW",
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `location`, `salary`, `workType`, `workArrangement`, `classification`, `listedAt`, `url`
+
+## Lever Jobs API and Scraper: Job Postings by Company
+
+- Actor ID: `v0iddo/lever-public-jobs`
+- Store page: https://apify.com/v0iddo/lever-public-jobs
+- Price: $0.20 per 1,000 results, nothing per run
+
+Lever jobs API and scraper.
+
+Example input:
+
+```json
+{
+  "companies": [
+    "spotify",
+    "palantir"
+  ],
+  "maxJobsPerCompany": 20
+}
+```
+
+Output fields: `company`, `jobId`, `title`, `team`, `department`, `location`, `allLocations`, `country`, `workplaceType`, `commitment`, `createdAtMs`, `createdAt`
 
 ## Computrabajo Job Alerts: New Jobs to Slack or Webhook
 
@@ -332,28 +376,6 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `salaryMinLakhs`, `salaryMaxLakhs`, `skills`, `companyRating`, `postedAt`, `url`
-
-## Lever Jobs API and Scraper: Job Postings by Company
-
-- Actor ID: `v0iddo/lever-public-jobs`
-- Store page: https://apify.com/v0iddo/lever-public-jobs
-- Price: $0.20 per 1,000 results, nothing per run
-
-Lever jobs API and scraper.
-
-Example input:
-
-```json
-{
-  "companies": [
-    "spotify",
-    "palantir"
-  ],
-  "maxJobsPerCompany": 20
-}
-```
-
-Output fields: `company`, `jobId`, `title`, `team`, `department`, `location`, `allLocations`, `country`, `workplaceType`, `commitment`, `createdAtMs`, `createdAt`
 
 ## Pracuj.pl Job Alerts: New Offers to Slack, Telegram, Webhook
 
@@ -471,27 +493,6 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `county`, `salaryText`, `salaryMin`, `salaryMax`, `salaryInterval`, `datePosted`, `site`, `url`
 
-## Handshake Jobs Scraper
-
-- Actor ID: `v0iddo/handshake-jobs`
-- Store page: https://apify.com/v0iddo/handshake-jobs
-- Price: $0.85 per 1,000 results, nothing per run
-
-Scrape open job postings from joinhandshake.com into structured rows: title, department, employment type, location, workplace type, compensation, published date, description, and application link.
-
-Example input:
-
-```json
-{
-  "keyword": "",
-  "employmentType": "",
-  "workplaceType": "",
-  "maxItems": 20
-}
-```
-
-Output fields: `jobId`, `title`, `department`, `employmentType`, `workplaceType`, `location`, `isRemote`, `publishedAt`, `compensationSummary`, `compensationMin`, `compensationMax`, `compensationCurrency`, `description`, `url`, `applyUrl`
-
 ## Kariyer Scraper: Kariyer.net Turkey Job Listings
 
 - Actor ID: `v0iddo/kariyer-scraper`
@@ -513,6 +514,27 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `workModel`, `employmentType`, `sector`, `age`, `dateStatus`, `sponsored`, `search`, `url`
+
+## Handshake Jobs Scraper
+
+- Actor ID: `v0iddo/handshake-jobs`
+- Store page: https://apify.com/v0iddo/handshake-jobs
+- Price: $0.85 per 1,000 results, nothing per run
+
+Scrape open job postings from joinhandshake.com into structured rows: title, department, employment type, location, workplace type, compensation, published date, description, and application link.
+
+Example input:
+
+```json
+{
+  "keyword": "",
+  "employmentType": "",
+  "workplaceType": "",
+  "maxItems": 20
+}
+```
+
+Output fields: `jobId`, `title`, `department`, `employmentType`, `workplaceType`, `location`, `isRemote`, `publishedAt`, `compensationSummary`, `compensationMin`, `compensationMax`, `compensationCurrency`, `description`, `url`, `applyUrl`
 
 ## IIMJobs Scraper
 
@@ -539,28 +561,6 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `salaryMinLakhs`, `salaryMaxLakhs`, `skills`, `companyRating`, `postedAt`, `url`
 
-## No Fluff Jobs Scraper: Polish IT Jobs and Salaries
-
-- Actor ID: `v0iddo/nofluffjobs`
-- Store page: https://apify.com/v0iddo/nofluffjobs
-- Price: $0.54 per 1,000 results, nothing per run
-
-Scrape IT job offers from No Fluff Jobs (nofluffjobs.com) in Poland: title, company, category, seniority, must have skills, work mode, city, salary from and to with currency and period, B2B or employment contract, date and link.
-
-Example input:
-
-```json
-{
-  "technologies": [
-    "Python"
-  ],
-  "salaryOnly": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `companyName`, `category`, `seniority`, `workMode`, `city`, `skills`, `salaryFrom`, `salaryTo`, `currency`, `salaryInterval`, `salaryType`, `contractType`, `postedAt`, `url`
-
 ## We Work Remotely Jobs Scraper
 
 - Actor ID: `v0iddo/weworkremotely-jobs-scraper`
@@ -582,6 +582,28 @@ Example input:
 ```
 
 Output fields: `jobId`, `title`, `company`, `category`, `jobType`, `region`, `salary`, `postedDate`, `url`
+
+## No Fluff Jobs Scraper: Polish IT Jobs and Salaries
+
+- Actor ID: `v0iddo/nofluffjobs`
+- Store page: https://apify.com/v0iddo/nofluffjobs
+- Price: $0.54 per 1,000 results, nothing per run
+
+Scrape IT job offers from No Fluff Jobs (nofluffjobs.com) in Poland: title, company, category, seniority, must have skills, work mode, city, salary from and to with currency and period, B2B or employment contract, date and link.
+
+Example input:
+
+```json
+{
+  "technologies": [
+    "Python"
+  ],
+  "salaryOnly": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `companyName`, `category`, `seniority`, `workMode`, `city`, `skills`, `salaryFrom`, `salaryTo`, `currency`, `salaryInterval`, `salaryType`, `contractType`, `postedAt`, `url`
 
 ## JobServe Scraper: UK Contract Jobs, Day Rates and IR35
 
@@ -770,25 +792,3 @@ Example input:
 ```
 
 Output fields: `title`, `domain`, `commitment`, `rateMin`, `rateMax`, `ratePer`, `hoursPerWeek`, `location`, `postedAt`, `url`
-
-## Seek Scraper: Jobs in Australia and New Zealand with Salaries
-
-- Actor ID: `v0iddo/seek-scraper`
-- Store page: https://apify.com/v0iddo/seek-scraper
-- Price: $1.50 per 1,000 results, nothing per run
-
-Seek scraper for job ads on seek.com.au and seek.co.nz, no login: title, company, place, salary with min, max and period, work type, work arrangement, classification, listing date and link.
-
-Example input:
-
-```json
-{
-  "searchTerms": [
-    "developer"
-  ],
-  "location": "Sydney NSW",
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `location`, `salary`, `workType`, `workArrangement`, `classification`, `listedAt`, `url`

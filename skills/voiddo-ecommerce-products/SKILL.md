@@ -1,6 +1,6 @@
 ---
 name: voiddo-ecommerce-products
-description: "Pull product rows from marketplaces (Amazon search, product pages and Best Sellers, AliExpress, eBay, Vinted, TikTok Shop, Shopify stores): title, price, list price, rating, reviews count, seller, stock and rank where the page shows them. Routes to 8 pay-per-result Apify Actors by vøiddo. Use when the user asks to track competitor prices, research products, find best sellers, monitor a marketplace category, compare prices across sites, check a Shopify store's catalogue."
+description: "Pull product rows from marketplaces (Amazon search, product pages and Best Sellers, AliExpress, eBay, Vinted, TikTok Shop, Shopify stores): title, price, list price, rating, reviews count, seller, stock and rank where the page shows them. Routes to 7 pay-per-result Apify Actors by vøiddo. Use when the user asks to track competitor prices, research products, find best sellers, monitor a marketplace category, compare prices across sites, check a Shopify store's catalogue."
 author: vøiddo
 author_url: https://voiddo.com
 license: MIT
@@ -38,13 +38,13 @@ Out of scope (the boundary): Placing orders or logging in to a seller account: o
    output fields and price are in [references/actor-index.md](references/actor-index.md).
 2. Fetch the live input schema and build the input from the example, changing only what the user asked for:
 
-       apify actors info "v0iddo/amazon-product-scraper" --input --json --user-agent voiddo-skills/voiddo-ecommerce-products 2>/dev/null
+       apify actors info "v0iddo/aliexpress-scraper" --input --json --user-agent voiddo-skills/voiddo-ecommerce-products 2>/dev/null
 
 3. Size the run before it starts: cost is about rows x price per 1,000 / 1,000. Set the row cap
    (`maxItems` on most of these Actors) and tell the user the estimate when it is over $1.
 4. Run the Actor and read the rows:
 
-       apify actors call "v0iddo/amazon-product-scraper" -i '{"products": ["B09B8V1LZ3", "0735211299", "B00FLYWNYQ", "B09HM94VDS", "B0CFPJYX7P", "B0BP9SNVH9"], "maxItems": 20}' --json --user-agent voiddo-skills/voiddo-ecommerce-products 2>/dev/null
+       apify actors call "v0iddo/aliexpress-scraper" -i '{"searchTerms": ["wireless earbuds"], "maxPages": 1, "maxItems": 20}' --json --user-agent voiddo-skills/voiddo-ecommerce-products 2>/dev/null
 
 5. Check before you deliver: the row count, empty columns, and rows whose fields say an item failed (several
    Actors return one row per input that could not be read, with the reason). Report what was asked, what came back
@@ -54,7 +54,6 @@ Out of scope (the boundary): Placing orders or logging in to a seller account: o
 
 | User need | Actor ID | Per 1,000 results |
 | --- | --- | --- |
-| Scrape product pages of Amazon.com and 4 more Amazon stores (Brazil, Australia, Japan, Singapore) from ASIN... | `v0iddo/amazon-product-scraper` | $4.99 + $0.003/start |
 | AliExpress scraper for search results as product rows: product ID, title, sale price, discount, original pr... | `v0iddo/aliexpress-scraper` | $1.50 |
 | TikTok Shop product scraper for product pages in the United States from product links or IDs: title, price,... | `v0iddo/tiktok-shop-product-scraper` | $2.29 |
 | Scrape Amazon.com Best Sellers and New Releases lists by category link: rank, ASIN, title, price, star rati... | `v0iddo/amazon-bestsellers-scraper` | $1.00 |
@@ -65,11 +64,11 @@ Out of scope (the boundary): Placing orders or logging in to a seller account: o
 
 ## Other ways to call them
 
-- Apify MCP server, only these Actors as tools: `https://mcp.apify.com/?actors=v0iddo/amazon-product-scraper,v0iddo/aliexpress-scraper,v0iddo/tiktok-shop-product-scraper,v0iddo/amazon-bestsellers-scraper,v0iddo/alibaba-supplier-shortlist,v0iddo/alibaba-scraper,v0iddo/vinted-scraper,v0iddo/shopify-store-intelligence`
+- Apify MCP server, only these Actors as tools: `https://mcp.apify.com/?actors=v0iddo/aliexpress-scraper,v0iddo/tiktok-shop-product-scraper,v0iddo/amazon-bestsellers-scraper,v0iddo/alibaba-supplier-shortlist,v0iddo/alibaba-scraper,v0iddo/vinted-scraper,v0iddo/shopify-store-intelligence`
 - One HTTP request, any language (returns the JSON rows):
 
-      curl -X POST "https://api.apify.com/v2/acts/v0iddo~amazon-product-scraper/run-sync-get-dataset-items" \
-        -H "Authorization: Bearer $APIFY_TOKEN" -H 'Content-Type: application/json' -d '{"products": ["B09B8V1LZ3", "0735211299", "B00FLYWNYQ", "B09HM94VDS", "B0CFPJYX7P", "B0BP9SNVH9"], "maxItems": 20}'
+      curl -X POST "https://api.apify.com/v2/acts/v0iddo~aliexpress-scraper/run-sync-get-dataset-items" \
+        -H "Authorization: Bearer $APIFY_TOKEN" -H 'Content-Type: application/json' -d '{"searchTerms": ["wireless earbuds"], "maxPages": 1, "maxItems": 20}'
 
 ## Troubleshooting
 

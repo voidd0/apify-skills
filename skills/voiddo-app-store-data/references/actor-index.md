@@ -48,6 +48,33 @@ Example input:
 
 Output fields: `appName`, `country`, `rating`, `title`, `body`, `date`, `storefrontRating`, `storefrontRatingCount`, `stars5`, `stars1`, `url`
 
+## App Store Scraper: Reviews, App Details, Search, Charts
+
+- Actor ID: `v0iddo/app-store-app-metadata`
+- Store page: https://apify.com/v0iddo/app-store-app-metadata
+- Price: $0.41 per 1,000 results, nothing per run
+
+Scrape the Apple App Store in one actor.
+
+Example input:
+
+```json
+{
+  "appIds": [
+    "389801252",
+    "6448311069"
+  ],
+  "maxItems": 20,
+  "maxReviewsPerApp": 20,
+  "queries": [
+    "meditation",
+    "habit tracker"
+  ]
+}
+```
+
+Output fields: `type`, `country`, `appId`, `trackName`, `appName`, `rank`, `price`, `averageUserRating`, `userRatingCount`, `rating`, `ratingCount`, `title`
+
 ## App Store Developer Scraper: All Apps by Developer
 
 - Actor ID: `v0iddo/itunes-developer-portfolio`
@@ -67,27 +94,6 @@ Example input:
 ```
 
 Output fields: `snapshotAt`, `country`, `appId`, `appName`, `artistId`, `developerName`, `price`, `ratingValue`, `ratingCount`, `version`, `lastVersionReleaseAt`, `primaryGenre`
-
-## App Store Scraper: App Details, Ratings, Prices
-
-- Actor ID: `v0iddo/app-store-app-metadata`
-- Store page: https://apify.com/v0iddo/app-store-app-metadata
-- Price: $0.41 per 1,000 results, nothing per run
-
-Snapshot Apple App Store app metadata via the public iTunes Lookup API.
-
-Example input:
-
-```json
-{
-  "appIds": [
-    "389801252",
-    "6448311069"
-  ]
-}
-```
-
-Output fields: `snapshotAt`, `appId`, `country`, `bundleId`, `trackName`, `artistName`, `artistId`, `sellerName`, `sellerUrl`, `trackViewUrl`, `price`, `formattedPrice`
 
 ## App Store Top Charts Scraper: Ranks by Country
 
