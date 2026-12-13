@@ -2,6 +2,32 @@
 
 Every Actor below is public on the Apify Store. The example input is the one on its Store page, run every day by Apify's own test; output fields are the Actor's overview columns.
 
+## Amazon Product Scraper: Details, ASIN, Price, Sales Rank
+
+- Actor ID: `v0iddo/amazon-product-scraper`
+- Store page: https://apify.com/v0iddo/amazon-product-scraper
+- Price: $4.99 + $0.003/start per 1,000 results
+
+Scrape product pages of Amazon.com and 4 more Amazon stores (Brazil, Australia, Japan, Singapore) from ASINs or links: title, brand, price, currency, list price, rating, ratings count, stock status, features, images, best sellers rank and product details.
+
+Example input:
+
+```json
+{
+  "products": [
+    "B09B8V1LZ3",
+    "0735211299",
+    "B00FLYWNYQ",
+    "B09HM94VDS",
+    "B0CFPJYX7P",
+    "B0BP9SNVH9"
+  ],
+  "maxItems": 20
+}
+```
+
+Output fields: `asin`, `title`, `brand`, `price`, `listPrice`, `discountPercent`, `rating`, `ratingsCount`, `starsBreakdown`, `boughtInPastMonth`, `boughtInPastMonthCount`, `inStock`, `mainImage`, `url`
+
 ## AliExpress Scraper: Prices, Sold Counts
 
 - Actor ID: `v0iddo/aliexpress-scraper`
@@ -52,28 +78,6 @@ Example input:
 
 Output fields: `productId`, `title`, `price`, `originalPrice`, `currency`, `soldCount`, `rating`, `reviewCount`, `shopName`, `shopRating`, `status`, `mainImage`, `scrapedAt`, `url`
 
-## Amazon Bestsellers Scraper: New Releases
-
-- Actor ID: `v0iddo/amazon-bestsellers-scraper`
-- Store page: https://apify.com/v0iddo/amazon-bestsellers-scraper
-- Price: $1.00 per 1,000 results, nothing per run
-
-Scrape Amazon.com Best Sellers and New Releases lists by category link: rank, ASIN, title, price, star rating, ratings count, image and product link.
-
-Example input:
-
-```json
-{
-  "categoryUrls": [
-    "https://www.amazon.com/gp/bestsellers/electronics"
-  ],
-  "maxPages": 1,
-  "maxItems": 20
-}
-```
-
-Output fields: `rank`, `asin`, `title`, `price`, `rating`, `ratingsCount`, `category`, `listType`, `image`, `url`
-
 ## Alibaba Supplier Shortlist by Price, MOQ and Trust
 
 - Actor ID: `v0iddo/alibaba-supplier-shortlist`
@@ -98,6 +102,28 @@ Example input:
 ```
 
 Output fields: `rank`, `score`, `supplierName`, `supplierCountry`, `bestPrice`, `bestMinOrder`, `fitsTargets`, `verifiedSupplier`, `supplierYears`, `why`, `bestOfferUrl`
+
+## Amazon Bestsellers Scraper: New Releases
+
+- Actor ID: `v0iddo/amazon-bestsellers-scraper`
+- Store page: https://apify.com/v0iddo/amazon-bestsellers-scraper
+- Price: $1.00 per 1,000 results, nothing per run
+
+Scrape Amazon.com Best Sellers and New Releases lists by category link: rank, ASIN, title, price, star rating, ratings count, image and product link.
+
+Example input:
+
+```json
+{
+  "categoryUrls": [
+    "https://www.amazon.com/gp/bestsellers/electronics"
+  ],
+  "maxPages": 1,
+  "maxItems": 20
+}
+```
+
+Output fields: `rank`, `asin`, `title`, `price`, `rating`, `ratingsCount`, `category`, `listType`, `image`, `url`
 
 ## Alibaba Scraper
 

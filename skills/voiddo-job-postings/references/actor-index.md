@@ -136,28 +136,30 @@ Example input:
 
 Output fields: `company`, `jobId`, `title`, `location`, `employmentType`, `team`, `department`, `applyUrl`, `publishedAt`, `updatedAt`, `isRemote`, `descriptionPlain`
 
-## Greenhouse Jobs API and Scraper: Job Postings by Company
+## Instahyre Jobs Scraper
 
-- Actor ID: `v0iddo/greenhouse-public-jobs`
-- Store page: https://apify.com/v0iddo/greenhouse-public-jobs
-- Price: $0.20 per 1,000 results, nothing per run
+- Actor ID: `v0iddo/instahyre-jobs-scraper`
+- Store page: https://apify.com/v0iddo/instahyre-jobs-scraper
+- Price: $0.82 per 1,000 results, nothing per run
 
-Greenhouse jobs API and scraper.
+Instahyre jobs scraper for India: title, company, locations, skills, experience in years, posting date, employment type, the description, and the employer's size, founding year, tagline and website.
 
 Example input:
 
 ```json
 {
-  "companies": [
-    "stripe",
-    "airbnb",
-    "vercel"
+  "keywords": [
+    "python"
   ],
-  "maxJobsPerCompany": 20
+  "locations": [
+    "Bangalore"
+  ],
+  "includeDetails": true,
+  "maxItems": 20
 }
 ```
 
-Output fields: `company`, `companyName`, `jobId`, `internalJobId`, `title`, `location`, `departments`, `offices`, `language`, `requisitionId`, `firstPublished`, `updatedAt`
+Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `skills`, `companyEmployees`, `postedDate`, `url`
 
 ## ATS Jobs Scraper: Greenhouse, Lever, Workday, Ashby
 
@@ -184,31 +186,6 @@ Example input:
 
 Output fields: `ats`, `company`, `title`, `department`, `location`, `remote`, `workplaceType`, `employmentType`, `postedAt`, `salaryMin`, `salaryMax`, `salaryCurrency`, `url`
 
-## Instahyre Jobs Scraper
-
-- Actor ID: `v0iddo/instahyre-jobs-scraper`
-- Store page: https://apify.com/v0iddo/instahyre-jobs-scraper
-- Price: $0.82 per 1,000 results, nothing per run
-
-Instahyre jobs scraper for India: title, company, locations, skills, experience in years, posting date, employment type, the description, and the employer's size, founding year, tagline and website.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "python"
-  ],
-  "locations": [
-    "Bangalore"
-  ],
-  "includeDetails": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `skills`, `companyEmployees`, `postedDate`, `url`
-
 ## Workday Jobs Scraper: Salary, Dates, Remote
 
 - Actor ID: `v0iddo/workday-jobs-scraper`
@@ -232,6 +209,29 @@ Example input:
 ```
 
 Output fields: `ats`, `company`, `title`, `location`, `country`, `remote`, `workplaceType`, `employmentType`, `postedAt`, `salaryMin`, `salaryMax`, `salaryCurrency`, `url`
+
+## Greenhouse Jobs API and Scraper: Job Postings by Company
+
+- Actor ID: `v0iddo/greenhouse-public-jobs`
+- Store page: https://apify.com/v0iddo/greenhouse-public-jobs
+- Price: $0.20 per 1,000 results, nothing per run
+
+Greenhouse jobs API and scraper.
+
+Example input:
+
+```json
+{
+  "companies": [
+    "stripe",
+    "airbnb",
+    "vercel"
+  ],
+  "maxJobsPerCompany": 20
+}
+```
+
+Output fields: `company`, `companyName`, `jobId`, `internalJobId`, `title`, `location`, `departments`, `offices`, `language`, `requisitionId`, `firstPublished`, `updatedAt`
 
 ## Seek Scraper: Jobs in Australia and New Zealand with Salaries
 
@@ -277,6 +277,29 @@ Example input:
 
 Output fields: `company`, `jobId`, `title`, `team`, `department`, `location`, `allLocations`, `country`, `workplaceType`, `commitment`, `createdAtMs`, `createdAt`
 
+## Reed Jobs Scraper
+
+- Actor ID: `v0iddo/reed-jobs-scraper`
+- Store page: https://apify.com/v0iddo/reed-jobs-scraper
+- Price: $0.42 per 1,000 results, nothing per run
+
+Reed jobs scraper for UK job postings from reed.co.uk: title, company, agency or employer, place, county, region, postcode, salary range and period, job type, full or part time, remote or hybrid, posting and expiry dates, sector, skills and the description.
+
+Example input:
+
+```json
+{
+  "searchTerms": [
+    "data analyst"
+  ],
+  "location": "London",
+  "includeDetails": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `advertiser`, `location`, `salaryText`, `salaryMin`, `salaryMax`, `salaryPeriod`, `salaryCurrency`, `jobType`, `workingOption`, `postedAt`, `expiresAt`, `url`
+
 ## Computrabajo Job Alerts: New Jobs to Slack or Webhook
 
 - Actor ID: `v0iddo/computrabajo-job-alerts`
@@ -303,28 +326,30 @@ Example input:
 
 Output fields: `changeType`, `title`, `company`, `city`, `country`, `salaryText`, `workMode`, `changedFields`, `firstSeenAt`, `url`
 
-## Reed Jobs Scraper
+## Hirist Jobs Scraper: India Tech Jobs, Salary
 
-- Actor ID: `v0iddo/reed-jobs-scraper`
-- Store page: https://apify.com/v0iddo/reed-jobs-scraper
-- Price: $0.42 per 1,000 results, nothing per run
+- Actor ID: `v0iddo/hirist-jobs-scraper`
+- Store page: https://apify.com/v0iddo/hirist-jobs-scraper
+- Price: $0.50 per 1,000 results, nothing per run
 
-Reed jobs scraper for UK job postings from reed.co.uk: title, company, agency or employer, place, county, region, postcode, salary range and period, job type, full or part time, remote or hybrid, posting and expiry dates, sector, skills and the description.
+Hirist jobs scraper for India tech jobs from hirist.tech: title, company, locations, experience in years, salary in lakhs when shown, skills, category, remote flag, posting time, the employer's AmbitionBox rating and profile, and the description.
 
 Example input:
 
 ```json
 {
-  "searchTerms": [
-    "data analyst"
+  "keywords": [
+    "python"
   ],
-  "location": "London",
+  "locations": [
+    "Bangalore"
+  ],
   "includeDetails": true,
   "maxItems": 20
 }
 ```
 
-Output fields: `title`, `company`, `advertiser`, `location`, `salaryText`, `salaryMin`, `salaryMax`, `salaryPeriod`, `salaryCurrency`, `jobType`, `workingOption`, `postedAt`, `expiresAt`, `url`
+Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `salaryMinLakhs`, `salaryMaxLakhs`, `skills`, `companyRating`, `postedAt`, `url`
 
 ## Computrabajo Scraper
 
@@ -351,31 +376,6 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `city`, `country`, `salaryText`, `salaryMin`, `salaryMax`, `salaryCurrency`, `salaryInterval`, `contractType`, `schedule`, `workMode`, `education`, `postedDate`, `url`
-
-## Hirist Jobs Scraper: India Tech Jobs, Salary
-
-- Actor ID: `v0iddo/hirist-jobs-scraper`
-- Store page: https://apify.com/v0iddo/hirist-jobs-scraper
-- Price: $0.50 per 1,000 results, nothing per run
-
-Hirist jobs scraper for India tech jobs from hirist.tech: title, company, locations, experience in years, salary in lakhs when shown, skills, category, remote flag, posting time, the employer's AmbitionBox rating and profile, and the description.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "python"
-  ],
-  "locations": [
-    "Bangalore"
-  ],
-  "includeDetails": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `salaryMinLakhs`, `salaryMaxLakhs`, `skills`, `companyRating`, `postedAt`, `url`
 
 ## Pracuj.pl Job Alerts: New Offers to Slack, Telegram, Webhook
 
