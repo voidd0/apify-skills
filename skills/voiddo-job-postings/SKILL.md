@@ -77,17 +77,17 @@ Out of scope (the boundary): LinkedIn Jobs or Google Jobs: this skill does not c
 | Scrape job postings from IrishJobs.ie and Jobs.ie in Ireland: title, company, town, county, salary in EUR w... | `v0iddo/irishjobs-scraper` | $1.23 |
 | Scrape job listings from Kariyer.net, the largest job board in Turkey, by city, keyword or listing link. | `v0iddo/kariyer-scraper` | $0.84 |
 | Scrape open job postings from joinhandshake.com into structured rows: title, department, employment type, l... | `v0iddo/handshake-jobs` | $0.85 |
-| iimjobs scraper for India finance, sales, consulting, HR and operations jobs from iimjobs.com: company, loc... | `v0iddo/iimjobs-scraper` | $4.25 |
-| WeWorkRemotely jobs scraper for remote job listings from weworkremotely.com by category or keyword. | `v0iddo/weworkremotely-jobs-scraper` | $0.85 |
 | Scrape IT job offers from No Fluff Jobs (nofluffjobs.com) in Poland: title, company, category, seniority, m... | `v0iddo/nofluffjobs` | $0.54 |
+| WeWorkRemotely jobs scraper for remote job listings from weworkremotely.com by category or keyword. | `v0iddo/weworkremotely-jobs-scraper` | $0.85 |
+| iimjobs scraper for India finance, sales, consulting, HR and operations jobs from iimjobs.com: company, loc... | `v0iddo/iimjobs-scraper` | $4.25 |
 | JobServe scraper for UK IT, engineering and finance jobs: title, agency or employer, location, day rate or... | `v0iddo/jobserve-scraper` | $2.42 |
 | Catho jobs scraper for Brazilian job postings on catho.com.br: title, company, city, salary in BRL, benefit... | `v0iddo/catho-jobs-scraper` | $0.79 |
 | rocketjobs.pl scraper that collects Polish job offers: title, company, salary range, city, contract type, c... | `v0iddo/rocketjobs-pl-scraper` | $0.85 |
 | Scrape job listings from Rozee.pk by keyword and optional city. | `v0iddo/rozeepk-jobs-scraper` | $0.79 |
 | Scrape Brazilian job postings from Gupy, the hiring system of most large employers in Brazil: title, compan... | `v0iddo/gupy-scraper` | $0.50 |
-| Get a salary benchmark for any job title from pracuj.pl postings in Poland: gross monthly median, quartiles... | `v0iddo/pracuj-pl-salary-benchmark` | $490.00 |
 | Get a salary benchmark for any job title from Computrabajo postings in 18 Latin American countries: monthly... | `v0iddo/computrabajo-salary-benchmark` | $490.00 |
 | Mercor jobs scraper for the open listings of work.mercor.com: title, field, commitment, hourly rate from an... | `v0iddo/mercor-jobs-scraper` | $1.17 |
+| Get a salary benchmark for any job title from pracuj.pl postings in Poland: gross monthly median, quartiles... | `v0iddo/pracuj-pl-salary-benchmark` | $490.00 |
 
 ## Other ways to call them
 

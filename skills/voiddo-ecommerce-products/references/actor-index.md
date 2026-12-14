@@ -8,7 +8,7 @@ Every Actor below is public on the Apify Store. The example input is the one on 
 - Store page: https://apify.com/v0iddo/amazon-product-scraper
 - Price: $4.99 + $0.003/start per 1,000 results
 
-Scrape product pages of Amazon.com and 4 more Amazon stores (Brazil, Australia, Japan, Singapore) from ASINs or links: title, brand, price, currency, list price, rating, ratings count, stock status, features, images, best sellers rank and product details.
+Scrape Amazon product pages from ASINs or links: title, brand, price, rating, stock, images, sales rank.
 
 Example input:
 

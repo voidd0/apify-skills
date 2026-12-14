@@ -50,7 +50,7 @@ Output fields: `propertyId`, `address`, `price`, `rentPeriod`, `propertyType`, `
 
 - Actor ID: `v0iddo/rightmove-scraper`
 - Store page: https://apify.com/v0iddo/rightmove-scraper
-- Price: $0.50 per 1,000 results, nothing per run
+- Price: $0.25 per 1,000 results, nothing per run
 
 Rightmove scraper for property listings for sale or to rent across the UK: price, address, bedrooms, bathrooms, property type, estate agent branch, added or reduced date, coordinates, photo and link.
 

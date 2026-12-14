@@ -536,6 +536,50 @@ Example input:
 
 Output fields: `jobId`, `title`, `department`, `employmentType`, `workplaceType`, `location`, `isRemote`, `publishedAt`, `compensationSummary`, `compensationMin`, `compensationMax`, `compensationCurrency`, `description`, `url`, `applyUrl`
 
+## No Fluff Jobs Scraper: Polish IT Jobs and Salaries
+
+- Actor ID: `v0iddo/nofluffjobs`
+- Store page: https://apify.com/v0iddo/nofluffjobs
+- Price: $0.54 per 1,000 results, nothing per run
+
+Scrape IT job offers from No Fluff Jobs (nofluffjobs.com) in Poland: title, company, category, seniority, must have skills, work mode, city, salary from and to with currency and period, B2B or employment contract, date and link.
+
+Example input:
+
+```json
+{
+  "technologies": [
+    "Python"
+  ],
+  "salaryOnly": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `companyName`, `category`, `seniority`, `workMode`, `city`, `skills`, `salaryFrom`, `salaryTo`, `currency`, `salaryInterval`, `salaryType`, `contractType`, `postedAt`, `url`
+
+## We Work Remotely Jobs Scraper
+
+- Actor ID: `v0iddo/weworkremotely-jobs-scraper`
+- Store page: https://apify.com/v0iddo/weworkremotely-jobs-scraper
+- Price: $0.85 per 1,000 results, nothing per run
+
+WeWorkRemotely jobs scraper for remote job listings from weworkremotely.com by category or keyword.
+
+Example input:
+
+```json
+{
+  "categoryUrls": [
+    "https://weworkremotely.com/categories/remote-devops-sysadmin-jobs",
+    "https://weworkremotely.com/categories/remote-customer-support-jobs"
+  ],
+  "maxItems": 20
+}
+```
+
+Output fields: `jobId`, `title`, `company`, `category`, `jobType`, `region`, `salary`, `postedDate`, `url`
+
 ## IIMJobs Scraper
 
 - Actor ID: `v0iddo/iimjobs-scraper`
@@ -560,50 +604,6 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `salaryMinLakhs`, `salaryMaxLakhs`, `skills`, `companyRating`, `postedAt`, `url`
-
-## We Work Remotely Jobs Scraper
-
-- Actor ID: `v0iddo/weworkremotely-jobs-scraper`
-- Store page: https://apify.com/v0iddo/weworkremotely-jobs-scraper
-- Price: $0.85 per 1,000 results, nothing per run
-
-WeWorkRemotely jobs scraper for remote job listings from weworkremotely.com by category or keyword.
-
-Example input:
-
-```json
-{
-  "categoryUrls": [
-    "https://weworkremotely.com/categories/remote-devops-sysadmin-jobs",
-    "https://weworkremotely.com/categories/remote-customer-support-jobs"
-  ],
-  "maxItems": 20
-}
-```
-
-Output fields: `jobId`, `title`, `company`, `category`, `jobType`, `region`, `salary`, `postedDate`, `url`
-
-## No Fluff Jobs Scraper: Polish IT Jobs and Salaries
-
-- Actor ID: `v0iddo/nofluffjobs`
-- Store page: https://apify.com/v0iddo/nofluffjobs
-- Price: $0.54 per 1,000 results, nothing per run
-
-Scrape IT job offers from No Fluff Jobs (nofluffjobs.com) in Poland: title, company, category, seniority, must have skills, work mode, city, salary from and to with currency and period, B2B or employment contract, date and link.
-
-Example input:
-
-```json
-{
-  "technologies": [
-    "Python"
-  ],
-  "salaryOnly": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `companyName`, `category`, `seniority`, `workMode`, `city`, `skills`, `salaryFrom`, `salaryTo`, `currency`, `salaryInterval`, `salaryType`, `contractType`, `postedAt`, `url`
 
 ## JobServe Scraper: UK Contract Jobs, Day Rates and IR35
 
@@ -721,30 +721,6 @@ Example input:
 
 Output fields: `title`, `company`, `city`, `state`, `jobTypeLabel`, `workplaceType`, `hiringReason`, `publishedAt`, `applicationDeadline`, `url`
 
-## Pracuj.pl Salary Benchmark by Job Title and City
-
-- Actor ID: `v0iddo/pracuj-pl-salary-benchmark`
-- Store page: https://apify.com/v0iddo/pracuj-pl-salary-benchmark
-- Price: $490.00 per 1,000 results, nothing per run
-
-Get a salary benchmark for any job title from pracuj.pl postings in Poland: gross monthly median, quartiles and range in PLN, share of postings showing pay, listings, direct employers and agencies, top employers, work modes and contract types.
-
-Example input:
-
-```json
-{
-  "jobTitles": [
-    "księgowa"
-  ],
-  "location": "Warszawa",
-  "listingsPerBenchmark": 100,
-  "detailPages": 10,
-  "maxItems": 20
-}
-```
-
-Output fields: `jobTitle`, `location`, `listingsOnSite`, `salariesUsed`, `salaryMin`, `salaryMedian`, `salaryMax`, `salarySharePercent`, `directEmployerPercent`, `searchUrl`
-
 ## Computrabajo Salary Benchmark by Job Title and Country
 
 - Actor ID: `v0iddo/computrabajo-salary-benchmark`
@@ -792,3 +768,27 @@ Example input:
 ```
 
 Output fields: `title`, `domain`, `commitment`, `rateMin`, `rateMax`, `ratePer`, `hoursPerWeek`, `location`, `postedAt`, `url`
+
+## Pracuj.pl Salary Benchmark by Job Title and City
+
+- Actor ID: `v0iddo/pracuj-pl-salary-benchmark`
+- Store page: https://apify.com/v0iddo/pracuj-pl-salary-benchmark
+- Price: $490.00 per 1,000 results, nothing per run
+
+Get a salary benchmark for any job title from pracuj.pl postings in Poland: gross monthly median, quartiles and range in PLN, share of postings showing pay, listings, direct employers and agencies, top employers, work modes and contract types.
+
+Example input:
+
+```json
+{
+  "jobTitles": [
+    "księgowa"
+  ],
+  "location": "Warszawa",
+  "listingsPerBenchmark": 100,
+  "detailPages": 10,
+  "maxItems": 20
+}
+```
+
+Output fields: `jobTitle`, `location`, `listingsOnSite`, `salariesUsed`, `salaryMin`, `salaryMedian`, `salaryMax`, `salarySharePercent`, `directEmployerPercent`, `searchUrl`
