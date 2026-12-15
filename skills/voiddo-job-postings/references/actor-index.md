@@ -114,28 +114,6 @@ Example input:
 
 Output fields: `title`, `company`, `locations`, `workplace`, `salaryMin`, `salaryMax`, `salaryCurrency`, `equityMin`, `companyStage`, `postedAt`, `url`
 
-## Ashby Jobs API and Scraper: Job Postings by Company
-
-- Actor ID: `v0iddo/ashby-public-jobs`
-- Store page: https://apify.com/v0iddo/ashby-public-jobs
-- Price: $1.70 per 1,000 results, nothing per run
-
-Ashby jobs API and scraper.
-
-Example input:
-
-```json
-{
-  "companies": [
-    "linear",
-    "posthog",
-    "notion"
-  ]
-}
-```
-
-Output fields: `company`, `jobId`, `title`, `location`, `employmentType`, `team`, `department`, `applyUrl`, `publishedAt`, `updatedAt`, `isRemote`, `descriptionPlain`
-
 ## Instahyre Jobs Scraper
 
 - Actor ID: `v0iddo/instahyre-jobs-scraper`
@@ -160,6 +138,28 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `skills`, `companyEmployees`, `postedDate`, `url`
+
+## Ashby Jobs API and Scraper: Job Postings by Company
+
+- Actor ID: `v0iddo/ashby-public-jobs`
+- Store page: https://apify.com/v0iddo/ashby-public-jobs
+- Price: $1.70 per 1,000 results, nothing per run
+
+Ashby jobs API and scraper.
+
+Example input:
+
+```json
+{
+  "companies": [
+    "linear",
+    "posthog",
+    "notion"
+  ]
+}
+```
+
+Output fields: `company`, `jobId`, `title`, `location`, `employmentType`, `team`, `department`, `applyUrl`, `publishedAt`, `updatedAt`, `isRemote`, `descriptionPlain`
 
 ## ATS Jobs Scraper: Greenhouse, Lever, Workday, Ashby
 
@@ -210,6 +210,28 @@ Example input:
 
 Output fields: `ats`, `company`, `title`, `location`, `country`, `remote`, `workplaceType`, `employmentType`, `postedAt`, `salaryMin`, `salaryMax`, `salaryCurrency`, `url`
 
+## Seek Scraper: Jobs in Australia and New Zealand with Salaries
+
+- Actor ID: `v0iddo/seek-scraper`
+- Store page: https://apify.com/v0iddo/seek-scraper
+- Price: $1.02 per 1,000 results, nothing per run
+
+Seek scraper for job ads on seek.com.au and seek.co.nz, no login: title, company, place, salary with min, max and period, work type, work arrangement, classification, listing date and link.
+
+Example input:
+
+```json
+{
+  "searchTerms": [
+    "developer"
+  ],
+  "location": "Sydney NSW",
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `location`, `salary`, `workType`, `workArrangement`, `classification`, `listedAt`, `url`
+
 ## Greenhouse Jobs API and Scraper: Job Postings by Company
 
 - Actor ID: `v0iddo/greenhouse-public-jobs`
@@ -233,28 +255,6 @@ Example input:
 
 Output fields: `company`, `companyName`, `jobId`, `internalJobId`, `title`, `location`, `departments`, `offices`, `language`, `requisitionId`, `firstPublished`, `updatedAt`
 
-## Seek Scraper: Jobs in Australia and New Zealand with Salaries
-
-- Actor ID: `v0iddo/seek-scraper`
-- Store page: https://apify.com/v0iddo/seek-scraper
-- Price: $1.02 per 1,000 results, nothing per run
-
-Seek scraper for job ads on seek.com.au and seek.co.nz, no login: title, company, place, salary with min, max and period, work type, work arrangement, classification, listing date and link.
-
-Example input:
-
-```json
-{
-  "searchTerms": [
-    "developer"
-  ],
-  "location": "Sydney NSW",
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `location`, `salary`, `workType`, `workArrangement`, `classification`, `listedAt`, `url`
-
 ## Lever Jobs API and Scraper: Job Postings by Company
 
 - Actor ID: `v0iddo/lever-public-jobs`
@@ -276,29 +276,6 @@ Example input:
 ```
 
 Output fields: `company`, `jobId`, `title`, `team`, `department`, `location`, `allLocations`, `country`, `workplaceType`, `commitment`, `createdAtMs`, `createdAt`
-
-## Reed Jobs Scraper
-
-- Actor ID: `v0iddo/reed-jobs-scraper`
-- Store page: https://apify.com/v0iddo/reed-jobs-scraper
-- Price: $0.42 per 1,000 results, nothing per run
-
-Reed jobs scraper for UK job postings from reed.co.uk: title, company, agency or employer, place, county, region, postcode, salary range and period, job type, full or part time, remote or hybrid, posting and expiry dates, sector, skills and the description.
-
-Example input:
-
-```json
-{
-  "searchTerms": [
-    "data analyst"
-  ],
-  "location": "London",
-  "includeDetails": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `advertiser`, `location`, `salaryText`, `salaryMin`, `salaryMax`, `salaryPeriod`, `salaryCurrency`, `jobType`, `workingOption`, `postedAt`, `expiresAt`, `url`
 
 ## Computrabajo Job Alerts: New Jobs to Slack or Webhook
 
@@ -325,6 +302,29 @@ Example input:
 ```
 
 Output fields: `changeType`, `title`, `company`, `city`, `country`, `salaryText`, `workMode`, `changedFields`, `firstSeenAt`, `url`
+
+## Reed Jobs Scraper
+
+- Actor ID: `v0iddo/reed-jobs-scraper`
+- Store page: https://apify.com/v0iddo/reed-jobs-scraper
+- Price: $0.42 per 1,000 results, nothing per run
+
+Reed jobs scraper for UK job postings from reed.co.uk: title, company, agency or employer, place, county, region, postcode, salary range and period, job type, full or part time, remote or hybrid, posting and expiry dates, sector, skills and the description.
+
+Example input:
+
+```json
+{
+  "searchTerms": [
+    "data analyst"
+  ],
+  "location": "London",
+  "includeDetails": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `advertiser`, `location`, `salaryText`, `salaryMin`, `salaryMax`, `salaryPeriod`, `salaryCurrency`, `jobType`, `workingOption`, `postedAt`, `expiresAt`, `url`
 
 ## Hirist Jobs Scraper: India Tech Jobs, Salary
 
@@ -375,7 +375,7 @@ Example input:
 }
 ```
 
-Output fields: `title`, `company`, `city`, `country`, `salaryText`, `salaryMin`, `salaryMax`, `salaryCurrency`, `salaryInterval`, `contractType`, `schedule`, `workMode`, `education`, `postedDate`, `url`
+Output fields: `title`, `company`, `city`, `country`, `salaryText`, `salaryMin`, `salaryMax`, `salaryCurrency`, `salaryInterval`, `contractType`, `schedule`, `workMode`, `education`, `postedDate`, `url`, `applyUrl`, `searchQuery`
 
 ## Pracuj.pl Job Alerts: New Offers to Slack, Telegram, Webhook
 
@@ -605,30 +605,6 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `salaryMinLakhs`, `salaryMaxLakhs`, `skills`, `companyRating`, `postedAt`, `url`
 
-## JobServe Scraper: UK Contract Jobs, Day Rates and IR35
-
-- Actor ID: `v0iddo/jobserve-scraper`
-- Store page: https://apify.com/v0iddo/jobserve-scraper
-- Price: $2.42 per 1,000 results, nothing per run
-
-JobServe scraper for UK IT, engineering and finance jobs: title, agency or employer, location, day rate or salary as numbers with currency and period, IR35 status, contract or permanent, start date, duration and date posted.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "python"
-  ],
-  "locations": [
-    "London"
-  ],
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `location`, `rateText`, `rateMin`, `rateMax`, `ratePeriod`, `ir35`, `jobType`, `startDate`, `postedDate`, `url`
-
 ## Catho Jobs Scraper: Brazil Jobs with Salaries
 
 - Actor ID: `v0iddo/catho-jobs-scraper`
@@ -652,6 +628,30 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `salaryText`, `salaryMin`, `salaryMax`, `benefitsCount`, `vacancies`, `postedDate`, `url`
+
+## JobServe Scraper: UK Contract Jobs, Day Rates and IR35
+
+- Actor ID: `v0iddo/jobserve-scraper`
+- Store page: https://apify.com/v0iddo/jobserve-scraper
+- Price: $1.85 per 1,000 results, nothing per run
+
+JobServe scraper for UK IT, engineering and finance jobs: title, agency or employer, location, day rate or salary as numbers with currency and period, IR35 status, contract or permanent, start date, duration and date posted.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "python"
+  ],
+  "locations": [
+    "London"
+  ],
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `location`, `rateText`, `rateMin`, `rateMax`, `ratePeriod`, `ir35`, `jobType`, `startDate`, `postedDate`, `url`
 
 ## RocketJobs.pl Scraper: Jobs, Salaries, Locations
 

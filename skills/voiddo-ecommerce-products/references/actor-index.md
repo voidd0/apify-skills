@@ -84,7 +84,7 @@ Output fields: `productId`, `title`, `price`, `originalPrice`, `currency`, `sold
 - Store page: https://apify.com/v0iddo/alibaba-supplier-shortlist
 - Price: $490.00 per 1,000 results, nothing per run
 
-Alibaba supplier shortlist for each product you name: Alibaba.com suppliers ranked and scored on price against the market median, fit to your minimum order, Verified, Trade Assurance, years, rating and units sold, with each one's best offer and the reasons.
+Alibaba supplier shortlist for each product you name: Alibaba.com suppliers ranked and scored on price against the market median, fit to your minimum order, years on Alibaba and rating, with each one's best offer and the reasons.
 
 Example input:
 
@@ -131,7 +131,7 @@ Output fields: `rank`, `asin`, `title`, `price`, `rating`, `ratingsCount`, `cate
 - Store page: https://apify.com/v0iddo/alibaba-scraper
 - Price: $0.75 per 1,000 results, nothing per run
 
-Alibaba scraper for Alibaba.com product offers by keyword: price range, minimum order, image and link, and the supplier's name, country, years on Alibaba, rating, reviews and Trade Assurance.
+Alibaba scraper for Alibaba.com product offers by keyword: price range, minimum order, image and link, and the supplier's name, country, years on Alibaba, rating and reviews.
 
 Example input:
 

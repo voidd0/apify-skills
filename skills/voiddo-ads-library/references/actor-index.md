@@ -23,4 +23,4 @@ Example input:
 }
 ```
 
-Output fields: `adArchiveId`, `pageName`, `isActive`, `startDate`, `endDate`, `platforms`, `body`, `title`, `ctaText`, `linkUrl`, `displayFormat`, `imageUrls`, `adLibraryUrl`
+Output fields: `adArchiveId`, `pageName`, `isActive`, `startDate`, `endDate`, `platforms`, `body`, `title`, `ctaText`, `linkUrl`, `displayFormat`, `imageUrls`, `adLibraryUrl`, `linkCaption`, `ctaType`, `pageProfilePictureUrl`, `videoPreviewUrls`, `cards`, `isCatalogAd`, `containsAiMedia`, `totalActiveTime`, `searchUrl`
