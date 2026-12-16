@@ -2,6 +2,31 @@
 
 Every Actor below is public on the Apify Store. The example input is the one on its Store page, run every day by Apify's own test; output fields are the Actor's overview columns.
 
+## LinkedIn Jobs Scraper: Public Job Search, No Login or Cookies
+
+- Actor ID: `v0iddo/linkedin-jobs-scraper`
+- Store page: https://apify.com/v0iddo/linkedin-jobs-scraper
+- Price: $0.85 per 1,000 results, nothing per run
+
+LinkedIn jobs scraper for the public job search, no login: title, company, place, date posted, salary as shown, job link.
+
+Example input:
+
+```json
+{
+  "searchTerms": [
+    "data analyst"
+  ],
+  "locations": [
+    "United States"
+  ],
+  "postedWithin": "week",
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `location`, `datePosted`, `salaryText`, `insight`, `searchTerm`, `url`
+
 ## All Jobs Scraper
 
 - Actor ID: `v0iddo/all-jobs-scraper`
@@ -72,7 +97,7 @@ Output fields: `title`, `company`, `city`, `source`, `salaryMin`, `salaryMax`, `
 - Store page: https://apify.com/v0iddo/remote-jobs-scraper
 - Price: $0.50 per 1,000 results, nothing per run
 
-Scrape remote jobs from Remote OK, We Work Remotely, Jobicy, Working Nomads and Arbeitnow in one feed: title, company, location, eligible countries, salary, job type, level, tags, posted date and description.
+Remote jobs scraper for Remote OK, We Work Remotely, Jobicy, Working Nomads and Arbeitnow in one feed: title, company, location, eligible countries, salary, job type, level, tags, posted date and description.
 
 Example input:
 
@@ -114,6 +139,28 @@ Example input:
 
 Output fields: `title`, `company`, `locations`, `workplace`, `salaryMin`, `salaryMax`, `salaryCurrency`, `equityMin`, `companyStage`, `postedAt`, `url`
 
+## Ashby Jobs API and Scraper: Job Postings by Company
+
+- Actor ID: `v0iddo/ashby-public-jobs`
+- Store page: https://apify.com/v0iddo/ashby-public-jobs
+- Price: $1.70 per 1,000 results, nothing per run
+
+Ashby jobs API and scraper.
+
+Example input:
+
+```json
+{
+  "companies": [
+    "linear",
+    "posthog",
+    "notion"
+  ]
+}
+```
+
+Output fields: `company`, `jobId`, `title`, `location`, `employmentType`, `team`, `department`, `applyUrl`, `publishedAt`, `updatedAt`, `isRemote`, `descriptionPlain`
+
 ## Instahyre Jobs Scraper
 
 - Actor ID: `v0iddo/instahyre-jobs-scraper`
@@ -138,28 +185,6 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `skills`, `companyEmployees`, `postedDate`, `url`
-
-## Ashby Jobs API and Scraper: Job Postings by Company
-
-- Actor ID: `v0iddo/ashby-public-jobs`
-- Store page: https://apify.com/v0iddo/ashby-public-jobs
-- Price: $1.70 per 1,000 results, nothing per run
-
-Ashby jobs API and scraper.
-
-Example input:
-
-```json
-{
-  "companies": [
-    "linear",
-    "posthog",
-    "notion"
-  ]
-}
-```
-
-Output fields: `company`, `jobId`, `title`, `location`, `employmentType`, `team`, `department`, `applyUrl`, `publishedAt`, `updatedAt`, `isRemote`, `descriptionPlain`
 
 ## ATS Jobs Scraper: Greenhouse, Lever, Workday, Ashby
 
@@ -428,7 +453,7 @@ Output fields: `title`, `description`, `avgBid`, `hourly`, `currency`, `bidCount
 - Store page: https://apify.com/v0iddo/jobs-ch-scraper
 - Price: $0.90 per 1,000 results, nothing per run
 
-Scrape Swiss job postings from jobs.ch and jobup.ch: title, company, address, canton, workload percent, employment type, position, posting dates, weekly hours, industry, category, skills, benefits, the employer's website and the description.
+Jobs.ch scraper for Swiss job postings from jobs.ch and jobup.ch: title, company, address, canton, workload percent, employment type, position, posting dates, weekly hours, industry, category, occupation, the employer's website and the description.
 
 Example input:
 

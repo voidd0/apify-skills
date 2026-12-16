@@ -1,6 +1,6 @@
 ---
 name: voiddo-job-postings
-description: "Collect open job postings from company careers pages (Greenhouse, Lever, Ashby, Workday, Workable and more) and national job boards into one table: title, company, location, remote flag, posting date, salary where the employer publishes it, and the link. Routes to 34 pay-per-result Apify Actors by vøiddo. Use when the user asks to find jobs, scrape job postings, export a company's careers page, monitor new roles, collect salary data, build a job board feed, track hiring at competitors."
+description: "Collect open job postings from company careers pages (Greenhouse, Lever, Ashby, Workday, Workable and more) and national job boards into one table: title, company, location, remote flag, posting date, salary where the employer publishes it, and the link. Routes to 35 pay-per-result Apify Actors by vøiddo. Use when the user asks to find jobs, scrape job postings, export a company's careers page, monitor new roles, collect salary data, build a job board feed, track hiring at competitors."
 author: vøiddo
 author_url: https://voiddo.com
 license: MIT
@@ -38,13 +38,13 @@ Out of scope (the boundary): LinkedIn Jobs or Google Jobs: this skill does not c
    output fields and price are in [references/actor-index.md](references/actor-index.md).
 2. Fetch the live input schema and build the input from the example, changing only what the user asked for:
 
-       apify actors info "v0iddo/all-jobs-scraper" --input --json --user-agent voiddo-skills/voiddo-job-postings 2>/dev/null
+       apify actors info "v0iddo/linkedin-jobs-scraper" --input --json --user-agent voiddo-skills/voiddo-job-postings 2>/dev/null
 
 3. Size the run before it starts: cost is about rows x price per 1,000 / 1,000. Set the row cap
    (`maxItems` on most of these Actors) and tell the user the estimate when it is over $1.
 4. Run the Actor and read the rows:
 
-       apify actors call "v0iddo/all-jobs-scraper" -i '{"keywords": ["data analyst"], "country": "gb", "maxItems": 20}' --json --user-agent voiddo-skills/voiddo-job-postings 2>/dev/null
+       apify actors call "v0iddo/linkedin-jobs-scraper" -i '{"searchTerms": ["data analyst"], "locations": ["United States"], "postedWithin": "week", "maxItems": 20}' --json --user-agent voiddo-skills/voiddo-job-postings 2>/dev/null
 
 5. Check before you deliver: the row count, empty columns, and rows whose fields say an item failed (several
    Actors return one row per input that could not be read, with the reason). Report what was asked, what came back
@@ -54,13 +54,14 @@ Out of scope (the boundary): LinkedIn Jobs or Google Jobs: this skill does not c
 
 | User need | Actor ID | Per 1,000 results |
 | --- | --- | --- |
+| LinkedIn jobs scraper for the public job search, no login: title, company, place, date posted, salary as sh... | `v0iddo/linkedin-jobs-scraper` | $0.85 |
 | All jobs scraper: one run over the job boards we read for a country, or over company career sites on Greenh... | `v0iddo/all-jobs-scraper` | $1.00 |
 | India jobs feed: one scraper run over Instahyre, Apna.co, Hirist, IIMJobs and Internshala. | `v0iddo/india-jobs-feed` | $1.50 |
 | Poland jobs feed: one scraper run over Pracuj.pl, JustJoin.it, No Fluff Jobs and RocketJobs.pl. | `v0iddo/poland-jobs-feed` | $2.00 + $0.010/start |
-| Scrape remote jobs from Remote OK, We Work Remotely, Jobicy, Working Nomads and Arbeitnow in one feed: titl... | `v0iddo/remote-jobs-scraper` | $0.50 |
+| Remote jobs scraper for Remote OK, We Work Remotely, Jobicy, Working Nomads and Arbeitnow in one feed: titl... | `v0iddo/remote-jobs-scraper` | $0.50 |
 | Wellfound jobs scraper for startups (AngelList Talent) by role and location, remote jobs or a search page:... | `v0iddo/wellfound-jobs-scraper` | $0.50 |
-| Instahyre jobs scraper for India: title, company, locations, skills, experience in years, posting date, emp... | `v0iddo/instahyre-jobs-scraper` | $0.82 |
 | Ashby jobs API and scraper. | `v0iddo/ashby-public-jobs` | $1.70 |
+| Instahyre jobs scraper for India: title, company, locations, skills, experience in years, posting date, emp... | `v0iddo/instahyre-jobs-scraper` | $0.82 |
 | ATS jobs scraper for career site jobs from 11 systems: Greenhouse, Lever, Workday, Ashby, SmartRecruiters,... | `v0iddo/ats-jobs-scraper` | $3.00 + $0.005/start |
 | Workday jobs scraper for every open job on any Workday careers site (myworkdayjobs.com): title, location, c... | `v0iddo/workday-jobs-scraper` | $0.90 |
 | Seek scraper for job ads on seek.com.au and seek.co.nz, no login: title, company, place, salary with min, m... | `v0iddo/seek-scraper` | $1.02 |
@@ -72,7 +73,7 @@ Out of scope (the boundary): LinkedIn Jobs or Google Jobs: this skill does not c
 | Computrabajo scraper for jobs in 18 Latin American countries: title, company with rating, city, region, sal... | `v0iddo/computrabajo-scraper` | $1.39 + $0.000/start |
 | Watch pracuj.pl searches and get only new, changed or expired job offers, with salary and link, in one aler... | `v0iddo/pracuj-pl-job-alerts` | $2.00 |
 | Scrape Freelancer.com job listings by skill: project title, description, average bid and whether it is hour... | `v0iddo/freelancer-jobs-projects-scraper` | $0.11 |
-| Scrape Swiss job postings from jobs.ch and jobup.ch: title, company, address, canton, workload percent, emp... | `v0iddo/jobs-ch-scraper` | $0.90 |
+| Jobs.ch scraper for Swiss job postings from jobs.ch and jobup.ch: title, company, address, canton, workload... | `v0iddo/jobs-ch-scraper` | $0.90 |
 | Pracuj.pl scraper for Polish job postings: title, company, workplaces and address, salary per contract type... | `v0iddo/pracuj-pl-scraper` | $0.95 + $0.004/start |
 | Scrape job postings from IrishJobs.ie and Jobs.ie in Ireland: title, company, town, county, salary in EUR w... | `v0iddo/irishjobs-scraper` | $1.23 |
 | Scrape job listings from Kariyer.net, the largest job board in Turkey, by city, keyword or listing link. | `v0iddo/kariyer-scraper` | $0.84 |
@@ -91,11 +92,11 @@ Out of scope (the boundary): LinkedIn Jobs or Google Jobs: this skill does not c
 
 ## Other ways to call them
 
-- Apify MCP server, only these Actors as tools: `https://mcp.apify.com/?actors=v0iddo/all-jobs-scraper,v0iddo/india-jobs-feed,v0iddo/poland-jobs-feed,v0iddo/remote-jobs-scraper,v0iddo/wellfound-jobs-scraper,v0iddo/instahyre-jobs-scraper,v0iddo/ashby-public-jobs,v0iddo/ats-jobs-scraper,v0iddo/workday-jobs-scraper,v0iddo/seek-scraper`
+- Apify MCP server, only these Actors as tools: `https://mcp.apify.com/?actors=v0iddo/linkedin-jobs-scraper,v0iddo/all-jobs-scraper,v0iddo/india-jobs-feed,v0iddo/poland-jobs-feed,v0iddo/remote-jobs-scraper,v0iddo/wellfound-jobs-scraper,v0iddo/ashby-public-jobs,v0iddo/instahyre-jobs-scraper,v0iddo/ats-jobs-scraper,v0iddo/workday-jobs-scraper`
 - One HTTP request, any language (returns the JSON rows):
 
-      curl -X POST "https://api.apify.com/v2/acts/v0iddo~all-jobs-scraper/run-sync-get-dataset-items" \
-        -H "Authorization: Bearer $APIFY_TOKEN" -H 'Content-Type: application/json' -d '{"keywords": ["data analyst"], "country": "gb", "maxItems": 20}'
+      curl -X POST "https://api.apify.com/v2/acts/v0iddo~linkedin-jobs-scraper/run-sync-get-dataset-items" \
+        -H "Authorization: Bearer $APIFY_TOKEN" -H 'Content-Type: application/json' -d '{"searchTerms": ["data analyst"], "locations": ["United States"], "postedWithin": "week", "maxItems": 20}'
 
 ## Troubleshooting
 

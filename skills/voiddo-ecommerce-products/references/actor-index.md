@@ -28,28 +28,6 @@ Example input:
 
 Output fields: `asin`, `title`, `brand`, `price`, `listPrice`, `discountPercent`, `rating`, `ratingsCount`, `starsBreakdown`, `boughtInPastMonth`, `boughtInPastMonthCount`, `inStock`, `mainImage`, `url`
 
-## AliExpress Scraper: Prices, Sold Counts
-
-- Actor ID: `v0iddo/aliexpress-scraper`
-- Store page: https://apify.com/v0iddo/aliexpress-scraper
-- Price: $1.50 per 1,000 results, nothing per run
-
-AliExpress scraper for search results as product rows: product ID, title, sale price, discount, original price where the page shows one, star rating, units sold, Choice and shipping flags, delivery estimate, image and link.
-
-Example input:
-
-```json
-{
-  "searchTerms": [
-    "wireless earbuds"
-  ],
-  "maxPages": 1,
-  "maxItems": 20
-}
-```
-
-Output fields: `productId`, `image`, `title`, `price`, `currency`, `discountPercent`, `rating`, `sold`, `choice`, `url`
-
 ## TikTok Shop Scraper: Products, Prices, Units Sold, Shops
 
 - Actor ID: `v0iddo/tiktok-shop-product-scraper`
@@ -77,6 +55,28 @@ Example input:
 ```
 
 Output fields: `productId`, `title`, `price`, `originalPrice`, `currency`, `soldCount`, `rating`, `reviewCount`, `shopName`, `shopRating`, `status`, `mainImage`, `scrapedAt`, `url`
+
+## AliExpress Scraper: Prices, Sold Counts
+
+- Actor ID: `v0iddo/aliexpress-scraper`
+- Store page: https://apify.com/v0iddo/aliexpress-scraper
+- Price: $1.50 per 1,000 results, nothing per run
+
+AliExpress scraper for search results as product rows: product ID, title, sale price, discount, original price where the page shows one, star rating, units sold, Choice and shipping flags, delivery estimate, image and link.
+
+Example input:
+
+```json
+{
+  "searchTerms": [
+    "wireless earbuds"
+  ],
+  "maxPages": 1,
+  "maxItems": 20
+}
+```
+
+Output fields: `productId`, `image`, `title`, `price`, `currency`, `discountPercent`, `rating`, `sold`, `choice`, `url`
 
 ## Alibaba Supplier Shortlist by Price, MOQ and Trust
 
