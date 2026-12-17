@@ -2,7 +2,7 @@
 
 Every Actor below is public on the Apify Store. The example input is the one on its Store page, run every day by Apify's own test; output fields are the Actor's overview columns.
 
-## Zillow Search Scraper: Homes for Sale, Rent and Sold
+## Zillow Scraper: Homes for Sale, Rent and Sold
 
 - Actor ID: `v0iddo/zillow-scraper`
 - Store page: https://apify.com/v0iddo/zillow-scraper

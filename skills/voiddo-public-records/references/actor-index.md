@@ -63,24 +63,6 @@ Example input:
 
 Output fields: `awardId`, `internalId`, `detailUrl`, `recipientName`, `recipientUei`, `awardAmount`, `description`, `awardingAgency`, `awardingSubAgency`, `actionDate`, `startDate`, `endDate`
 
-## Federal Register Scraper: Rules, Proposed Rules, Notices
-
-- Actor ID: `v0iddo/federal-register-tracker`
-- Store page: https://apify.com/v0iddo/federal-register-tracker
-- Price: $0.10 per 1,000 results, nothing per run
-
-Pull Federal Register articles filtered by agency, document type, date range, significant-rule flag, or full-text query.
-
-Example input:
-
-```json
-{
-  "maxResults": 20
-}
-```
-
-Output fields: `snapshotAt`, `documentNumber`, `title`, `type`, `subtype`, `action`, `abstract`, `publicationDate`, `signingDate`, `effectiveOn`, `commentsCloseOn`, `agencies`
-
 ## openFDA Drug Recalls Scraper: Enforcement Reports
 
 - Actor ID: `v0iddo/openfda-drug-recalls`
@@ -98,6 +80,24 @@ Example input:
 ```
 
 Output fields: `recallNumber`, `eventId`, `status`, `classification`, `productType`, `recallingFirm`, `firmAddress`, `productDescription`, `productQuantity`, `reasonForRecall`, `voluntaryMandated`, `initialFirmNotification`
+
+## Federal Register Scraper: Rules, Proposed Rules, Notices
+
+- Actor ID: `v0iddo/federal-register-tracker`
+- Store page: https://apify.com/v0iddo/federal-register-tracker
+- Price: $0.10 per 1,000 results, nothing per run
+
+Pull Federal Register articles filtered by agency, document type, date range, significant-rule flag, or full-text query.
+
+Example input:
+
+```json
+{
+  "maxResults": 20
+}
+```
+
+Output fields: `snapshotAt`, `documentNumber`, `title`, `type`, `subtype`, `action`, `abstract`, `publicationDate`, `signingDate`, `effectiveOn`, `commentsCloseOn`, `agencies`
 
 ## NIH RePORTER Scraper: Research Grants by Query
 
@@ -117,27 +117,6 @@ Example input:
 ```
 
 Output fields: `applId`, `projectNum`, `projectTitle`, `fiscalYear`, `activityCode`, `awardType`, `awardAmount`, `isActive`, `projectStartDate`, `projectEndDate`, `organizationName`, `organizationCity`
-
-## Insider Trades Scraper: SEC EDGAR Form 4 by Ticker
-
-- Actor ID: `v0iddo/sec-form4-insider-trades`
-- Store page: https://apify.com/v0iddo/sec-form4-insider-trades
-- Price: $1.70 per 1,000 results, nothing per run
-
-Pull clean, parsed Form 4 insider trades from SEC EDGAR by ticker.
-
-Example input:
-
-```json
-{
-  "tickers": [
-    "AAPL",
-    "META"
-  ]
-}
-```
-
-Output fields: `ticker`, `companyCik`, `companyName`, `insiderName`, `insiderCik`, `insiderRoles`, `officerTitle`, `accessionNumber`, `filingDate`, `periodOfReport`, `filingUrl`, `xmlUrl`
 
 ## SEC 13F Scraper: Institutional Holdings by Filer
 
@@ -180,3 +159,24 @@ Example input:
 ```
 
 Output fields: `cik`, `company_name`, `accession_number`, `form`, `filing_date`, `report_date`, `primary_document`, `primary_doc_description`
+
+## Insider Trades Scraper: SEC EDGAR Form 4 by Ticker
+
+- Actor ID: `v0iddo/sec-form4-insider-trades`
+- Store page: https://apify.com/v0iddo/sec-form4-insider-trades
+- Price: $1.70 per 1,000 results, nothing per run
+
+Pull clean, parsed Form 4 insider trades from SEC EDGAR by ticker.
+
+Example input:
+
+```json
+{
+  "tickers": [
+    "AAPL",
+    "META"
+  ]
+}
+```
+
+Output fields: `ticker`, `companyCik`, `companyName`, `insiderName`, `insiderCik`, `insiderRoles`, `officerTitle`, `accessionNumber`, `filingDate`, `periodOfReport`, `filingUrl`, `xmlUrl`

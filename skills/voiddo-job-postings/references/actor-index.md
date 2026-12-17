@@ -114,31 +114,6 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `salaryMin`, `salaryMax`, `salaryCurrency`, `sourceName`, `publishedAt`, `url`
 
-## Wellfound Jobs Scraper: Salary, Equity, Stage
-
-- Actor ID: `v0iddo/wellfound-jobs-scraper`
-- Store page: https://apify.com/v0iddo/wellfound-jobs-scraper
-- Price: $0.50 per 1,000 results, nothing per run
-
-Wellfound jobs scraper for startups (AngelList Talent) by role and location, remote jobs or a search page: title, salary and equity ranges, experience, job type, remote policy, description, and the startup's size, stage, pitch and badges.
-
-Example input:
-
-```json
-{
-  "roles": [
-    "Software Engineer"
-  ],
-  "locations": [
-    "New York"
-  ],
-  "includeDetails": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `locations`, `workplace`, `salaryMin`, `salaryMax`, `salaryCurrency`, `equityMin`, `companyStage`, `postedAt`, `url`
-
 ## Ashby Jobs API and Scraper: Job Postings by Company
 
 - Actor ID: `v0iddo/ashby-public-jobs`
@@ -161,7 +136,7 @@ Example input:
 
 Output fields: `company`, `jobId`, `title`, `location`, `employmentType`, `team`, `department`, `applyUrl`, `publishedAt`, `updatedAt`, `isRemote`, `descriptionPlain`
 
-## Instahyre Jobs Scraper
+## Instahyre Scraper: India Jobs, Skills, Experience
 
 - Actor ID: `v0iddo/instahyre-jobs-scraper`
 - Store page: https://apify.com/v0iddo/instahyre-jobs-scraper
@@ -211,6 +186,54 @@ Example input:
 
 Output fields: `ats`, `company`, `title`, `department`, `location`, `remote`, `workplaceType`, `employmentType`, `postedAt`, `salaryMin`, `salaryMax`, `salaryCurrency`, `url`
 
+## Wellfound Scraper: Startup Jobs, Salary
+
+- Actor ID: `v0iddo/wellfound-jobs-scraper`
+- Store page: https://apify.com/v0iddo/wellfound-jobs-scraper
+- Price: $0.50 per 1,000 results, nothing per run
+
+Wellfound jobs scraper for startups (AngelList Talent) by role and location, remote jobs or a search page: title, salary and equity ranges, experience, job type, remote policy, description, and the startup's size, stage, pitch and badges.
+
+Example input:
+
+```json
+{
+  "roles": [
+    "Software Engineer"
+  ],
+  "locations": [
+    "New York"
+  ],
+  "includeDetails": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `locations`, `workplace`, `salaryMin`, `salaryMax`, `salaryCurrency`, `equityMin`, `companyStage`, `postedAt`, `url`
+
+## Greenhouse Jobs API and Scraper: Job Postings by Company
+
+- Actor ID: `v0iddo/greenhouse-public-jobs`
+- Store page: https://apify.com/v0iddo/greenhouse-public-jobs
+- Price: $0.20 per 1,000 results, nothing per run
+
+Greenhouse jobs API and scraper.
+
+Example input:
+
+```json
+{
+  "companies": [
+    "stripe",
+    "airbnb",
+    "vercel"
+  ],
+  "maxJobsPerCompany": 20
+}
+```
+
+Output fields: `company`, `companyName`, `jobId`, `internalJobId`, `title`, `location`, `departments`, `offices`, `language`, `requisitionId`, `firstPublished`, `updatedAt`
+
 ## Workday Jobs Scraper: Salary, Dates, Remote
 
 - Actor ID: `v0iddo/workday-jobs-scraper`
@@ -256,29 +279,6 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `salary`, `workType`, `workArrangement`, `classification`, `listedAt`, `url`
-
-## Greenhouse Jobs API and Scraper: Job Postings by Company
-
-- Actor ID: `v0iddo/greenhouse-public-jobs`
-- Store page: https://apify.com/v0iddo/greenhouse-public-jobs
-- Price: $0.20 per 1,000 results, nothing per run
-
-Greenhouse jobs API and scraper.
-
-Example input:
-
-```json
-{
-  "companies": [
-    "stripe",
-    "airbnb",
-    "vercel"
-  ],
-  "maxJobsPerCompany": 20
-}
-```
-
-Output fields: `company`, `companyName`, `jobId`, `internalJobId`, `title`, `location`, `departments`, `offices`, `language`, `requisitionId`, `firstPublished`, `updatedAt`
 
 ## Lever Jobs API and Scraper: Job Postings by Company
 
@@ -328,30 +328,7 @@ Example input:
 
 Output fields: `changeType`, `title`, `company`, `city`, `country`, `salaryText`, `workMode`, `changedFields`, `firstSeenAt`, `url`
 
-## Reed Jobs Scraper
-
-- Actor ID: `v0iddo/reed-jobs-scraper`
-- Store page: https://apify.com/v0iddo/reed-jobs-scraper
-- Price: $0.42 per 1,000 results, nothing per run
-
-Reed jobs scraper for UK job postings from reed.co.uk: title, company, agency or employer, place, county, region, postcode, salary range and period, job type, full or part time, remote or hybrid, posting and expiry dates, sector, skills and the description.
-
-Example input:
-
-```json
-{
-  "searchTerms": [
-    "data analyst"
-  ],
-  "location": "London",
-  "includeDetails": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `advertiser`, `location`, `salaryText`, `salaryMin`, `salaryMax`, `salaryPeriod`, `salaryCurrency`, `jobType`, `workingOption`, `postedAt`, `expiresAt`, `url`
-
-## Hirist Jobs Scraper: India Tech Jobs, Salary
+## Hirist Scraper: India Tech Jobs, Salary
 
 - Actor ID: `v0iddo/hirist-jobs-scraper`
 - Store page: https://apify.com/v0iddo/hirist-jobs-scraper
@@ -375,6 +352,29 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `salaryMinLakhs`, `salaryMaxLakhs`, `skills`, `companyRating`, `postedAt`, `url`
+
+## Reed Jobs Scraper
+
+- Actor ID: `v0iddo/reed-jobs-scraper`
+- Store page: https://apify.com/v0iddo/reed-jobs-scraper
+- Price: $0.42 per 1,000 results, nothing per run
+
+Reed jobs scraper for UK job postings from reed.co.uk: title, company, agency or employer, place, county, region, postcode, salary range and period, job type, full or part time, remote or hybrid, posting and expiry dates, sector, skills and the description.
+
+Example input:
+
+```json
+{
+  "searchTerms": [
+    "data analyst"
+  ],
+  "location": "London",
+  "includeDetails": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `advertiser`, `location`, `salaryText`, `salaryMin`, `salaryMax`, `salaryPeriod`, `salaryCurrency`, `jobType`, `workingOption`, `postedAt`, `expiresAt`, `url`
 
 ## Computrabajo Scraper
 
@@ -402,6 +402,30 @@ Example input:
 
 Output fields: `title`, `company`, `city`, `country`, `salaryText`, `salaryMin`, `salaryMax`, `salaryCurrency`, `salaryInterval`, `contractType`, `schedule`, `workMode`, `education`, `postedDate`, `url`, `applyUrl`, `searchQuery`
 
+## IrishJobs Scraper: IrishJobs.ie and Jobs.ie, Ireland Jobs
+
+- Actor ID: `v0iddo/irishjobs-scraper`
+- Store page: https://apify.com/v0iddo/irishjobs-scraper
+- Price: $1.23 per 1,000 results, nothing per run
+
+Scrape job postings from IrishJobs.ie and Jobs.ie in Ireland: title, company, town, county, salary in EUR with min, max and period, date posted, closing date and snippet; with details, contract, work mode, province, map point and full text.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "accountant"
+  ],
+  "location": "Dublin",
+  "site": "irishjobs.ie",
+  "includeDetails": false,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `location`, `county`, `salaryText`, `salaryMin`, `salaryMax`, `salaryInterval`, `datePosted`, `site`, `url`
+
 ## Pracuj.pl Job Alerts: New Offers to Slack, Telegram, Webhook
 
 - Actor ID: `v0iddo/pracuj-pl-job-alerts`
@@ -424,28 +448,6 @@ Example input:
 ```
 
 Output fields: `changeType`, `title`, `company`, `location`, `salaryText`, `workModes`, `changedFields`, `firstSeenAt`, `url`
-
-## Freelancer Jobs Scraper: Freelancer.com Projects
-
-- Actor ID: `v0iddo/freelancer-jobs-projects-scraper`
-- Store page: https://apify.com/v0iddo/freelancer-jobs-projects-scraper
-- Price: $0.11 per 1,000 results, nothing per run
-
-Scrape Freelancer.com job listings by skill: project title, description, average bid and whether it is hourly, bid count, required skills, payment verification status, and project URL.
-
-Example input:
-
-```json
-{
-  "skills": [
-    "python"
-  ],
-  "maxPages": 1,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `description`, `avgBid`, `hourly`, `currency`, `bidCount`, `skills`, `paymentVerified`, `daysLeft`, `url`
 
 ## Jobs.ch & Jobup.ch Scraper: Swiss Jobs
 
@@ -471,6 +473,28 @@ Example input:
 
 Output fields: `title`, `company`, `place`, `canton`, `workload`, `employmentType`, `position`, `postedAt`, `weeklyHours`, `industry`, `site`, `url`
 
+## Freelancer Jobs Scraper: Freelancer.com Projects
+
+- Actor ID: `v0iddo/freelancer-jobs-projects-scraper`
+- Store page: https://apify.com/v0iddo/freelancer-jobs-projects-scraper
+- Price: $0.11 per 1,000 results, nothing per run
+
+Scrape Freelancer.com job listings by skill: project title, description, average bid and whether it is hourly, bid count, required skills, payment verification status, and project URL.
+
+Example input:
+
+```json
+{
+  "skills": [
+    "python"
+  ],
+  "maxPages": 1,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `description`, `avgBid`, `hourly`, `currency`, `bidCount`, `skills`, `paymentVerified`, `daysLeft`, `url`
+
 ## Pracuj.pl Scraper: Poland Jobs, Salaries, Contract Type
 
 - Actor ID: `v0iddo/pracuj-pl-scraper`
@@ -493,30 +517,6 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `salaryText`, `salaryMin`, `salaryMax`, `salaryCurrency`, `salaryInterval`, `positionLevels`, `contractTypes`, `workModes`, `postedAt`, `expiresAt`, `url`
-
-## IrishJobs Scraper: IrishJobs.ie and Jobs.ie, Ireland Jobs
-
-- Actor ID: `v0iddo/irishjobs-scraper`
-- Store page: https://apify.com/v0iddo/irishjobs-scraper
-- Price: $1.23 per 1,000 results, nothing per run
-
-Scrape job postings from IrishJobs.ie and Jobs.ie in Ireland: title, company, town, county, salary in EUR with min, max and period, date posted, closing date and snippet; with details, contract, work mode, province, map point and full text.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "accountant"
-  ],
-  "location": "Dublin",
-  "site": "irishjobs.ie",
-  "includeDetails": false,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `location`, `county`, `salaryText`, `salaryMin`, `salaryMax`, `salaryInterval`, `datePosted`, `site`, `url`
 
 ## Kariyer Scraper: Kariyer.net Turkey Job Listings
 
@@ -700,7 +700,7 @@ Example input:
 
 Output fields: `title`, `companyName`, `category`, `locationCity`, `workMode`, `contractTypes`, `salaryMin`, `salaryMax`, `publishedAt`, `expiresAt`, `url`
 
-## Rozee.pk Jobs Scraper
+## Rozee.pk Scraper: Pakistan Jobs with Salary and Skills
 
 - Actor ID: `v0iddo/rozeepk-jobs-scraper`
 - Store page: https://apify.com/v0iddo/rozeepk-jobs-scraper
@@ -773,7 +773,7 @@ Example input:
 
 Output fields: `jobTitle`, `country`, `location`, `listingsOnSite`, `salariesUsed`, `salaryP25`, `salaryMedian`, `salaryP75`, `currency`, `salarySharePercent`, `searchUrl`
 
-## Mercor Jobs Scraper: Expert Work with Hourly Rates and Hours
+## Mercor Scraper: Jobs with Hourly Rates and Hours
 
 - Actor ID: `v0iddo/mercor-jobs-scraper`
 - Store page: https://apify.com/v0iddo/mercor-jobs-scraper

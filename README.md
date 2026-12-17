@@ -3,7 +3,7 @@
 Agent skills for Claude Code, Codex, Copilot, Cursor and any agent that reads `SKILL.md`. Each skill turns a data
 request ("export these careers pages to CSV", "top iPhone apps in Germany", "screen these names against OFAC") into a
 run of the right Actor on the Apify Store, with the input schema fetched, the cost sized before the run and the rows
-checked before delivery. 177 Actors in 11 skills, all pay per result.
+checked before delivery. 176 Actors in 11 skills, all pay per result.
 
 ## Install
 
@@ -30,7 +30,7 @@ Or copy a folder from `skills/` into your agent's skills directory. You need an 
 | [`voiddo-app-store-data`](skills/voiddo-app-store-data/SKILL.md) | App stores and extension marketplaces | 10 |
 | [`voiddo-public-records`](skills/voiddo-public-records/SKILL.md) | Government and regulatory records | 9 |
 | [`voiddo-market-data`](skills/voiddo-market-data/SKILL.md) | Stock quotes, exchange rates and crypto market data | 3 |
-| [`voiddo-developer-data`](skills/voiddo-developer-data/SKILL.md) | Packages, repositories and vulnerabilities | 5 |
+| [`voiddo-developer-data`](skills/voiddo-developer-data/SKILL.md) | Packages, repositories and vulnerabilities | 4 |
 | [`voiddo-research-and-news`](skills/voiddo-research-and-news/SKILL.md) | Papers, articles, newsletters and podcasts | 4 |
 | [`voiddo-events`](skills/voiddo-events/SKILL.md) | Events by place and topic | 2 |
 | [`voiddo-ads-library`](skills/voiddo-ads-library/SKILL.md) | Ads from the Meta Ad Library | 1 |
