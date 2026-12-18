@@ -258,28 +258,6 @@ Example input:
 
 Output fields: `ats`, `company`, `title`, `location`, `country`, `remote`, `workplaceType`, `employmentType`, `postedAt`, `salaryMin`, `salaryMax`, `salaryCurrency`, `url`
 
-## Seek Scraper: Jobs in Australia and New Zealand with Salaries
-
-- Actor ID: `v0iddo/seek-scraper`
-- Store page: https://apify.com/v0iddo/seek-scraper
-- Price: $1.02 per 1,000 results, nothing per run
-
-Seek scraper for job ads on seek.com.au and seek.co.nz, no login: title, company, place, salary with min, max and period, work type, work arrangement, classification, listing date and link.
-
-Example input:
-
-```json
-{
-  "searchTerms": [
-    "developer"
-  ],
-  "location": "Sydney NSW",
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `location`, `salary`, `workType`, `workArrangement`, `classification`, `listedAt`, `url`
-
 ## Lever Jobs API and Scraper: Job Postings by Company
 
 - Actor ID: `v0iddo/lever-public-jobs`
@@ -301,6 +279,28 @@ Example input:
 ```
 
 Output fields: `company`, `jobId`, `title`, `team`, `department`, `location`, `allLocations`, `country`, `workplaceType`, `commitment`, `createdAtMs`, `createdAt`
+
+## Seek Scraper: Jobs in Australia and New Zealand with Salaries
+
+- Actor ID: `v0iddo/seek-scraper`
+- Store page: https://apify.com/v0iddo/seek-scraper
+- Price: $1.02 per 1,000 results, nothing per run
+
+Seek scraper for job ads on seek.com.au and seek.co.nz, no login: title, company, place, salary with min, max and period, work type, work arrangement, classification, listing date and link.
+
+Example input:
+
+```json
+{
+  "searchTerms": [
+    "developer"
+  ],
+  "location": "Sydney NSW",
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `location`, `salary`, `workType`, `workArrangement`, `classification`, `listedAt`, `url`
 
 ## Computrabajo Job Alerts: New Jobs to Slack or Webhook
 
@@ -402,6 +402,29 @@ Example input:
 
 Output fields: `title`, `company`, `city`, `country`, `salaryText`, `salaryMin`, `salaryMax`, `salaryCurrency`, `salaryInterval`, `contractType`, `schedule`, `workMode`, `education`, `postedDate`, `url`, `applyUrl`, `searchQuery`
 
+## Pracuj.pl Job Alerts: New Offers to Slack, Telegram, Webhook
+
+- Actor ID: `v0iddo/pracuj-pl-job-alerts`
+- Store page: https://apify.com/v0iddo/pracuj-pl-job-alerts
+- Price: $2.00 per 1,000 results, nothing per run
+
+Watch pracuj.pl searches and get only new, changed or expired job offers, with salary and link, in one alert per run to Slack, Telegram or a webhook.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "księgowa"
+  ],
+  "location": "Warszawa",
+  "includeDetails": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `changeType`, `title`, `company`, `location`, `salaryText`, `workModes`, `changedFields`, `firstSeenAt`, `url`
+
 ## IrishJobs Scraper: IrishJobs.ie and Jobs.ie, Ireland Jobs
 
 - Actor ID: `v0iddo/irishjobs-scraper`
@@ -425,29 +448,6 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `county`, `salaryText`, `salaryMin`, `salaryMax`, `salaryInterval`, `datePosted`, `site`, `url`
-
-## Pracuj.pl Job Alerts: New Offers to Slack, Telegram, Webhook
-
-- Actor ID: `v0iddo/pracuj-pl-job-alerts`
-- Store page: https://apify.com/v0iddo/pracuj-pl-job-alerts
-- Price: $2.00 per 1,000 results, nothing per run
-
-Watch pracuj.pl searches and get only new, changed or expired job offers, with salary and link, in one alert per run to Slack, Telegram or a webhook.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "księgowa"
-  ],
-  "location": "Warszawa",
-  "includeDetails": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `changeType`, `title`, `company`, `location`, `salaryText`, `workModes`, `changedFields`, `firstSeenAt`, `url`
 
 ## Jobs.ch & Jobup.ch Scraper: Swiss Jobs
 
@@ -630,30 +630,6 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `salaryMinLakhs`, `salaryMaxLakhs`, `skills`, `companyRating`, `postedAt`, `url`
 
-## Catho Jobs Scraper: Brazil Jobs with Salaries
-
-- Actor ID: `v0iddo/catho-jobs-scraper`
-- Store page: https://apify.com/v0iddo/catho-jobs-scraper
-- Price: $0.79 per 1,000 results, nothing per run
-
-Catho jobs scraper for Brazilian job postings on catho.com.br: title, company, city, salary in BRL, benefits, openings and the date posted; on request the full description, contract type, schedule and benefit list.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "analista financeiro"
-  ],
-  "locations": [
-    "sao-paulo-sp"
-  ],
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `location`, `salaryText`, `salaryMin`, `salaryMax`, `benefitsCount`, `vacancies`, `postedDate`, `url`
-
 ## JobServe Scraper: UK Contract Jobs, Day Rates and IR35
 
 - Actor ID: `v0iddo/jobserve-scraper`
@@ -699,6 +675,30 @@ Example input:
 ```
 
 Output fields: `title`, `companyName`, `category`, `locationCity`, `workMode`, `contractTypes`, `salaryMin`, `salaryMax`, `publishedAt`, `expiresAt`, `url`
+
+## Catho Jobs Scraper: Brazil Jobs with Salaries
+
+- Actor ID: `v0iddo/catho-jobs-scraper`
+- Store page: https://apify.com/v0iddo/catho-jobs-scraper
+- Price: $0.79 per 1,000 results, nothing per run
+
+Catho jobs scraper for Brazilian job postings on catho.com.br: title, company, city, salary in BRL, benefits, openings and the date posted; on request the full description, contract type, schedule and benefit list.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "analista financeiro"
+  ],
+  "locations": [
+    "sao-paulo-sp"
+  ],
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `location`, `salaryText`, `salaryMin`, `salaryMax`, `benefitsCount`, `vacancies`, `postedDate`, `url`
 
 ## Rozee.pk Scraper: Pakistan Jobs with Salary and Skills
 

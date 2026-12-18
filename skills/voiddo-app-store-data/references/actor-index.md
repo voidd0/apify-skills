@@ -184,28 +184,6 @@ Example input:
 
 Output fields: `appid`, `app_name`, `recommendationid`, `voted_up`, `review_text`, `date_posted`, `hours_on_record`, `votes_up`, `votes_funny`, `awards`, `comment_count`, `author_num_games_owned`
 
-## VS Code Extension Scraper: Open VSX Registry Metadata
-
-- Actor ID: `v0iddo/vscode-marketplace-extensions`
-- Store page: https://apify.com/v0iddo/vscode-marketplace-extensions
-- Price: $1.00 per 1,000 results, nothing per run
-
-Fetches extension metadata (downloads, version, publisher, repo, license, tags, timestamps) from the Open VSX registry: the open marketplace used by VSCodium, Gitpod, Theia, Cursor.
-
-Example input:
-
-```json
-{
-  "extension_id": [
-    "redhat/java",
-    "ms-python/python",
-    "dbaeumer/vscode-eslint"
-  ]
-}
-```
-
-Output fields: `extension_id`, `namespace`, `name`, `version`, `display_name`, `description`, `published_by`, `download_count`, `average_rating`, `review_count`, `published_at`, `license`
-
 ## JetBrains Marketplace Plugin Scraper
 
 - Actor ID: `v0iddo/jetbrains-marketplace-plugins`
@@ -227,3 +205,25 @@ Example input:
 ```
 
 Output fields: `plugin_id`, `name`, `xml_id`, `link`, `description`, `vendor_name`, `rating`, `rating_votes`, `downloads`, `preview`, `family`
+
+## VS Code Extension Scraper: Open VSX Registry Metadata
+
+- Actor ID: `v0iddo/vscode-marketplace-extensions`
+- Store page: https://apify.com/v0iddo/vscode-marketplace-extensions
+- Price: $1.00 per 1,000 results, nothing per run
+
+Fetches extension metadata (downloads, version, publisher, repo, license, tags, timestamps) from the Open VSX registry: the open marketplace used by VSCodium, Gitpod, Theia, Cursor.
+
+Example input:
+
+```json
+{
+  "extension_id": [
+    "redhat/java",
+    "ms-python/python",
+    "dbaeumer/vscode-eslint"
+  ]
+}
+```
+
+Output fields: `extension_id`, `namespace`, `name`, `version`, `display_name`, `description`, `published_by`, `download_count`, `average_rating`, `review_count`, `published_at`, `license`
