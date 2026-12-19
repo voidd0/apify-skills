@@ -186,6 +186,29 @@ Example input:
 
 Output fields: `ats`, `company`, `title`, `department`, `location`, `remote`, `workplaceType`, `employmentType`, `postedAt`, `salaryMin`, `salaryMax`, `salaryCurrency`, `url`
 
+## Greenhouse Jobs API and Scraper: Job Postings by Company
+
+- Actor ID: `v0iddo/greenhouse-public-jobs`
+- Store page: https://apify.com/v0iddo/greenhouse-public-jobs
+- Price: $0.20 per 1,000 results, nothing per run
+
+Greenhouse jobs API and scraper.
+
+Example input:
+
+```json
+{
+  "companies": [
+    "stripe",
+    "airbnb",
+    "vercel"
+  ],
+  "maxJobsPerCompany": 20
+}
+```
+
+Output fields: `company`, `companyName`, `jobId`, `internalJobId`, `title`, `location`, `departments`, `offices`, `language`, `requisitionId`, `firstPublished`, `updatedAt`
+
 ## Wellfound Scraper: Startup Jobs, Salary
 
 - Actor ID: `v0iddo/wellfound-jobs-scraper`
@@ -210,29 +233,6 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `locations`, `workplace`, `salaryMin`, `salaryMax`, `salaryCurrency`, `equityMin`, `companyStage`, `postedAt`, `url`
-
-## Greenhouse Jobs API and Scraper: Job Postings by Company
-
-- Actor ID: `v0iddo/greenhouse-public-jobs`
-- Store page: https://apify.com/v0iddo/greenhouse-public-jobs
-- Price: $0.20 per 1,000 results, nothing per run
-
-Greenhouse jobs API and scraper.
-
-Example input:
-
-```json
-{
-  "companies": [
-    "stripe",
-    "airbnb",
-    "vercel"
-  ],
-  "maxJobsPerCompany": 20
-}
-```
-
-Output fields: `company`, `companyName`, `jobId`, `internalJobId`, `title`, `location`, `departments`, `offices`, `language`, `requisitionId`, `firstPublished`, `updatedAt`
 
 ## Workday Jobs Scraper: Salary, Dates, Remote
 
@@ -302,6 +302,31 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `salary`, `workType`, `workArrangement`, `classification`, `listedAt`, `url`
 
+## Hirist Scraper: India Tech Jobs, Salary
+
+- Actor ID: `v0iddo/hirist-jobs-scraper`
+- Store page: https://apify.com/v0iddo/hirist-jobs-scraper
+- Price: $0.50 per 1,000 results, nothing per run
+
+Hirist jobs scraper for India tech jobs from hirist.tech: title, company, locations, experience in years, salary in lakhs when shown, skills, category, remote flag, posting time, the employer's AmbitionBox rating and profile, and the description.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "python"
+  ],
+  "locations": [
+    "Bangalore"
+  ],
+  "includeDetails": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `salaryMinLakhs`, `salaryMaxLakhs`, `skills`, `companyRating`, `postedAt`, `url`
+
 ## Computrabajo Job Alerts: New Jobs to Slack or Webhook
 
 - Actor ID: `v0iddo/computrabajo-job-alerts`
@@ -327,31 +352,6 @@ Example input:
 ```
 
 Output fields: `changeType`, `title`, `company`, `city`, `country`, `salaryText`, `workMode`, `changedFields`, `firstSeenAt`, `url`
-
-## Hirist Scraper: India Tech Jobs, Salary
-
-- Actor ID: `v0iddo/hirist-jobs-scraper`
-- Store page: https://apify.com/v0iddo/hirist-jobs-scraper
-- Price: $0.50 per 1,000 results, nothing per run
-
-Hirist jobs scraper for India tech jobs from hirist.tech: title, company, locations, experience in years, salary in lakhs when shown, skills, category, remote flag, posting time, the employer's AmbitionBox rating and profile, and the description.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "python"
-  ],
-  "locations": [
-    "Bangalore"
-  ],
-  "includeDetails": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `salaryMinLakhs`, `salaryMaxLakhs`, `skills`, `companyRating`, `postedAt`, `url`
 
 ## Reed Jobs Scraper
 
@@ -449,6 +449,28 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `county`, `salaryText`, `salaryMin`, `salaryMax`, `salaryInterval`, `datePosted`, `site`, `url`
 
+## Freelancer Jobs Scraper: Freelancer.com Projects
+
+- Actor ID: `v0iddo/freelancer-jobs-projects-scraper`
+- Store page: https://apify.com/v0iddo/freelancer-jobs-projects-scraper
+- Price: $0.11 per 1,000 results, nothing per run
+
+Scrape Freelancer.com job listings by skill: project title, description, average bid and whether it is hourly, bid count, required skills, payment verification status, and project URL.
+
+Example input:
+
+```json
+{
+  "skills": [
+    "python"
+  ],
+  "maxPages": 1,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `description`, `avgBid`, `hourly`, `currency`, `bidCount`, `skills`, `paymentVerified`, `daysLeft`, `url`
+
 ## Jobs.ch & Jobup.ch Scraper: Swiss Jobs
 
 - Actor ID: `v0iddo/jobs-ch-scraper`
@@ -472,28 +494,6 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `place`, `canton`, `workload`, `employmentType`, `position`, `postedAt`, `weeklyHours`, `industry`, `site`, `url`
-
-## Freelancer Jobs Scraper: Freelancer.com Projects
-
-- Actor ID: `v0iddo/freelancer-jobs-projects-scraper`
-- Store page: https://apify.com/v0iddo/freelancer-jobs-projects-scraper
-- Price: $0.11 per 1,000 results, nothing per run
-
-Scrape Freelancer.com job listings by skill: project title, description, average bid and whether it is hourly, bid count, required skills, payment verification status, and project URL.
-
-Example input:
-
-```json
-{
-  "skills": [
-    "python"
-  ],
-  "maxPages": 1,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `description`, `avgBid`, `hourly`, `currency`, `bidCount`, `skills`, `paymentVerified`, `daysLeft`, `url`
 
 ## Pracuj.pl Scraper: Poland Jobs, Salaries, Contract Type
 
@@ -706,7 +706,7 @@ Output fields: `title`, `company`, `location`, `salaryText`, `salaryMin`, `salar
 - Store page: https://apify.com/v0iddo/rozeepk-jobs-scraper
 - Price: $0.79 per 1,000 results, nothing per run
 
-Scrape job listings from Rozee.pk by keyword and optional city.
+Rozee.pk jobs scraper for listings by keyword and optional city.
 
 Example input:
 
@@ -777,7 +777,7 @@ Output fields: `jobTitle`, `country`, `location`, `listingsOnSite`, `salariesUse
 
 - Actor ID: `v0iddo/mercor-jobs-scraper`
 - Store page: https://apify.com/v0iddo/mercor-jobs-scraper
-- Price: $1.17 per 1,000 results, nothing per run
+- Price: $1.00 per 1,000 results, nothing per run
 
 Mercor jobs scraper for the open listings of work.mercor.com: title, field, commitment, hourly rate from and to, hours a week, place, countries it is open to, openings, referral bonus, full text and time posted.
 

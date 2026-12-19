@@ -58,8 +58,8 @@ Out of scope (the boundary): Pages behind a login: out of scope.
 | Instagram profile scraper for public accounts, no login or cookies: one row for each username with exact fo... | `v0iddo/instagram-profile-scraper` | $1.00 |
 | Instagram reels transcript scraper: speech to text for public reels and video posts by link, or the latest... | `v0iddo/instagram-reels-transcript-scraper` | $43.09 |
 | Instagram post details scraper for links of public posts and reels, no login or cookies: likes, comments co... | `v0iddo/instagram-post-details-scraper` | $1.00 |
-| TikTok profile scraper for public accounts, no login or cookies: one row for each username with exact follo... | `v0iddo/tiktok-profile-scraper` | $1.00 |
 | Crawls any public website from a start URL, follows internal links up to a set depth, and extracts title, b... | `v0iddo/website-content-crawler` | $2.29 |
+| TikTok profile scraper for public accounts, no login or cookies: one row for each username with exact follo... | `v0iddo/tiktok-profile-scraper` | $1.00 |
 | YouTube channel scraper for public channels and playlists, no login or cookies: one row for each channel (s... | `v0iddo/youtube-channel-scraper` | $0.85 |
 | Similarweb scraper for top websites rankings by category: global rank, domain, category, rank change, avera... | `v0iddo/similarweb-scraper` | $1.70 |
 | Capture a public web page as a PNG, JPEG or WEBP image: any viewport size, full page, retina scaling, optio... | `v0iddo/url-screenshot` | $1.60 |
@@ -73,13 +73,13 @@ Out of scope (the boundary): Pages behind a login: out of scope.
 | Internshala scraper for internships and fresher jobs on internshala.com: title, company, location, stipend,... | `v0iddo/internshala-scraper` | $0.26 |
 | Telegram channel scraper for public channels: every post with its text, date, views, reactions, links, phot... | `v0iddo/telegram-channel-scraper` | $0.74 |
 | Threads profile scraper for public accounts, no login or cookies: one row for each username with followers,... | `v0iddo/threads-profile-scraper` | $1.50 |
+| Extract still frames from video files as JPEG, PNG or WebP images with timecodes: one every N seconds, a nu... | `v0iddo/video-frame-extractor` | $1.50 |
 | Google Autocomplete scraper for search suggestions of any keyword list, with position and relevance score. | `v0iddo/google-autocomplete-scraper` | $0.77 |
 | Airbnb rooms scraper: paste listing links or IDs and get one row each with type, guests, beds by room, ever... | `v0iddo/airbnb-rooms-scraper` | $1.70 |
-| Extract still frames from video files as JPEG, PNG or WebP images with timecodes: one every N seconds, a nu... | `v0iddo/video-frame-extractor` | $1.50 |
 | Snapchat scraper for public creator profiles: name, subscribers, bio, and the Spotlight stats of each video... | `v0iddo/snapchat-scraper` | $1.69 + $0.001/start |
 | Hiring Cafe scraper for job listings from Hiring.Cafe: title, company, location, workplace type, seniority,... | `v0iddo/hiring-cafe-scraper` | $1.00 |
-| Domain availability checker for domains in bulk: one row per domain with available or registered, registrar... | `v0iddo/domain-availability-checker` | $1.00 |
 | Extract the text of PDF files page by page, as plain text or as Markdown with headings, bold, lists and par... | `v0iddo/pdf-text-extractor` | $3.82 |
+| Domain availability checker for domains in bulk: one row per domain with available or registered, registrar... | `v0iddo/domain-availability-checker` | $1.00 |
 | Scrape Moz's Top 500 Websites list: rank, root domain, DA score, and linking root domain count. | `v0iddo/moz-scraper` | $4.59 |
 | Twitch scraper for public channels, live streams, clips, videos and categories, no login: followers, live v... | `v0iddo/twitch-scraper` | $2.55 |
 | Y Combinator scraper for the public company directory: name, batch, status, industries, location, website,... | `v0iddo/y-combinator-scraper` | $0.85 |
@@ -87,18 +87,18 @@ Out of scope (the boundary): Pages behind a login: out of scope.
 | On page SEO audit for any public web pages: title, meta description, headings, canonical, indexability, str... | `v0iddo/seo-audit` | $6.80 |
 | Scrape tennis scores: ATP and WTA match results of any day with set by set scores, tiebreaks, winner and pr... | `v0iddo/tennis-scores-api` | $3.82 |
 | Turn an HTML document into a print-ready PDF with page size, margins, orientation and page-numbered header... | `v0iddo/html-to-pdf` | $3.40 |
-| Truth Social scraper for public posts from accounts via the public REST API. | `v0iddo/truth-social-scraper` | $2.72 |
 | Ycombinator was scraper for the Work at a Startup jobs board. | `v0iddo/ycombinator-was-scraper` | $2.00 |
+| Truth Social scraper for public posts from accounts via the public REST API. | `v0iddo/truth-social-scraper` | $2.72 |
 | Luma event scraper for public event listings from luma.com city and calendar pages. | `v0iddo/luma-event-scraper` | $2.38 |
 | France Travail scraper for francetravail.fr (ex Pole Emploi) job offers by job title, town, department or a... | `v0iddo/francetravail` | $0.81 |
 | Scrape public Bluesky accounts: posts with text, like count, repost count, reply count, language, media fla... | `v0iddo/bluesky-scraper` | $0.72 |
 | Made in China scraper for Made-in-China.com product search pages by keyword. | `v0iddo/made-in-china-scraper` | $1.00 |
 | Apna.co scraper for job listings in India: title, company, city and area, monthly salary range in INR, offi... | `v0iddo/apna-co-scraper` | $0.78 |
 | WHOIS lookup for any domain: registrar, creation and expiry dates, domain age, days to expiry, name servers... | `v0iddo/whois-domain-lookup` | $2.29 |
-| Gumroad scraper for digital products on Discover: name, price and currency, pay what you want, type, rating... | `v0iddo/gumroad-scraper` | $3.82 |
-| North Data scraper for European company profiles from northdata.com: company name, register number, court,... | `v0iddo/north-data-scraper` | $3.40 |
-| Kwai scraper for public videos and creators: caption, hashtags, views, likes, comment and share counts, dur... | `v0iddo/kwai-scraper` | $1.69 |
 | Scrape the ForexFactory economic calendar into rows with date, time (ET), currency, impact level, event nam... | `v0iddo/forexfactory-economic-calendar` | $1.41 |
+| Gumroad scraper for digital products on Discover: name, price and currency, pay what you want, type, rating... | `v0iddo/gumroad-scraper` | $3.82 |
+| North Data scraper for European company profiles from northdata.com: company name, register number, court,... | `v0iddo/north-data-scraper` | $1.70 |
+| Kwai scraper for public videos and creators: caption, hashtags, views, likes, comment and share counts, dur... | `v0iddo/kwai-scraper` | $1.69 |
 | Reclame Aqui scraper for Brazilian companies: every complaint with its title, full text, status, category,... | `v0iddo/reclame-aqui-scraper` | $4.25 |
 | Scrape Canada jobbank listings from jobbank.gc.ca by keyword and location: job title, employer, city and pr... | `v0iddo/jobbank` | $0.70 |
 | ALDI scraper for ALDI Australia groceries by search word, category, offer list or Special Buys date: name,... | `v0iddo/aldi-au-scraper` | $0.50 + $0.005/start |
@@ -109,44 +109,44 @@ Out of scope (the boundary): Pages behind a login: out of scope.
 | Stocktwits scraper for stock and crypto messages with the Bullish or Bearish label, likes, replies, cashtag... | `v0iddo/stocktwits-scraper` | $0.77 |
 | Scrape Myntra category and search listing pages into product rows: product ID, name, brand, price, MRP, dis... | `v0iddo/myntra-product-scraper` | $1.61 |
 | DuckDuckGo scraper for web search results as structured rows: title, URL, snippet, position, and query. | `v0iddo/duckduckgo-scraper` | $1.00 |
+| Scrape IT job offers from JustJoin.it in Poland: title, company, city, work mode, seniority, tech stack, sa... | `v0iddo/justjoin-it` | $0.50 |
 | Scrape Rakuten Ichiba search results into product rows: title, JPY price, shop name, review score, review c... | `v0iddo/rakuten-japan-listings-scraper` | $1.28 |
+| Scrape Substack newsletter profiles by creator handle: publication name, URL, description, paid tier status... | `v0iddo/creator-leads-scraper` | $2.89 |
 | Scrape job listings from jobteaser.com: title, company, location, contract type, posted time, easy-apply an... | `v0iddo/jobteaser-job-scraper` | $0.79 |
 | PeoplePerHour job scraper for freelance job listings from category pages, or the jobs that hold your search... | `v0iddo/peopleperhour-job-scraper` | $0.85 |
-| Scrape Substack newsletter profiles by creator handle: publication name, URL, description, paid tier status... | `v0iddo/creator-leads-scraper` | $2.89 |
 | Sikayetvar scraper for Turkish brands: every complaint with its full text, topic, category, hashtags, filin... | `v0iddo/sikayetvar-scraper` | $1.92 |
-| Scrape IT job offers from JustJoin.it in Poland: title, company, city, work mode, seniority, tech stack, sa... | `v0iddo/justjoin-it` | $0.50 |
+| Scrape TheFork city listing pages into restaurant rows: name, cuisine, address, TheFork rating, review coun... | `v0iddo/thefork-restaurant-reviews-scraper` | $2.38 |
 | Nykaa scraper for beauty products on nykaa.com. | `v0iddo/nykaa-scraper` | $2.07 |
+| BusinessesForSale scraper for businesses and franchises for sale in 27 countries and worldwide: asking pric... | `v0iddo/businessesforsale-scraper` | $0.72 |
 | Scrape job postings from elempleo.com, Colombia's second largest job board: title, company, city, salary ba... | `v0iddo/elempleo-scraper` | $0.85 |
 | Scrape StubHub events by search term (performer, team, venue) or from performer, category and event page li... | `v0iddo/stubhub` | $2.55 |
-| BusinessesForSale scraper for businesses and franchises for sale in 27 countries and worldwide: asking pric... | `v0iddo/businessesforsale-scraper` | $0.72 |
 | Hostelworld scraper for hostels in any city: name, rating and its seven parts, reviews count, lowest dorm b... | `v0iddo/hostelworld-scraper` | $1.27 |
 | Snapchat ads scraper for Snap's public ad libraries: ads shown in the EU by advertiser with headline, landi... | `v0iddo/snapchat-ads-scraper` | $0.68 |
 | Scrape the Royal Caribbean fleet directory: every cruise ship with its class, name, description, image, and... | `v0iddo/royal-caribbean-scraper` | $1.16 |
-| Scrape TheFork city listing pages into restaurant rows: name, cuisine, address, TheFork rating, review coun... | `v0iddo/thefork-restaurant-reviews-scraper` | $2.38 |
-| Convert a date and time between IANA time zones with exact daylight-saving handling, inspect a zone's offse... | `v0iddo/time-zone-converter` | $1.00 |
 | Transentreprise scraper for businesses for sale in France: every offer of the CCI and CMA marketplace with... | `v0iddo/transentreprise-scraper` | $2.00 |
 | Ricardo scraper for Swiss marketplace listings: title, price in CHF, current bid, bids, buy now price, end... | `v0iddo/ricardo-scraper` | $0.85 |
+| Convert a date and time between IANA time zones with exact daylight-saving handling, inspect a zone's offse... | `v0iddo/time-zone-converter` | $1.00 |
 | Djinni.co job scraper for tech job listings: title, company, category, salary range, experience, employment... | `v0iddo/djinni-co-job-scraper` | $0.81 |
+| Posh.vip scraper for party, nightlife and social events in 15 US cities: title, local and UTC start, venue,... | `v0iddo/posh-vip-scraper` | $1.68 |
 | Scrape CarGurus vehicle search pages by ZIP code: VIN, make, model, year, trim, price, MSRP, mileage, fuel... | `v0iddo/cargurus-zipcode-search-scraper` | $0.85 |
 | Meteojob scraper for French job offers: title, company, salary from and to with its period, town, postcode,... | `v0iddo/meteojob-scraper` | $0.85 |
-| Posh.vip scraper for party, nightlife and social events in 15 US cities: title, local and UTC start, venue,... | `v0iddo/posh-vip-scraper` | $1.68 |
 | Scrape Indian listed company fundamentals from screener.in: market cap, P/E, ROCE, ROE, book value, dividen... | `v0iddo/screener-in-scraper` | $4.25 |
 | rbauction scraper for Ritchie Bros heavy equipment and truck auctions: make, model, year, hours or mileage,... | `v0iddo/rbauction-scraper` | $1.80 |
 | Scrape Canadian job listings from eluta.ca by keyword and location. | `v0iddo/eluta-ca-job-scraper` | $0.77 |
 | PriceCharting product scraper for video games, Pokemon and other trading cards, comics, coins, Funko Pops a... | `v0iddo/pricecharting-product-scraper` | $2.13 |
+| Capcut trending templates scraper for category pages on capcut.com. | `v0iddo/capcut-trending-templates-scraper` | $1.98 |
 | falabella scraper for Falabella Chile: name, brand, price, CMR card price, crossed price, discount, rating,... | `v0iddo/falabella-scraper` | $1.27 |
 | Arbeitnow scraper for jobs in Germany: title, company, city, salary from and to, job type, tags, remote and... | `v0iddo/arbeitnow-scraper` | $1.00 |
-| Capcut trending templates scraper for category pages on capcut.com. | `v0iddo/capcut-trending-templates-scraper` | $1.61 |
 | Magneto365 scraper for job postings in Colombia: title, company, city, monthly salary range in COP, contrac... | `v0iddo/magneto365-scraper` | $1.27 |
 | Meinestadt.de job scraper for listings from jobs.meinestadt.de: search by job title and city or paste list... | `v0iddo/meinestadt-de-job-scraper` | $1.76 |
 | momo scraper for momoshop.com.tw in Taiwan: name, brand, price, list price, discount, member price, stock,... | `v0iddo/momo-scraper` | $1.27 |
+| Wongnai scraper for Thailand: restaurants, cafes, spas, hotels and shops by keyword and place, with rating,... | `v0iddo/wongnai-scraper` | $2.55 |
 | Homeless.co.il scraper for Israeli property ads: homes to buy or rent and commercial property, from owners... | `v0iddo/homeless-co-il-scraper` | $3.82 |
 | Validate a JSON document, or up to 1000 of them, against a JSON Schema (draft 7, 2019-09 or 2020-12) and li... | `v0iddo/validate-json-schema` | $1.00 |
 | FreeJobAlert scraper for India's government job notifications: recruiting board and organization, post, num... | `v0iddo/freejobalert-scraper` | $2.23 |
 | Fetch MLB game scores from the official Stats API: game ID, teams, final score, R-H-E totals, inning-by-inn... | `v0iddo/mlb-daily-scoreboard-scraper` | $2.00 |
-| Wongnai scraper for Thailand: restaurants, cafes, spas, hotels and shops by keyword and place, with rating,... | `v0iddo/wongnai-scraper` | $2.55 |
-| World Bank tenders scraper for procurement notices of World Bank projects in 150 countries: open invitation... | `v0iddo/world-bank-tenders-scraper` | $1.70 |
 | Sortlist company agency scraper for agency listings on sortlist.com service category pages. | `v0iddo/sortlist-company-agency-scraper` | $1.27 |
+| World Bank tenders scraper for procurement notices of World Bank projects in 150 countries: open invitation... | `v0iddo/world-bank-tenders-scraper` | $1.70 |
 | FreeWork scraper for French IT job postings and contractor missions: title, company, place, contract types,... | `v0iddo/freework-scraper` | $1.70 |
 | GeBIZ scraper for Singapore government procurement: open tenders and quotations with agency, category, publ... | `v0iddo/gebiz-scraper` | $2.00 |
 | Render an HTML snippet to a PNG, JPEG or WEBP image at any width, with retina scaling and transparent backg... | `v0iddo/html-to-image` | $3.40 |
@@ -154,7 +154,7 @@ Out of scope (the boundary): Pages behind a login: out of scope.
 
 ## Other ways to call them
 
-- Apify MCP server, only these Actors as tools: `https://mcp.apify.com/?actors=v0iddo/google-maps-scraper,v0iddo/instagram-profile-scraper,v0iddo/instagram-reels-transcript-scraper,v0iddo/instagram-post-details-scraper,v0iddo/tiktok-profile-scraper,v0iddo/website-content-crawler,v0iddo/youtube-channel-scraper,v0iddo/similarweb-scraper,v0iddo/url-screenshot,v0iddo/tiktok-video-scraper`
+- Apify MCP server, only these Actors as tools: `https://mcp.apify.com/?actors=v0iddo/google-maps-scraper,v0iddo/instagram-profile-scraper,v0iddo/instagram-reels-transcript-scraper,v0iddo/instagram-post-details-scraper,v0iddo/website-content-crawler,v0iddo/tiktok-profile-scraper,v0iddo/youtube-channel-scraper,v0iddo/similarweb-scraper,v0iddo/url-screenshot,v0iddo/tiktok-video-scraper`
 - One HTTP request, any language (returns the JSON rows):
 
       curl -X POST "https://api.apify.com/v2/acts/v0iddo~google-maps-scraper/run-sync-get-dataset-items" \
