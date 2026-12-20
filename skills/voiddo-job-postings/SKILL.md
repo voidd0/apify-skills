@@ -78,11 +78,11 @@ Out of scope (the boundary): LinkedIn Jobs or Google Jobs: this skill does not c
 | Pracuj.pl scraper for Polish job postings: title, company, workplaces and address, salary per contract type... | `v0iddo/pracuj-pl-scraper` | $0.95 + $0.004/start |
 | Scrape job listings from Kariyer.net, the largest job board in Turkey, by city, keyword or listing link. | `v0iddo/kariyer-scraper` | $0.84 |
 | Scrape open job postings from joinhandshake.com into structured rows: title, department, employment type, l... | `v0iddo/handshake-jobs` | $0.85 |
-| Scrape IT job offers from No Fluff Jobs (nofluffjobs.com) in Poland: title, company, category, seniority, m... | `v0iddo/nofluffjobs` | $0.54 |
 | WeWorkRemotely jobs scraper for remote job listings from weworkremotely.com by category or keyword. | `v0iddo/weworkremotely-jobs-scraper` | $0.85 |
+| Scrape IT job offers from No Fluff Jobs (nofluffjobs.com) in Poland: title, company, category, seniority, m... | `v0iddo/nofluffjobs` | $0.54 |
 | iimjobs scraper for India finance, sales, consulting, HR and operations jobs from iimjobs.com: company, loc... | `v0iddo/iimjobs-scraper` | $4.25 |
-| JobServe scraper for UK IT, engineering and finance jobs: title, agency or employer, location, day rate or... | `v0iddo/jobserve-scraper` | $1.85 |
 | rocketjobs.pl scraper that collects Polish job offers: title, company, salary range, city, contract type, c... | `v0iddo/rocketjobs-pl-scraper` | $0.85 |
+| JobServe scraper for UK IT, engineering and finance jobs: title, agency or employer, location, day rate or... | `v0iddo/jobserve-scraper` | $1.85 |
 | Catho jobs scraper for Brazilian job postings on catho.com.br: title, company, city, salary in BRL, benefit... | `v0iddo/catho-jobs-scraper` | $0.79 |
 | Rozee.pk jobs scraper for listings by keyword and optional city. | `v0iddo/rozeepk-jobs-scraper` | $0.79 |
 | Scrape Brazilian job postings from Gupy, the hiring system of most large employers in Brazil: title, compan... | `v0iddo/gupy-scraper` | $0.50 |

@@ -561,28 +561,6 @@ Example input:
 
 Output fields: `jobId`, `title`, `department`, `employmentType`, `workplaceType`, `location`, `isRemote`, `publishedAt`, `compensationSummary`, `compensationMin`, `compensationMax`, `compensationCurrency`, `description`, `url`, `applyUrl`
 
-## No Fluff Jobs Scraper: Polish IT Jobs and Salaries
-
-- Actor ID: `v0iddo/nofluffjobs`
-- Store page: https://apify.com/v0iddo/nofluffjobs
-- Price: $0.54 per 1,000 results, nothing per run
-
-Scrape IT job offers from No Fluff Jobs (nofluffjobs.com) in Poland: title, company, category, seniority, must have skills, work mode, city, salary from and to with currency and period, B2B or employment contract, date and link.
-
-Example input:
-
-```json
-{
-  "technologies": [
-    "Python"
-  ],
-  "salaryOnly": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `companyName`, `category`, `seniority`, `workMode`, `city`, `skills`, `salaryFrom`, `salaryTo`, `currency`, `salaryInterval`, `salaryType`, `contractType`, `postedAt`, `url`
-
 ## We Work Remotely Jobs Scraper
 
 - Actor ID: `v0iddo/weworkremotely-jobs-scraper`
@@ -604,6 +582,28 @@ Example input:
 ```
 
 Output fields: `jobId`, `title`, `company`, `category`, `jobType`, `region`, `salary`, `postedDate`, `url`
+
+## No Fluff Jobs Scraper: Polish IT Jobs and Salaries
+
+- Actor ID: `v0iddo/nofluffjobs`
+- Store page: https://apify.com/v0iddo/nofluffjobs
+- Price: $0.54 per 1,000 results, nothing per run
+
+Scrape IT job offers from No Fluff Jobs (nofluffjobs.com) in Poland: title, company, category, seniority, must have skills, work mode, city, salary from and to with currency and period, B2B or employment contract, date and link.
+
+Example input:
+
+```json
+{
+  "technologies": [
+    "Python"
+  ],
+  "salaryOnly": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `companyName`, `category`, `seniority`, `workMode`, `city`, `skills`, `salaryFrom`, `salaryTo`, `currency`, `salaryInterval`, `salaryType`, `contractType`, `postedAt`, `url`
 
 ## IIMJobs Scraper
 
@@ -630,6 +630,28 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `salaryMinLakhs`, `salaryMaxLakhs`, `skills`, `companyRating`, `postedAt`, `url`
 
+## RocketJobs.pl Scraper: Jobs, Salaries, Locations
+
+- Actor ID: `v0iddo/rocketjobs-pl-scraper`
+- Store page: https://apify.com/v0iddo/rocketjobs-pl-scraper
+- Price: $0.85 per 1,000 results, nothing per run
+
+rocketjobs.pl scraper that collects Polish job offers: title, company, salary range, city, contract type, category, posting date, expiry date, and a direct link to each offer.
+
+Example input:
+
+```json
+{
+  "startUrls": [
+    "https://rocketjobs.pl/oferty-pracy/wszystkie-lokalizacje/sales"
+  ],
+  "maxPages": 1,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `companyName`, `category`, `locationCity`, `workMode`, `contractTypes`, `salaryMin`, `salaryMax`, `publishedAt`, `expiresAt`, `url`
+
 ## JobServe Scraper: UK Contract Jobs, Day Rates and IR35
 
 - Actor ID: `v0iddo/jobserve-scraper`
@@ -653,28 +675,6 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `rateText`, `rateMin`, `rateMax`, `ratePeriod`, `ir35`, `jobType`, `startDate`, `postedDate`, `url`
-
-## RocketJobs.pl Scraper: Jobs, Salaries, Locations
-
-- Actor ID: `v0iddo/rocketjobs-pl-scraper`
-- Store page: https://apify.com/v0iddo/rocketjobs-pl-scraper
-- Price: $0.85 per 1,000 results, nothing per run
-
-rocketjobs.pl scraper that collects Polish job offers: title, company, salary range, city, contract type, category, posting date, expiry date, and a direct link to each offer.
-
-Example input:
-
-```json
-{
-  "startUrls": [
-    "https://rocketjobs.pl/oferty-pracy/wszystkie-lokalizacje/sales"
-  ],
-  "maxPages": 1,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `companyName`, `category`, `locationCity`, `workMode`, `contractTypes`, `salaryMin`, `salaryMax`, `publishedAt`, `expiresAt`, `url`
 
 ## Catho Jobs Scraper: Brazil Jobs with Salaries
 
