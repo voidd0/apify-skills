@@ -449,28 +449,6 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `county`, `salaryText`, `salaryMin`, `salaryMax`, `salaryInterval`, `datePosted`, `site`, `url`
 
-## Freelancer Jobs Scraper: Freelancer.com Projects
-
-- Actor ID: `v0iddo/freelancer-jobs-projects-scraper`
-- Store page: https://apify.com/v0iddo/freelancer-jobs-projects-scraper
-- Price: $0.11 per 1,000 results, nothing per run
-
-Scrape Freelancer.com job listings by skill: project title, description, average bid and whether it is hourly, bid count, required skills, payment verification status, and project URL.
-
-Example input:
-
-```json
-{
-  "skills": [
-    "python"
-  ],
-  "maxPages": 1,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `description`, `avgBid`, `hourly`, `currency`, `bidCount`, `skills`, `paymentVerified`, `daysLeft`, `url`
-
 ## Jobs.ch & Jobup.ch Scraper: Swiss Jobs
 
 - Actor ID: `v0iddo/jobs-ch-scraper`
@@ -494,6 +472,28 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `place`, `canton`, `workload`, `employmentType`, `position`, `postedAt`, `weeklyHours`, `industry`, `site`, `url`
+
+## Freelancer Jobs Scraper: Freelancer.com Projects
+
+- Actor ID: `v0iddo/freelancer-jobs-projects-scraper`
+- Store page: https://apify.com/v0iddo/freelancer-jobs-projects-scraper
+- Price: $0.11 per 1,000 results, nothing per run
+
+Scrape Freelancer.com job listings by skill: project title, description, average bid and whether it is hourly, bid count, required skills, payment verification status, and project URL.
+
+Example input:
+
+```json
+{
+  "skills": [
+    "python"
+  ],
+  "maxPages": 1,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `description`, `avgBid`, `hourly`, `currency`, `bidCount`, `skills`, `paymentVerified`, `daysLeft`, `url`
 
 ## Pracuj.pl Scraper: Poland Jobs, Salaries, Contract Type
 
@@ -561,50 +561,6 @@ Example input:
 
 Output fields: `jobId`, `title`, `department`, `employmentType`, `workplaceType`, `location`, `isRemote`, `publishedAt`, `compensationSummary`, `compensationMin`, `compensationMax`, `compensationCurrency`, `description`, `url`, `applyUrl`
 
-## We Work Remotely Jobs Scraper
-
-- Actor ID: `v0iddo/weworkremotely-jobs-scraper`
-- Store page: https://apify.com/v0iddo/weworkremotely-jobs-scraper
-- Price: $0.85 per 1,000 results, nothing per run
-
-WeWorkRemotely jobs scraper for remote job listings from weworkremotely.com by category or keyword.
-
-Example input:
-
-```json
-{
-  "categoryUrls": [
-    "https://weworkremotely.com/categories/remote-devops-sysadmin-jobs",
-    "https://weworkremotely.com/categories/remote-customer-support-jobs"
-  ],
-  "maxItems": 20
-}
-```
-
-Output fields: `jobId`, `title`, `company`, `category`, `jobType`, `region`, `salary`, `postedDate`, `url`
-
-## No Fluff Jobs Scraper: Polish IT Jobs and Salaries
-
-- Actor ID: `v0iddo/nofluffjobs`
-- Store page: https://apify.com/v0iddo/nofluffjobs
-- Price: $0.54 per 1,000 results, nothing per run
-
-Scrape IT job offers from No Fluff Jobs (nofluffjobs.com) in Poland: title, company, category, seniority, must have skills, work mode, city, salary from and to with currency and period, B2B or employment contract, date and link.
-
-Example input:
-
-```json
-{
-  "technologies": [
-    "Python"
-  ],
-  "salaryOnly": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `companyName`, `category`, `seniority`, `workMode`, `city`, `skills`, `salaryFrom`, `salaryTo`, `currency`, `salaryInterval`, `salaryType`, `contractType`, `postedAt`, `url`
-
 ## IIMJobs Scraper
 
 - Actor ID: `v0iddo/iimjobs-scraper`
@@ -630,6 +586,50 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `salaryMinLakhs`, `salaryMaxLakhs`, `skills`, `companyRating`, `postedAt`, `url`
 
+## No Fluff Jobs Scraper: Polish IT Jobs and Salaries
+
+- Actor ID: `v0iddo/nofluffjobs`
+- Store page: https://apify.com/v0iddo/nofluffjobs
+- Price: $0.54 per 1,000 results, nothing per run
+
+Scrape IT job offers from No Fluff Jobs (nofluffjobs.com) in Poland: title, company, category, seniority, must have skills, work mode, city, salary from and to with currency and period, B2B or employment contract, date and link.
+
+Example input:
+
+```json
+{
+  "technologies": [
+    "Python"
+  ],
+  "salaryOnly": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `companyName`, `category`, `seniority`, `workMode`, `city`, `skills`, `salaryFrom`, `salaryTo`, `currency`, `salaryInterval`, `salaryType`, `contractType`, `postedAt`, `url`
+
+## We Work Remotely Jobs Scraper
+
+- Actor ID: `v0iddo/weworkremotely-jobs-scraper`
+- Store page: https://apify.com/v0iddo/weworkremotely-jobs-scraper
+- Price: $0.85 per 1,000 results, nothing per run
+
+WeWorkRemotely jobs scraper for remote job listings from weworkremotely.com by category or keyword.
+
+Example input:
+
+```json
+{
+  "categoryUrls": [
+    "https://weworkremotely.com/categories/remote-devops-sysadmin-jobs",
+    "https://weworkremotely.com/categories/remote-customer-support-jobs"
+  ],
+  "maxItems": 20
+}
+```
+
+Output fields: `jobId`, `title`, `company`, `category`, `jobType`, `region`, `salary`, `postedDate`, `url`
+
 ## RocketJobs.pl Scraper: Jobs, Salaries, Locations
 
 - Actor ID: `v0iddo/rocketjobs-pl-scraper`
@@ -651,30 +651,6 @@ Example input:
 ```
 
 Output fields: `title`, `companyName`, `category`, `locationCity`, `workMode`, `contractTypes`, `salaryMin`, `salaryMax`, `publishedAt`, `expiresAt`, `url`
-
-## JobServe Scraper: UK Contract Jobs, Day Rates and IR35
-
-- Actor ID: `v0iddo/jobserve-scraper`
-- Store page: https://apify.com/v0iddo/jobserve-scraper
-- Price: $1.85 per 1,000 results, nothing per run
-
-JobServe scraper for UK IT, engineering and finance jobs: title, agency or employer, location, day rate or salary as numbers with currency and period, IR35 status, contract or permanent, start date, duration and date posted.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "python"
-  ],
-  "locations": [
-    "London"
-  ],
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `location`, `rateText`, `rateMin`, `rateMax`, `ratePeriod`, `ir35`, `jobType`, `startDate`, `postedDate`, `url`
 
 ## Catho Jobs Scraper: Brazil Jobs with Salaries
 
@@ -699,6 +675,30 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `salaryText`, `salaryMin`, `salaryMax`, `benefitsCount`, `vacancies`, `postedDate`, `url`
+
+## JobServe Scraper: UK Contract Jobs, Day Rates and IR35
+
+- Actor ID: `v0iddo/jobserve-scraper`
+- Store page: https://apify.com/v0iddo/jobserve-scraper
+- Price: $1.85 per 1,000 results, nothing per run
+
+JobServe scraper for UK IT, engineering and finance jobs: title, agency or employer, location, day rate or salary as numbers with currency and period, IR35 status, contract or permanent, start date, duration and date posted.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "python"
+  ],
+  "locations": [
+    "London"
+  ],
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `location`, `rateText`, `rateMin`, `rateMax`, `ratePeriod`, `ir35`, `jobType`, `startDate`, `postedDate`, `url`
 
 ## Rozee.pk Scraper: Pakistan Jobs with Salary and Skills
 

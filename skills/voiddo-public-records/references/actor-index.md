@@ -2,6 +2,27 @@
 
 Every Actor below is public on the Apify Store. The example input is the one on its Store page, run every day by Apify's own test; output fields are the Actor's overview columns.
 
+## SEC 8-K Scraper: Material Events by Ticker
+
+- Actor ID: `v0iddo/sec-8k-material-events-tracker`
+- Store page: https://apify.com/v0iddo/sec-8k-material-events-tracker
+- Price: $10.00 per 1,000 results, nothing per run
+
+Pull recent SEC 8-K filings (Current Reports) by stock ticker.
+
+Example input:
+
+```json
+{
+  "tickers": [
+    "TSLA",
+    "JPM"
+  ]
+}
+```
+
+Output fields: `ticker`, `companyCik`, `companyName`, `filingDate`, `reportDate`, `accessionNumber`, `items`, `itemSummaries`, `primaryDocument`, `filingUrl`, `indexUrl`
+
 ## FCC ECFS Public Notices & Filings Scraper
 
 - Actor ID: `v0iddo/fcc-public-notices`
@@ -23,27 +44,6 @@ Example input:
 ```
 
 Output fields: `snapshotAt`, `filing_id`, `date_received`, `submission_type`, `filer_name`, `proceeding`, `allProceedings`, `document_filename`, `document_url`, `city`, `state`, `text_snippet`
-
-## SEC 8-K Scraper: Material Events by Ticker
-
-- Actor ID: `v0iddo/sec-8k-material-events-tracker`
-- Store page: https://apify.com/v0iddo/sec-8k-material-events-tracker
-- Price: $10.00 per 1,000 results, nothing per run
-
-Pull recent SEC 8-K filings (Current Reports) by stock ticker.
-
-Example input:
-
-```json
-{
-  "tickers": [
-    "TSLA",
-    "JPM"
-  ]
-}
-```
-
-Output fields: `ticker`, `companyCik`, `companyName`, `filingDate`, `reportDate`, `accessionNumber`, `items`, `itemSummaries`, `primaryDocument`, `filingUrl`, `indexUrl`
 
 ## USAspending Awards Scraper: Federal Contracts and Grants
 
@@ -118,6 +118,26 @@ Example input:
 
 Output fields: `applId`, `projectNum`, `projectTitle`, `fiscalYear`, `activityCode`, `awardType`, `awardAmount`, `isActive`, `projectStartDate`, `projectEndDate`, `organizationName`, `organizationCity`
 
+## SEC 13F Scraper: Institutional Holdings by Filer
+
+- Actor ID: `v0iddo/sec-13f-institutional-holdings`
+- Store page: https://apify.com/v0iddo/sec-13f-institutional-holdings
+- Price: $0.34 per 1,000 results, nothing per run
+
+Pull SEC Form 13F quarterly holdings for any institutional manager by CIK.
+
+Example input:
+
+```json
+{
+  "filerCiks": [
+    "1067983"
+  ]
+}
+```
+
+Output fields: `filerCik`, `filerName`, `filingManager`, `form`, `accessionNumber`, `filingDate`, `periodOfReport`, `isAmendment`, `nameOfIssuer`, `titleOfClass`, `cusip`, `valueUsd`
+
 ## SEC 13D/13G Beneficial Ownership Filings Scraper
 
 - Actor ID: `v0iddo/sec-13d-13g-beneficial-ownership`
@@ -139,26 +159,6 @@ Example input:
 ```
 
 Output fields: `cik`, `company_name`, `accession_number`, `form`, `filing_date`, `report_date`, `primary_document`, `primary_doc_description`
-
-## SEC 13F Scraper: Institutional Holdings by Filer
-
-- Actor ID: `v0iddo/sec-13f-institutional-holdings`
-- Store page: https://apify.com/v0iddo/sec-13f-institutional-holdings
-- Price: $0.34 per 1,000 results, nothing per run
-
-Pull SEC Form 13F quarterly holdings for any institutional manager by CIK.
-
-Example input:
-
-```json
-{
-  "filerCiks": [
-    "1067983"
-  ]
-}
-```
-
-Output fields: `filerCik`, `filerName`, `filingManager`, `form`, `accessionNumber`, `filingDate`, `periodOfReport`, `isAmendment`, `nameOfIssuer`, `titleOfClass`, `cusip`, `valueUsd`
 
 ## Insider Trades Scraper: SEC EDGAR Form 4 by Ticker
 

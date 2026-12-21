@@ -2,31 +2,6 @@
 
 Every Actor below is public on the Apify Store. The example input is the one on its Store page, run every day by Apify's own test; output fields are the Actor's overview columns.
 
-## Google Play App Details Scraper: Installs, Ratings
-
-- Actor ID: `v0iddo/google-play-scraper`
-- Store page: https://apify.com/v0iddo/google-play-scraper
-- Price: $0.16 per 1,000 results, nothing per run
-
-Google Play scraper for app details: title, developer, rating, ratings count, installs, price, genre, content rating, last update, version and icon for any list of package names or Play Store links.
-
-Example input:
-
-```json
-{
-  "apps": [
-    "com.whatsapp",
-    "com.spotify.music",
-    "com.duolingo",
-    "com.budget.tracker_app",
-    "com.google.android.apps.maps"
-  ],
-  "maxItems": 20
-}
-```
-
-Output fields: `appId`, `title`, `developer`, `rating`, `ratingsCount`, `installs`, `price`, `free`, `genre`, `contentRating`, `updated`, `version`, `url`, `icon`
-
 ## App Store Reviews Scraper: Ratings and Reviews by Country
 
 - Actor ID: `v0iddo/app-store-reviews-tracker`
@@ -47,6 +22,51 @@ Example input:
 ```
 
 Output fields: `appName`, `country`, `rating`, `title`, `body`, `date`, `storefrontRating`, `storefrontRatingCount`, `stars5`, `stars1`, `url`
+
+## Google Play App Details Scraper: Installs, Ratings
+
+- Actor ID: `v0iddo/google-play-scraper`
+- Store page: https://apify.com/v0iddo/google-play-scraper
+- Price: $0.13 per 1,000 results, nothing per run
+
+Google Play scraper for app details: title, developer, rating, ratings count, installs, price, genre, content rating, last update, version and icon for any list of package names or Play Store links.
+
+Example input:
+
+```json
+{
+  "apps": [
+    "com.whatsapp",
+    "com.spotify.music",
+    "com.duolingo",
+    "com.budget.tracker_app",
+    "com.google.android.apps.maps"
+  ],
+  "maxItems": 20
+}
+```
+
+Output fields: `appId`, `title`, `developer`, `rating`, `ratingsCount`, `installs`, `price`, `free`, `genre`, `contentRating`, `updated`, `version`, `url`, `icon`
+
+## App Store Developer Scraper: All Apps by Developer
+
+- Actor ID: `v0iddo/itunes-developer-portfolio`
+- Store page: https://apify.com/v0iddo/itunes-developer-portfolio
+- Price: $2.38 per 1,000 results, nothing per run
+
+Pull every app under an Apple App Store developer identifier (artistId).
+
+Example input:
+
+```json
+{
+  "artistIds": [
+    "284882218"
+  ]
+}
+```
+
+Output fields: `snapshotAt`, `country`, `appId`, `appName`, `artistId`, `developerName`, `price`, `ratingValue`, `ratingCount`, `version`, `lastVersionReleaseAt`, `primaryGenre`
 
 ## App Store Scraper: Reviews, App Details, Search, Charts
 
@@ -74,26 +94,6 @@ Example input:
 ```
 
 Output fields: `type`, `country`, `appId`, `trackName`, `appName`, `rank`, `price`, `averageUserRating`, `userRatingCount`, `rating`, `ratingCount`, `title`
-
-## App Store Developer Scraper: All Apps by Developer
-
-- Actor ID: `v0iddo/itunes-developer-portfolio`
-- Store page: https://apify.com/v0iddo/itunes-developer-portfolio
-- Price: $2.38 per 1,000 results, nothing per run
-
-Pull every app under an Apple App Store developer identifier (artistId).
-
-Example input:
-
-```json
-{
-  "artistIds": [
-    "284882218"
-  ]
-}
-```
-
-Output fields: `snapshotAt`, `country`, `appId`, `appName`, `artistId`, `developerName`, `price`, `ratingValue`, `ratingCount`, `version`, `lastVersionReleaseAt`, `primaryGenre`
 
 ## App Store Top Charts Scraper: Ranks by Country
 
