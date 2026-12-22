@@ -78,28 +78,6 @@ Example input:
 
 Output fields: `productId`, `image`, `title`, `price`, `currency`, `discountPercent`, `rating`, `sold`, `choice`, `url`
 
-## Amazon Bestsellers Scraper: New Releases
-
-- Actor ID: `v0iddo/amazon-bestsellers-scraper`
-- Store page: https://apify.com/v0iddo/amazon-bestsellers-scraper
-- Price: $1.00 per 1,000 results, nothing per run
-
-Scrape Amazon.com Best Sellers and New Releases lists by category link: rank, ASIN, title, price, star rating, ratings count, image and product link.
-
-Example input:
-
-```json
-{
-  "categoryUrls": [
-    "https://www.amazon.com/gp/bestsellers/electronics"
-  ],
-  "maxPages": 1,
-  "maxItems": 20
-}
-```
-
-Output fields: `rank`, `asin`, `title`, `price`, `rating`, `ratingsCount`, `category`, `listType`, `image`, `url`
-
 ## Alibaba Supplier Shortlist by Price, MOQ and Trust
 
 - Actor ID: `v0iddo/alibaba-supplier-shortlist`
@@ -124,6 +102,28 @@ Example input:
 ```
 
 Output fields: `rank`, `score`, `supplierName`, `supplierCountry`, `bestPrice`, `bestMinOrder`, `fitsTargets`, `verifiedSupplier`, `supplierYears`, `why`, `bestOfferUrl`
+
+## Amazon Bestsellers Scraper: New Releases
+
+- Actor ID: `v0iddo/amazon-bestsellers-scraper`
+- Store page: https://apify.com/v0iddo/amazon-bestsellers-scraper
+- Price: $1.00 per 1,000 results, nothing per run
+
+Scrape Amazon.com Best Sellers and New Releases lists by category link: rank, ASIN, title, price, star rating, ratings count, image and product link.
+
+Example input:
+
+```json
+{
+  "categoryUrls": [
+    "https://www.amazon.com/gp/bestsellers/electronics"
+  ],
+  "maxPages": 1,
+  "maxItems": 20
+}
+```
+
+Output fields: `rank`, `asin`, `title`, `price`, `rating`, `ratingsCount`, `category`, `listType`, `image`, `url`
 
 ## Alibaba Scraper
 
