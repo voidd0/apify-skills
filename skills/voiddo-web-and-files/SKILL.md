@@ -118,7 +118,7 @@ Out of scope (the boundary): Pages behind a login: out of scope.
 | Scrape TheFork city listing pages into restaurant rows: name, cuisine, address, TheFork rating, review coun... | `v0iddo/thefork-restaurant-reviews-scraper` | $2.38 |
 | BusinessesForSale scraper for businesses and franchises for sale in 27 countries and worldwide: asking pric... | `v0iddo/businessesforsale-scraper` | $0.72 |
 | Nykaa scraper for beauty products on nykaa.com. | `v0iddo/nykaa-scraper` | $2.07 |
-| Scrape job postings from elempleo.com, Colombia's second largest job board: title, company, city, salary ba... | `v0iddo/elempleo-scraper` | $0.85 |
+| Elempleo scraper for job postings from elempleo.com, Colombia's second largest job board: title, company, c... | `v0iddo/elempleo-scraper` | $0.85 |
 | Hostelworld scraper for hostels in any city: name, rating and its seven parts, reviews count, lowest dorm b... | `v0iddo/hostelworld-scraper` | $1.27 |
 | Snapchat ads scraper for Snap's public ad libraries: ads shown in the EU by advertiser with headline, landi... | `v0iddo/snapchat-ads-scraper` | $0.68 |
 | Scrape the Royal Caribbean fleet directory: every cruise ship with its class, name, description, image, and... | `v0iddo/royal-caribbean-scraper` | $1.16 |

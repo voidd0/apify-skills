@@ -477,7 +477,7 @@ Output fields: `title`, `company`, `place`, `canton`, `workload`, `employmentTyp
 
 - Actor ID: `v0iddo/freelancer-jobs-projects-scraper`
 - Store page: https://apify.com/v0iddo/freelancer-jobs-projects-scraper
-- Price: $0.22 per 1,000 results, nothing per run
+- Price: $0.44 per 1,000 results, nothing per run
 
 Scrape Freelancer.com job listings by skill: project title, description, average bid and whether it is hourly, bid count, required skills, payment verification status, and project URL.
 
@@ -587,7 +587,7 @@ Output fields: `title`, `companyName`, `category`, `seniority`, `workMode`, `cit
 
 - Actor ID: `v0iddo/iimjobs-scraper`
 - Store page: https://apify.com/v0iddo/iimjobs-scraper
-- Price: $4.25 per 1,000 results, nothing per run
+- Price: $2.13 per 1,000 results, nothing per run
 
 iimjobs scraper for India finance, sales, consulting, HR and operations jobs from iimjobs.com: company, locations, experience, salary in lakhs when shown, skills, category, posting time, the employer's AmbitionBox rating and profile, and the description.
 

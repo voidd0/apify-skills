@@ -1465,7 +1465,7 @@ Output fields: `productId`, `name`, `brand`, `category`, `price`, `mrp`, `discou
 - Store page: https://apify.com/v0iddo/elempleo-scraper
 - Price: $0.85 per 1,000 results, nothing per run
 
-Scrape job postings from elempleo.com, Colombia's second largest job board: title, company, city, salary band in COP with min and max, contract, work mode, tags and description; with details, region, dates, education, experience and schedule.
+Elempleo scraper for job postings from elempleo.com, Colombia's second largest job board: title, company, city, salary band in COP with min and max, contract, work mode, tags and description; with details, region, dates, education, experience and schedule.
 
 Example input:
 
