@@ -209,6 +209,28 @@ Example input:
 
 Output fields: `ats`, `company`, `title`, `department`, `location`, `remote`, `workplaceType`, `employmentType`, `postedAt`, `salaryMin`, `salaryMax`, `salaryCurrency`, `url`
 
+## Lever Jobs API and Scraper: Job Postings by Company
+
+- Actor ID: `v0iddo/lever-public-jobs`
+- Store page: https://apify.com/v0iddo/lever-public-jobs
+- Price: $0.20 per 1,000 results, nothing per run
+
+Lever jobs API and scraper.
+
+Example input:
+
+```json
+{
+  "companies": [
+    "spotify",
+    "palantir"
+  ],
+  "maxJobsPerCompany": 20
+}
+```
+
+Output fields: `company`, `jobId`, `title`, `team`, `department`, `location`, `allLocations`, `country`, `workplaceType`, `commitment`, `createdAtMs`, `createdAt`
+
 ## Wellfound Scraper: Startup Jobs, Salary
 
 - Actor ID: `v0iddo/wellfound-jobs-scraper`
@@ -257,28 +279,6 @@ Example input:
 ```
 
 Output fields: `ats`, `company`, `title`, `location`, `country`, `remote`, `workplaceType`, `employmentType`, `postedAt`, `salaryMin`, `salaryMax`, `salaryCurrency`, `url`
-
-## Lever Jobs API and Scraper: Job Postings by Company
-
-- Actor ID: `v0iddo/lever-public-jobs`
-- Store page: https://apify.com/v0iddo/lever-public-jobs
-- Price: $0.20 per 1,000 results, nothing per run
-
-Lever jobs API and scraper.
-
-Example input:
-
-```json
-{
-  "companies": [
-    "spotify",
-    "palantir"
-  ],
-  "maxJobsPerCompany": 20
-}
-```
-
-Output fields: `company`, `jobId`, `title`, `team`, `department`, `location`, `allLocations`, `country`, `workplaceType`, `commitment`, `createdAtMs`, `createdAt`
 
 ## Seek Scraper: Jobs in Australia and New Zealand with Salaries
 
@@ -353,6 +353,29 @@ Example input:
 
 Output fields: `changeType`, `title`, `company`, `city`, `country`, `salaryText`, `workMode`, `changedFields`, `firstSeenAt`, `url`
 
+## Reed Jobs Scraper
+
+- Actor ID: `v0iddo/reed-jobs-scraper`
+- Store page: https://apify.com/v0iddo/reed-jobs-scraper
+- Price: $0.42 per 1,000 results, nothing per run
+
+Reed jobs scraper for UK job postings from reed.co.uk: title, company, agency or employer, place, county, region, postcode, salary range and period, job type, full or part time, remote or hybrid, posting and expiry dates, sector, skills and the description.
+
+Example input:
+
+```json
+{
+  "searchTerms": [
+    "data analyst"
+  ],
+  "location": "London",
+  "includeDetails": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `advertiser`, `location`, `salaryText`, `salaryMin`, `salaryMax`, `salaryPeriod`, `salaryCurrency`, `jobType`, `workingOption`, `postedAt`, `expiresAt`, `url`
+
 ## Computrabajo Scraper
 
 - Actor ID: `v0iddo/computrabajo-scraper`
@@ -379,52 +402,6 @@ Example input:
 
 Output fields: `title`, `company`, `city`, `country`, `salaryText`, `salaryMin`, `salaryMax`, `salaryCurrency`, `salaryInterval`, `contractType`, `schedule`, `workMode`, `education`, `postedDate`, `url`, `applyUrl`, `searchQuery`
 
-## Reed Jobs Scraper
-
-- Actor ID: `v0iddo/reed-jobs-scraper`
-- Store page: https://apify.com/v0iddo/reed-jobs-scraper
-- Price: $0.42 per 1,000 results, nothing per run
-
-Reed jobs scraper for UK job postings from reed.co.uk: title, company, agency or employer, place, county, region, postcode, salary range and period, job type, full or part time, remote or hybrid, posting and expiry dates, sector, skills and the description.
-
-Example input:
-
-```json
-{
-  "searchTerms": [
-    "data analyst"
-  ],
-  "location": "London",
-  "includeDetails": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `advertiser`, `location`, `salaryText`, `salaryMin`, `salaryMax`, `salaryPeriod`, `salaryCurrency`, `jobType`, `workingOption`, `postedAt`, `expiresAt`, `url`
-
-## Pracuj.pl Job Alerts: New Offers to Slack, Telegram, Webhook
-
-- Actor ID: `v0iddo/pracuj-pl-job-alerts`
-- Store page: https://apify.com/v0iddo/pracuj-pl-job-alerts
-- Price: $2.00 per 1,000 results, nothing per run
-
-Watch pracuj.pl searches and get only new, changed or expired job offers, with salary and link, in one alert per run to Slack, Telegram or a webhook.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "księgowa"
-  ],
-  "location": "Warszawa",
-  "includeDetails": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `changeType`, `title`, `company`, `location`, `salaryText`, `workModes`, `changedFields`, `firstSeenAt`, `url`
-
 ## IrishJobs Scraper: IrishJobs.ie and Jobs.ie, Ireland Jobs
 
 - Actor ID: `v0iddo/irishjobs-scraper`
@@ -448,6 +425,29 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `county`, `salaryText`, `salaryMin`, `salaryMax`, `salaryInterval`, `datePosted`, `site`, `url`
+
+## Pracuj.pl Job Alerts: New Offers to Slack, Telegram, Webhook
+
+- Actor ID: `v0iddo/pracuj-pl-job-alerts`
+- Store page: https://apify.com/v0iddo/pracuj-pl-job-alerts
+- Price: $2.00 per 1,000 results, nothing per run
+
+Watch pracuj.pl searches and get only new, changed or expired job offers, with salary and link, in one alert per run to Slack, Telegram or a webhook.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "księgowa"
+  ],
+  "location": "Warszawa",
+  "includeDetails": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `changeType`, `title`, `company`, `location`, `salaryText`, `workModes`, `changedFields`, `firstSeenAt`, `url`
 
 ## Jobs.ch & Jobup.ch Scraper: Swiss Jobs
 
@@ -477,7 +477,7 @@ Output fields: `title`, `company`, `place`, `canton`, `workload`, `employmentTyp
 
 - Actor ID: `v0iddo/freelancer-jobs-projects-scraper`
 - Store page: https://apify.com/v0iddo/freelancer-jobs-projects-scraper
-- Price: $0.44 per 1,000 results, nothing per run
+- Price: $0.88 per 1,000 results, nothing per run
 
 Scrape Freelancer.com job listings by skill: project title, description, average bid and whether it is hourly, bid count, required skills, payment verification status, and project URL.
 
@@ -561,33 +561,11 @@ Example input:
 
 Output fields: `jobId`, `title`, `department`, `employmentType`, `workplaceType`, `location`, `isRemote`, `publishedAt`, `compensationSummary`, `compensationMin`, `compensationMax`, `compensationCurrency`, `description`, `url`, `applyUrl`
 
-## No Fluff Jobs Scraper: Polish IT Jobs and Salaries
-
-- Actor ID: `v0iddo/nofluffjobs`
-- Store page: https://apify.com/v0iddo/nofluffjobs
-- Price: $0.54 per 1,000 results, nothing per run
-
-Scrape IT job offers from No Fluff Jobs (nofluffjobs.com) in Poland: title, company, category, seniority, must have skills, work mode, city, salary from and to with currency and period, B2B or employment contract, date and link.
-
-Example input:
-
-```json
-{
-  "technologies": [
-    "Python"
-  ],
-  "salaryOnly": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `companyName`, `category`, `seniority`, `workMode`, `city`, `skills`, `salaryFrom`, `salaryTo`, `currency`, `salaryInterval`, `salaryType`, `contractType`, `postedAt`, `url`
-
 ## IIMJobs Scraper
 
 - Actor ID: `v0iddo/iimjobs-scraper`
 - Store page: https://apify.com/v0iddo/iimjobs-scraper
-- Price: $2.13 per 1,000 results, nothing per run
+- Price: $1.69 per 1,000 results, nothing per run
 
 iimjobs scraper for India finance, sales, consulting, HR and operations jobs from iimjobs.com: company, locations, experience, salary in lakhs when shown, skills, category, posting time, the employer's AmbitionBox rating and profile, and the description.
 
@@ -629,6 +607,28 @@ Example input:
 ```
 
 Output fields: `jobId`, `title`, `company`, `category`, `jobType`, `region`, `salary`, `postedDate`, `url`
+
+## No Fluff Jobs Scraper: Polish IT Jobs and Salaries
+
+- Actor ID: `v0iddo/nofluffjobs`
+- Store page: https://apify.com/v0iddo/nofluffjobs
+- Price: $0.54 per 1,000 results, nothing per run
+
+Scrape IT job offers from No Fluff Jobs (nofluffjobs.com) in Poland: title, company, category, seniority, must have skills, work mode, city, salary from and to with currency and period, B2B or employment contract, date and link.
+
+Example input:
+
+```json
+{
+  "technologies": [
+    "Python"
+  ],
+  "salaryOnly": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `companyName`, `category`, `seniority`, `workMode`, `city`, `skills`, `salaryFrom`, `salaryTo`, `currency`, `salaryInterval`, `salaryType`, `contractType`, `postedAt`, `url`
 
 ## RocketJobs.pl Scraper: Jobs, Salaries, Locations
 
