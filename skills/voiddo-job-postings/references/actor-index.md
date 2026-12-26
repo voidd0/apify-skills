@@ -426,6 +426,28 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `county`, `salaryText`, `salaryMin`, `salaryMax`, `salaryInterval`, `datePosted`, `site`, `url`
 
+## Freelancer Jobs Scraper: Freelancer.com Projects
+
+- Actor ID: `v0iddo/freelancer-jobs-projects-scraper`
+- Store page: https://apify.com/v0iddo/freelancer-jobs-projects-scraper
+- Price: $1.00 per 1,000 results, nothing per run
+
+Scrape Freelancer.com job listings by skill: project title, description, average bid and whether it is hourly, bid count, required skills, payment verification status, and project URL.
+
+Example input:
+
+```json
+{
+  "skills": [
+    "python"
+  ],
+  "maxPages": 1,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `description`, `avgBid`, `hourly`, `currency`, `bidCount`, `skills`, `paymentVerified`, `daysLeft`, `url`
+
 ## Pracuj.pl Job Alerts: New Offers to Slack, Telegram, Webhook
 
 - Actor ID: `v0iddo/pracuj-pl-job-alerts`
@@ -473,29 +495,7 @@ Example input:
 
 Output fields: `title`, `company`, `place`, `canton`, `workload`, `employmentType`, `position`, `postedAt`, `weeklyHours`, `industry`, `site`, `url`
 
-## Freelancer Jobs Scraper: Freelancer.com Projects
-
-- Actor ID: `v0iddo/freelancer-jobs-projects-scraper`
-- Store page: https://apify.com/v0iddo/freelancer-jobs-projects-scraper
-- Price: $0.88 per 1,000 results, nothing per run
-
-Scrape Freelancer.com job listings by skill: project title, description, average bid and whether it is hourly, bid count, required skills, payment verification status, and project URL.
-
-Example input:
-
-```json
-{
-  "skills": [
-    "python"
-  ],
-  "maxPages": 1,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `description`, `avgBid`, `hourly`, `currency`, `bidCount`, `skills`, `paymentVerified`, `daysLeft`, `url`
-
-## Pracuj.pl Scraper: Poland Jobs, Salaries, Contract Type
+## Pracuj Scraper: Pracuj.pl Poland Jobs, Salaries, Contracts
 
 - Actor ID: `v0iddo/pracuj-pl-scraper`
 - Store page: https://apify.com/v0iddo/pracuj-pl-scraper
@@ -561,6 +561,50 @@ Example input:
 
 Output fields: `jobId`, `title`, `department`, `employmentType`, `workplaceType`, `location`, `isRemote`, `publishedAt`, `compensationSummary`, `compensationMin`, `compensationMax`, `compensationCurrency`, `description`, `url`, `applyUrl`
 
+## No Fluff Jobs Scraper: Polish IT Jobs and Salaries
+
+- Actor ID: `v0iddo/nofluffjobs`
+- Store page: https://apify.com/v0iddo/nofluffjobs
+- Price: $0.54 per 1,000 results, nothing per run
+
+Scrape IT job offers from No Fluff Jobs (nofluffjobs.com) in Poland: title, company, category, seniority, must have skills, work mode, city, salary from and to with currency and period, B2B or employment contract, date and link.
+
+Example input:
+
+```json
+{
+  "technologies": [
+    "Python"
+  ],
+  "salaryOnly": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `companyName`, `category`, `seniority`, `workMode`, `city`, `skills`, `salaryFrom`, `salaryTo`, `currency`, `salaryInterval`, `salaryType`, `contractType`, `postedAt`, `url`
+
+## We Work Remotely Jobs Scraper
+
+- Actor ID: `v0iddo/weworkremotely-jobs-scraper`
+- Store page: https://apify.com/v0iddo/weworkremotely-jobs-scraper
+- Price: $0.85 per 1,000 results, nothing per run
+
+WeWorkRemotely jobs scraper for remote job listings from weworkremotely.com by category or keyword.
+
+Example input:
+
+```json
+{
+  "categoryUrls": [
+    "https://weworkremotely.com/categories/remote-devops-sysadmin-jobs",
+    "https://weworkremotely.com/categories/remote-customer-support-jobs"
+  ],
+  "maxItems": 20
+}
+```
+
+Output fields: `jobId`, `title`, `company`, `category`, `jobType`, `region`, `salary`, `postedDate`, `url`
+
 ## IIMJobs Scraper
 
 - Actor ID: `v0iddo/iimjobs-scraper`
@@ -585,50 +629,6 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `salaryMinLakhs`, `salaryMaxLakhs`, `skills`, `companyRating`, `postedAt`, `url`
-
-## We Work Remotely Jobs Scraper
-
-- Actor ID: `v0iddo/weworkremotely-jobs-scraper`
-- Store page: https://apify.com/v0iddo/weworkremotely-jobs-scraper
-- Price: $0.85 per 1,000 results, nothing per run
-
-WeWorkRemotely jobs scraper for remote job listings from weworkremotely.com by category or keyword.
-
-Example input:
-
-```json
-{
-  "categoryUrls": [
-    "https://weworkremotely.com/categories/remote-devops-sysadmin-jobs",
-    "https://weworkremotely.com/categories/remote-customer-support-jobs"
-  ],
-  "maxItems": 20
-}
-```
-
-Output fields: `jobId`, `title`, `company`, `category`, `jobType`, `region`, `salary`, `postedDate`, `url`
-
-## No Fluff Jobs Scraper: Polish IT Jobs and Salaries
-
-- Actor ID: `v0iddo/nofluffjobs`
-- Store page: https://apify.com/v0iddo/nofluffjobs
-- Price: $0.54 per 1,000 results, nothing per run
-
-Scrape IT job offers from No Fluff Jobs (nofluffjobs.com) in Poland: title, company, category, seniority, must have skills, work mode, city, salary from and to with currency and period, B2B or employment contract, date and link.
-
-Example input:
-
-```json
-{
-  "technologies": [
-    "Python"
-  ],
-  "salaryOnly": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `companyName`, `category`, `seniority`, `workMode`, `city`, `skills`, `salaryFrom`, `salaryTo`, `currency`, `salaryInterval`, `salaryType`, `contractType`, `postedAt`, `url`
 
 ## RocketJobs.pl Scraper: Jobs, Salaries, Locations
 
