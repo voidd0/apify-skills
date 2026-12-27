@@ -109,7 +109,7 @@ Output fields: `rank`, `score`, `supplierName`, `supplierCountry`, `bestPrice`, 
 - Store page: https://apify.com/v0iddo/amazon-bestsellers-scraper
 - Price: $1.00 per 1,000 results, nothing per run
 
-Scrape Amazon.com Best Sellers and New Releases lists by category link: rank, ASIN, title, price, star rating, ratings count, image and product link.
+Amazon bestsellers scraper for Amazon.com Best Sellers and New Releases lists by category link: rank, ASIN, title, price, star rating, ratings count, image and product link.
 
 Example input:
 
@@ -147,7 +147,7 @@ Example input:
 
 Output fields: `productId`, `image`, `title`, `priceMin`, `priceMax`, `currency`, `minOrder`, `minOrderUnit`, `sold`, `supplierName`, `supplierCountry`, `verifiedSupplier`, `tradeAssurance`, `supplierReviews`, `url`
 
-## Vinted Product Scraper: Search Listings, Prices, Brands, Sizes
+## Vinted Scraper: Listings, Prices, Brands, Sizes, Photos
 
 - Actor ID: `v0iddo/vinted-scraper`
 - Store page: https://apify.com/v0iddo/vinted-scraper

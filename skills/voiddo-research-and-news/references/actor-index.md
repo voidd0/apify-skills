@@ -6,7 +6,7 @@ Every Actor below is public on the Apify Store. The example input is the one on 
 
 - Actor ID: `v0iddo/news-scraper`
 - Store page: https://apify.com/v0iddo/news-scraper
-- Price: $2.55 per 1,000 results, nothing per run
+- Price: $2.12 per 1,000 results, nothing per run
 
 Extract news articles from any publisher.
 
@@ -46,13 +46,13 @@ Example input:
 
 Output fields: `newsletter`, `newsletterTitle`, `title`, `link`, `author`, `pubDate`, `summary`
 
-## Substack Posts Scraper: Archive, Reactions, Comments
+## Substack Scraper: Archive Posts, Reactions, Comments
 
 - Actor ID: `v0iddo/substack-scraper`
 - Store page: https://apify.com/v0iddo/substack-scraper
 - Price: $0.85 per 1,000 results, nothing per run
 
-Collect the posts of any Substack publication: title, subtitle, date, link, paywall flag, reactions, comments, word count and section.
+Substack scraper for the posts of any publication: title, subtitle, date, link, paywall flag, reactions, comments, word count and section.
 
 Example input:
 
