@@ -115,7 +115,7 @@ Out of scope (the boundary): Pages behind a login: out of scope.
 | Rakuten Japan listings scraper for Rakuten Ichiba search results: product rows with title, JPY price, shop... | `v0iddo/rakuten-japan-listings-scraper` | $1.28 |
 | Scrape IT job offers from JustJoin.it in Poland: title, company, city, work mode, seniority, tech stack, sa... | `v0iddo/justjoin-it` | $0.50 |
 | Nykaa scraper for beauty products on nykaa.com. | `v0iddo/nykaa-scraper` | $2.07 |
-| Scrape TheFork city listing pages into restaurant rows: name, cuisine, address, TheFork rating, review coun... | `v0iddo/thefork-restaurant-reviews-scraper` | $2.04 |
+| TheFork restaurant reviews scraper for city listing pages: restaurant rows with name, cuisine, address, The... | `v0iddo/thefork-restaurant-reviews-scraper` | $2.04 |
 | Scrape StubHub events by search term (performer, team, venue) or from performer, category and event page li... | `v0iddo/stubhub` | $2.55 |
 | Elempleo scraper for job postings from elempleo.com, Colombia's second largest job board: title, company, c... | `v0iddo/elempleo-scraper` | $0.85 |
 | BusinessesForSale scraper for businesses and franchises for sale in 27 countries and worldwide: asking pric... | `v0iddo/businessesforsale-scraper` | $0.72 |
@@ -128,7 +128,7 @@ Out of scope (the boundary): Pages behind a login: out of scope.
 | Ricardo scraper for Swiss marketplace listings: title, price in CHF, current bid, bids, buy now price, end... | `v0iddo/ricardo-scraper` | $0.85 |
 | Convert a date and time between IANA time zones with exact daylight-saving handling, inspect a zone's offse... | `v0iddo/time-zone-converter` | $1.00 |
 | CarGurus zipcode search scraper for vehicle listings by ZIP code: VIN, make, model, year, trim, price, MSRP... | `v0iddo/cargurus-zipcode-search-scraper` | $0.85 |
-| Scrape Indian listed company fundamentals from screener.in: market cap, P/E, ROCE, ROE, book value, dividen... | `v0iddo/screener-in-scraper` | $4.25 |
+| Screener.in scraper for Indian listed company fundamentals: market cap, P/E, ROCE, ROE, book value, dividen... | `v0iddo/screener-in-scraper` | $4.25 |
 | Djinni.co job scraper for tech job listings: title, company, category, salary range, experience, employment... | `v0iddo/djinni-co-job-scraper` | $0.81 |
 | PriceCharting product scraper for video games, Pokemon and other trading cards, comics, coins, Funko Pops a... | `v0iddo/pricecharting-product-scraper` | $2.13 |
 | rbauction scraper for Ritchie Bros heavy equipment and truck auctions: make, model, year, hours or mileage,... | `v0iddo/rbauction-scraper` | $1.80 |
@@ -136,7 +136,7 @@ Out of scope (the boundary): Pages behind a login: out of scope.
 | Capcut trending templates scraper for category pages on capcut.com. | `v0iddo/capcut-trending-templates-scraper` | $1.98 |
 | falabella scraper for Falabella Chile: name, brand, price, CMR card price, crossed price, discount, rating,... | `v0iddo/falabella-scraper` | $1.27 |
 | Eluta.ca job scraper for Canadian job listings by keyword and location. | `v0iddo/eluta-ca-job-scraper` | $0.77 |
-| Homeless.co.il scraper for Israel real estate ads: homes to buy or rent and commercial property, from owner... | `v0iddo/homeless-co-il-scraper` | $3.82 |
+| Homeless.co.il scraper for Israel real estate, with ad.co.il as a second site (85,000 more ads): homes to b... | `v0iddo/homeless-co-il-scraper` | $3.82 |
 | Arbeitnow scraper for jobs in Germany: title, company, city, salary from and to, job type, tags, remote and... | `v0iddo/arbeitnow-scraper` | $1.00 |
 | Magneto365 scraper for job postings in Colombia: title, company, city, monthly salary range in COP, contrac... | `v0iddo/magneto365-scraper` | $1.27 |
 | momo scraper for momoshop.com.tw in Taiwan: name, brand, price, list price, discount, member price, stock,... | `v0iddo/momo-scraper` | $1.27 |

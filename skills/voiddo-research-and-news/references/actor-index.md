@@ -46,7 +46,7 @@ Example input:
 
 Output fields: `newsletter`, `newsletterTitle`, `title`, `link`, `author`, `pubDate`, `summary`
 
-## Substack Scraper: Archive Posts, Reactions, Comments
+## Substack Scraper
 
 - Actor ID: `v0iddo/substack-scraper`
 - Store page: https://apify.com/v0iddo/substack-scraper

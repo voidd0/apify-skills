@@ -6,7 +6,7 @@ Every Actor below is public on the Apify Store. The example input is the one on 
 
 - Actor ID: `v0iddo/linkedin-jobs-scraper`
 - Store page: https://apify.com/v0iddo/linkedin-jobs-scraper
-- Price: $0.43 per 1,000 results, nothing per run
+- Price: $0.31 per 1,000 results, nothing per run
 
 LinkedIn jobs scraper for the public job search, no login: title, company, place, date posted, salary as shown, job link.
 
@@ -91,13 +91,13 @@ Example input:
 
 Output fields: `title`, `company`, `city`, `source`, `salaryMin`, `salaryMax`, `salaryCurrency`, `salaryInterval`, `contractTypes`, `seniority`, `workModes`, `postedAt`, `url`
 
-## Remote Jobs Scraper: RemoteOK, WWR, Jobicy
+## Remote Jobs Scraper: RemoteOK, WWR + 9,000 Company Sites
 
 - Actor ID: `v0iddo/remote-jobs-scraper`
 - Store page: https://apify.com/v0iddo/remote-jobs-scraper
-- Price: $0.50 per 1,000 results, nothing per run
+- Price: $1.90 + $0.005/start per 1,000 results
 
-Remote jobs scraper for Remote OK, We Work Remotely, Jobicy, Working Nomads and Arbeitnow in one feed: title, company, location, eligible countries, salary, job type, level, tags, posted date and description.
+Remote jobs scraper: search 9,000 company career sites (Greenhouse, Lever, Ashby, Workable) and Remote OK, We Work Remotely, Jobicy, Working Nomads and Arbeitnow at once.
 
 Example input:
 
@@ -107,8 +107,9 @@ Example input:
     "engineer",
     "developer"
   ],
+  "postedWithin": "30days",
   "maxItems": 20,
-  "maxJobsPerBoard": 6
+  "maxJobsPerBoard": 5
 }
 ```
 
@@ -181,7 +182,7 @@ Example input:
 
 Output fields: `company`, `jobId`, `title`, `team`, `department`, `location`, `allLocations`, `country`, `workplaceType`, `commitment`, `createdAtMs`, `createdAt`
 
-## Instahyre Jobs Scraper: India Jobs, Posting Dates, New Jobs
+## Instahyre Scraper
 
 - Actor ID: `v0iddo/instahyre-jobs-scraper`
 - Store page: https://apify.com/v0iddo/instahyre-jobs-scraper
@@ -206,26 +207,23 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `skills`, `companyEmployees`, `postedDate`, `url`
 
-## ATS Jobs Scraper: Greenhouse, Lever, Workday, Ashby
+## ATS Jobs Scraper: Career Site Jobs, Greenhouse, Lever, Ashby
 
 - Actor ID: `v0iddo/ats-jobs-scraper`
 - Store page: https://apify.com/v0iddo/ats-jobs-scraper
 - Price: $3.00 + $0.005/start per 1,000 results
 
-ATS jobs scraper for career site jobs from 11 systems: Greenhouse, Lever, Workday, Ashby, SmartRecruiters, Workable and more.
+ATS jobs scraper for career site jobs.
 
 Example input:
 
 ```json
 {
-  "companies": [
-    "https://job-boards.greenhouse.io/discord",
-    "https://jobs.lever.co/spotify",
-    "https://apply.workable.com/huggingface"
+  "titleKeywords": [
+    "data engineer"
   ],
   "includeDescription": true,
-  "maxItems": 50,
-  "maxJobsPerCompany": 20
+  "maxItems": 50
 }
 ```
 
@@ -256,11 +254,11 @@ Example input:
 
 Output fields: `title`, `company`, `locations`, `workplace`, `salaryMin`, `salaryMax`, `salaryCurrency`, `equityMin`, `companyStage`, `postedAt`, `url`
 
-## Workday Jobs Scraper: Any Company by Name, Salary, New Jobs
+## Workday Jobs Scraper
 
 - Actor ID: `v0iddo/workday-jobs-scraper`
 - Store page: https://apify.com/v0iddo/workday-jobs-scraper
-- Price: $0.90 per 1,000 results, nothing per run
+- Price: $1.44 per 1,000 results, nothing per run
 
 Workday jobs scraper for any company on Workday (myworkdayjobs.com): give a name or a link, or search 2,600 companies at once.
 
@@ -643,14 +641,13 @@ Example input:
   "startUrls": [
     "https://rocketjobs.pl/oferty-pracy/wszystkie-lokalizacje/sales"
   ],
-  "maxPages": 1,
   "maxItems": 20
 }
 ```
 
 Output fields: `title`, `companyName`, `category`, `locationCity`, `workMode`, `contractTypes`, `salaryMin`, `salaryMax`, `publishedAt`, `expiresAt`, `url`
 
-## Catho Jobs Scraper: Brazil Jobs with Salaries
+## Catho Scraper: Brazil Jobs with Salaries
 
 - Actor ID: `v0iddo/catho-jobs-scraper`
 - Store page: https://apify.com/v0iddo/catho-jobs-scraper

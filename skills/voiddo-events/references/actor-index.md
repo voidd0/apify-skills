@@ -25,13 +25,13 @@ Example input:
 
 Output fields: `query`, `title`, `startDate`, `endDate`, `isOnline`, `venueName`, `city`, `url`, `id`
 
-## Eventbrite Scraper: Event Data, City, Dates, Ticket Prices
+## Eventbrite Scraper
 
 - Actor ID: `v0iddo/eventbrite-scraper`
 - Store page: https://apify.com/v0iddo/eventbrite-scraper
-- Price: $0.84 per 1,000 results, nothing per run
+- Price: $0.99 per 1,000 results, nothing per run
 
-Collect public Eventbrite events for any city or online: name, start and end, venue and city, online flag, ticket prices, organizer name, link and image.
+Eventbrite scraper for public events in any city or online: name, start and end, venue and city, online flag, ticket prices, organizer name, link and image.
 
 Example input:
 

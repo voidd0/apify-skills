@@ -8,7 +8,7 @@ Every Actor below is public on the Apify Store. The example input is the one on 
 - Store page: https://apify.com/v0iddo/amazon-product-scraper
 - Price: $4.99 + $0.003/start per 1,000 results
 
-Scrape Amazon product pages from ASINs or links: title, brand, price, rating, stock, images, sales rank.
+Scrape product pages of Amazon.com and 4 more Amazon stores (Brazil, Australia, Japan, Singapore) from ASINs or links: title, brand, price, currency, list price, rating, ratings count, stock status, features, images, best sellers rank and product details.
 
 Example input:
 
@@ -131,7 +131,7 @@ Output fields: `rank`, `asin`, `title`, `price`, `rating`, `ratingsCount`, `cate
 - Store page: https://apify.com/v0iddo/alibaba-scraper
 - Price: $0.75 per 1,000 results, nothing per run
 
-Alibaba scraper for Alibaba.com product offers by keyword: price range, minimum order, image and link, and the supplier's name, country, years on Alibaba, rating and reviews.
+Alibaba scraper for Alibaba.com product offers by keyword: price tiers, minimum order, units sold, rating, certifications, lead time and attributes, with the supplier's name, country, years, Verified badge and response time.
 
 Example input:
 
@@ -145,9 +145,9 @@ Example input:
 }
 ```
 
-Output fields: `productId`, `image`, `title`, `priceMin`, `priceMax`, `currency`, `minOrder`, `minOrderUnit`, `sold`, `supplierName`, `supplierCountry`, `verifiedSupplier`, `tradeAssurance`, `supplierReviews`, `url`
+Output fields: `productId`, `image`, `title`, `priceMin`, `priceMax`, `currency`, `minOrder`, `minOrderUnit`, `sold`, `supplierName`, `supplierCountry`, `verifiedSupplier`, `tradeAssurance`, `supplierReviews`, `productRating`, `leadTimeDays`, `category`, `url`
 
-## Vinted Scraper: Listings, Prices, Brands, Sizes, Photos
+## Vinted Scraper
 
 - Actor ID: `v0iddo/vinted-scraper`
 - Store page: https://apify.com/v0iddo/vinted-scraper

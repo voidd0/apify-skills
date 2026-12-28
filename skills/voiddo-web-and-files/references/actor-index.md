@@ -362,7 +362,7 @@ Example input:
 
 Output fields: `imageUrl`, `text`, `confidence`, `wordCount`, `width`, `height`, `language`, `imageEvents`, `error`, `source`
 
-## Telegram Channel Scraper: Posts, Views, Reactions
+## Telegram Scraper
 
 - Actor ID: `v0iddo/telegram-channel-scraper`
 - Store page: https://apify.com/v0iddo/telegram-channel-scraper
@@ -528,7 +528,7 @@ Example input:
 
 Output fields: `handle`, `rowType`, `displayName`, `subscriberCount`, `isVerified`, `videoTitle`, `viewCount`, `likeCount`, `recommendCount`, `uploadDate`, `highlightTitle`, `snapCount`, `thumbnailUrl`, `url`, `mediaUrls`
 
-## Hiring.Cafe Jobs Scraper
+## Hiring.Cafe Scraper
 
 - Actor ID: `v0iddo/hiring-cafe-scraper`
 - Store page: https://apify.com/v0iddo/hiring-cafe-scraper
@@ -620,7 +620,7 @@ Example input:
 
 Output fields: `index`, `file_url`, `filename`, `mime`, `bytes`, `credits`, `ms`
 
-## Twitch Scraper: Channels, Live Streams, Clips, Videos and Kick
+## Twitch Scraper
 
 - Actor ID: `v0iddo/twitch-scraper`
 - Store page: https://apify.com/v0iddo/twitch-scraper
@@ -845,7 +845,7 @@ Example input:
 
 Output fields: `offerId`, `title`, `companyName`, `location`, `city`, `contractType`, `contractDuration`, `workingHours`, `weeklyHours`, `schedule`, `salaryText`, `salaryPeriod`, `salaryMin`, `salaryMax`, `salaryCurrency`, `benefits`, `snippet`, `postedAge`, `source`, `url`
 
-## Luma Event Scraper: Search lu.ma Events by City and Topic
+## Luma Scraper: lu.ma Events by City, Topic and Date
 
 - Actor ID: `v0iddo/luma-event-scraper`
 - Store page: https://apify.com/v0iddo/luma-event-scraper
@@ -867,7 +867,7 @@ Example input:
 
 Output fields: `name`, `startDate`, `endDate`, `city`, `fullAddress`, `organizerName`, `price`, `priceCurrency`, `isFree`, `guestCount`, `soldOut`, `url`, `pageUrl`
 
-## Bluesky Scraper: Posts, Feeds, Replies, Quotes and Profiles
+## Bluesky Scraper
 
 - Actor ID: `v0iddo/bluesky-scraper`
 - Store page: https://apify.com/v0iddo/bluesky-scraper
@@ -968,7 +968,7 @@ Example input:
 
 Output fields: `eventDate`, `time`, `currency`, `impact`, `event`, `actual`, `forecast`, `previous`, `url`
 
-## Apna.co Scraper: India Jobs and Monthly Salaries
+## Apna Scraper: Apna.co India Jobs and Monthly Salaries
 
 - Actor ID: `v0iddo/apna-co-scraper`
 - Store page: https://apify.com/v0iddo/apna-co-scraper
@@ -992,7 +992,7 @@ Example input:
 
 Output fields: `title`, `companyName`, `city`, `location`, `salaryMin`, `salaryMax`, `workMode`, `workType`, `experience`, `englishLevel`, `url`
 
-## Kwai Scraper: Videos, Views, Likes and Creator Stats
+## Kwai Scraper
 
 - Actor ID: `v0iddo/kwai-scraper`
 - Store page: https://apify.com/v0iddo/kwai-scraper
@@ -1043,7 +1043,7 @@ Example input:
 
 Output fields: `name`, `registerNumber`, `registerCourt`, `leiCode`, `street`, `city`, `postalCode`, `country`, `foundingDate`, `corporatePurpose`, `officerCount`, `url`
 
-## ALDI Scraper: Australia Groceries, Unit Prices, Special Buys
+## ALDI Scraper
 
 - Actor ID: `v0iddo/aldi-au-scraper`
 - Store page: https://apify.com/v0iddo/aldi-au-scraper
@@ -1161,7 +1161,7 @@ Example input:
 
 Output fields: `restaurantId`, `name`, `slug`, `country`, `cuisines`, `logoUrl`, `url`, `searchTerm`
 
-## Stocktwits Scraper: Messages, Sentiment and Trending Stocks
+## Stocktwits Scraper
 
 - Actor ID: `v0iddo/stocktwits-scraper`
 - Store page: https://apify.com/v0iddo/stocktwits-scraper
@@ -1185,7 +1185,7 @@ Example input:
 
 Output fields: `symbol`, `createdAt`, `sentiment`, `body`, `likes`, `replies`, `priceAtPost`, `symbolUrl`
 
-## Karriere.at Scraper: Austrian Jobs with Salaries
+## Karriere Scraper: Karriere.at Austrian Jobs with Salaries
 
 - Actor ID: `v0iddo/karriere-at-scraper`
 - Store page: https://apify.com/v0iddo/karriere-at-scraper
@@ -1229,7 +1229,7 @@ Example input:
 
 Output fields: `jobId`, `title`, `company`, `location`, `contractType`, `postedAt`, `easyApply`, `featured`, `companyLogoUrl`, `url`
 
-## Myntra Product Scraper
+## Myntra Scraper: Products, Prices, Discounts and Ratings
 
 - Actor ID: `v0iddo/myntra-product-scraper`
 - Store page: https://apify.com/v0iddo/myntra-product-scraper
@@ -1276,7 +1276,7 @@ Example input:
 
 Output fields: `query`, `position`, `title`, `url`, `displayUrl`, `snippet`, `page`
 
-## PeoplePerHour Job Scraper
+## PeoplePerHour Scraper: Freelance Jobs, Budgets, Proposals
 
 - Actor ID: `v0iddo/peopleperhour-job-scraper`
 - Store page: https://apify.com/v0iddo/peopleperhour-job-scraper
@@ -1319,7 +1319,7 @@ Example input:
 
 Output fields: `title`, `brandName`, `status`, `filedAt`, `topic`, `category`, `rating`, `replyMinutes`, `views`, `text`, `url`
 
-## Rakuten Ichiba Listings Scraper
+## Rakuten Scraper: Japan Ichiba Products, Prices and Shops
 
 - Actor ID: `v0iddo/rakuten-japan-listings-scraper`
 - Store page: https://apify.com/v0iddo/rakuten-japan-listings-scraper
@@ -1385,13 +1385,13 @@ Example input:
 
 Output fields: `productId`, `name`, `brand`, `category`, `price`, `mrp`, `discountPercent`, `rating`, `ratingCount`, `inStock`, `imageUrl`, `productUrl`
 
-## TheFork Restaurant Reviews Scraper
+## TheFork Scraper: Restaurants, Ratings and Review Counts
 
 - Actor ID: `v0iddo/thefork-restaurant-reviews-scraper`
 - Store page: https://apify.com/v0iddo/thefork-restaurant-reviews-scraper
 - Price: $2.04 per 1,000 results, nothing per run
 
-Scrape TheFork city listing pages into restaurant rows: name, cuisine, address, TheFork rating, review count, average price, price range level, Michelin distinctions, booking status, and a direct link.
+TheFork restaurant reviews scraper for city listing pages: restaurant rows with name, cuisine, address, TheFork rating, review count, average price, price range level, Michelin distinctions, booking status, and a direct link.
 
 Example input:
 
@@ -1444,7 +1444,7 @@ Example input:
     "contador"
   ],
   "location": "Bogotá",
-  "includeDetails": false,
+  "includeDetails": true,
   "maxItems": 20
 }
 ```
@@ -1475,7 +1475,7 @@ Example input:
 
 Output fields: `title`, `listingType`, `location`, `askingPrice`, `revenue`, `profit`, `currency`, `listedBy`, `listingStatus`, `url`
 
-## Hostelworld Scraper: Hostels, Ratings, Dorm and Room Prices
+## Hostelworld Scraper
 
 - Actor ID: `v0iddo/hostelworld-scraper`
 - Store page: https://apify.com/v0iddo/hostelworld-scraper
@@ -1659,7 +1659,7 @@ Example input:
 
 Output fields: `index`, `input`, `from_tz`, `output`, `offset_from`, `offset_to`, `dst_to`, `day_offset`
 
-## CarGurus Zipcode Search Scraper
+## CarGurus Scraper: Used Cars by ZIP Code, VIN, Price, Dealer
 
 - Actor ID: `v0iddo/cargurus-zipcode-search-scraper`
 - Store page: https://apify.com/v0iddo/cargurus-zipcode-search-scraper
@@ -1683,13 +1683,13 @@ Example input:
 
 Output fields: `listingId`, `vin`, `year`, `make`, `model`, `trim`, `price`, `msrp`, `mileage`, `dealerName`, `dealerState`, `url`
 
-## Screener.in Scraper: Stock Fundamentals, P/E, ROCE, ROE
+## Screener Scraper: Screener.in Stock Fundamentals, PE, ROCE
 
 - Actor ID: `v0iddo/screener-in-scraper`
 - Store page: https://apify.com/v0iddo/screener-in-scraper
 - Price: $4.25 per 1,000 results, nothing per run
 
-Scrape Indian listed company fundamentals from screener.in: market cap, P/E, ROCE, ROE, book value, dividend yield, 52-week high/low, and NSE/BSE codes for any ticker symbol.
+Screener.in scraper for Indian listed company fundamentals: market cap, P/E, ROCE, ROE, book value, dividend yield, 52 week high and low, and NSE and BSE codes for any ticker symbol.
 
 Example input:
 
@@ -1714,7 +1714,7 @@ Example input:
 
 Output fields: `ticker`, `name`, `currentPrice`, `marketCapCr`, `stockPE`, `roce`, `roe`, `bookValue`, `dividendYield`, `high52w`, `low52w`, `faceValue`, `nseCode`, `bseCode`, `url`
 
-## Djinni.co Scraper: Tech Jobs with Salary
+## Djinni Scraper: Tech Jobs with Salary
 
 - Actor ID: `v0iddo/djinni-co-job-scraper`
 - Store page: https://apify.com/v0iddo/djinni-co-job-scraper
@@ -1842,7 +1842,7 @@ Example input:
 
 Output fields: `name`, `brand`, `price`, `cardPrice`, `originalPrice`, `discountPercent`, `rating`, `reviewsCount`, `sellerName`, `url`
 
-## Eluta.ca Job Scraper
+## Eluta Scraper: Canada Jobs, Employers and Salaries
 
 - Actor ID: `v0iddo/eluta-ca-job-scraper`
 - Store page: https://apify.com/v0iddo/eluta-ca-job-scraper
@@ -1869,7 +1869,7 @@ Output fields: `jobId`, `title`, `employer`, `location`, `remote`, `salaryMin`, 
 - Store page: https://apify.com/v0iddo/homeless-co-il-scraper
 - Price: $3.82 per 1,000 results, nothing per run
 
-Homeless.co.il scraper for Israel real estate ads: homes to buy or rent and commercial property, from owners and agencies, with price, rooms, floor, area, city, neighborhood, street, features, entry date, photos and agency descriptions.
+Homeless.co.il scraper for Israel real estate, with ad.co.il as a second site (85,000 more ads): homes to buy or rent and commercial property, from owners and agencies, with price, rooms, floor, area, street, features, entry date and photos.
 
 Example input:
 
@@ -1885,7 +1885,7 @@ Example input:
 
 Output fields: `propertyType`, `price`, `rooms`, `city`, `neighborhood`, `street`, `areaM2`, `listedBy`, `updatedAt`, `description`, `url`
 
-## Arbeitnow Scraper: Germany Jobs with Salaries and Visa Lists
+## Arbeitnow Scraper
 
 - Actor ID: `v0iddo/arbeitnow-scraper`
 - Store page: https://apify.com/v0iddo/arbeitnow-scraper
@@ -1952,7 +1952,7 @@ Example input:
 
 Output fields: `imageUrl`, `name`, `brand`, `price`, `originalPrice`, `discountPercent`, `stock`, `salesVolume`, `rating`, `reviewsCount`, `sellerName`, `url`
 
-## meinestadt.de Scraper: Germany Jobs by Title and City
+## Meinestadt Scraper: Germany Jobs by Title and City
 
 - Actor ID: `v0iddo/meinestadt-de-job-scraper`
 - Store page: https://apify.com/v0iddo/meinestadt-de-job-scraper
