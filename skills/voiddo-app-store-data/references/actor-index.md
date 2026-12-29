@@ -2,31 +2,6 @@
 
 Every Actor below is public on the Apify Store. The example input is the one on its Store page, run every day by Apify's own test; output fields are the Actor's overview columns.
 
-## Google Play Scraper: App Details, Ratings, Installs
-
-- Actor ID: `v0iddo/google-play-scraper`
-- Store page: https://apify.com/v0iddo/google-play-scraper
-- Price: $0.13 per 1,000 results, nothing per run
-
-Google Play scraper for app details: title, developer, rating, ratings count, installs, price, genre, content rating, last update, version and icon for any list of package names or Play Store links.
-
-Example input:
-
-```json
-{
-  "apps": [
-    "com.whatsapp",
-    "com.spotify.music",
-    "com.duolingo",
-    "com.budget.tracker_app",
-    "com.google.android.apps.maps"
-  ],
-  "maxItems": 20
-}
-```
-
-Output fields: `appId`, `title`, `developer`, `rating`, `ratingsCount`, `installs`, `price`, `free`, `genre`, `contentRating`, `updated`, `version`, `url`, `icon`
-
 ## App Store Reviews Scraper: Ratings and Reviews by Country
 
 - Actor ID: `v0iddo/app-store-reviews-tracker`
@@ -48,32 +23,31 @@ Example input:
 
 Output fields: `appName`, `country`, `rating`, `title`, `body`, `date`, `storefrontRating`, `storefrontRatingCount`, `stars5`, `stars1`, `url`
 
-## App Store Scraper: Reviews, App Details, Search, Charts
+## Google Play App Details Scraper
 
-- Actor ID: `v0iddo/app-store-app-metadata`
-- Store page: https://apify.com/v0iddo/app-store-app-metadata
-- Price: $0.41 per 1,000 results, nothing per run
+- Actor ID: `v0iddo/google-play-scraper`
+- Store page: https://apify.com/v0iddo/google-play-scraper
+- Price: $0.50 per 1,000 results, nothing per run
 
-Scrape the Apple App Store in one actor.
+Google Play scraper for app details by package name, link, search word or developer: rating, star counts, exact installs, price, genre, chart place, last update, full description, screenshots, similar apps and up to 20 reviews of each app.
 
 Example input:
 
 ```json
 {
-  "appIds": [
-    "389801252",
-    "6448311069"
+  "apps": [
+    "com.whatsapp",
+    "com.spotify.music",
+    "com.duolingo",
+    "com.budget.tracker_app",
+    "com.google.android.apps.maps"
   ],
-  "maxItems": 20,
-  "maxReviewsPerApp": 20,
-  "queries": [
-    "meditation",
-    "habit tracker"
-  ]
+  "reviewsPerApp": 5,
+  "maxItems": 1000
 }
 ```
 
-Output fields: `type`, `country`, `appId`, `trackName`, `appName`, `rank`, `price`, `averageUserRating`, `userRatingCount`, `rating`, `ratingCount`, `title`
+Output fields: `appId`, `title`, `developer`, `rating`, `ratingsCount`, `installs`, `installsExact`, `chartRank`, `price`, `free`, `genre`, `contentRating`, `updated`, `version`, `url`, `icon`
 
 ## App Store Developer Scraper: All Apps by Developer
 
@@ -119,6 +93,33 @@ Example input:
 ```
 
 Output fields: `rank`, `trackName`, `artistName`, `price`, `currency`, `rating`, `ratingCount`, `chart`, `country`, `appUrl`, `chartUpdatedAt`, `snapshotAt`
+
+## iOS App Scraper: App Store Details, Developer Apps, Charts
+
+- Actor ID: `v0iddo/app-store-app-metadata`
+- Store page: https://apify.com/v0iddo/app-store-app-metadata
+- Price: $0.41 per 1,000 results, nothing per run
+
+iOS app scraper for the Apple App Store: app details, all apps of a developer, similar apps, search results, top charts and reviews by country.
+
+Example input:
+
+```json
+{
+  "appIds": [
+    "389801252",
+    "6448311069"
+  ],
+  "maxItems": 20,
+  "maxReviewsPerApp": 20,
+  "queries": [
+    "meditation",
+    "habit tracker"
+  ]
+}
+```
+
+Output fields: `type`, `country`, `appId`, `trackName`, `appName`, `rank`, `price`, `averageUserRating`, `userRatingCount`, `rating`, `ratingCount`, `title`
 
 ## Android App Metadata Scraper: Google Play Details, Ratings
 

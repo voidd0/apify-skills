@@ -71,12 +71,11 @@ Example input:
   "searchTerms": [
     "wireless earbuds"
   ],
-  "maxPages": 1,
-  "maxItems": 20
+  "maxItems": 100
 }
 ```
 
-Output fields: `productId`, `image`, `title`, `price`, `currency`, `discountPercent`, `rating`, `sold`, `choice`, `url`
+Output fields: `productId`, `image`, `title`, `price`, `currency`, `discountPercent`, `rating`, `sold`, `choice`, `url`, `soldExact`, `reviewCount`, `shipsFrom`, `listedAt`
 
 ## Alibaba Supplier Shortlist by Price, MOQ and Trust
 
@@ -118,12 +117,11 @@ Example input:
   "categoryUrls": [
     "https://www.amazon.com/gp/bestsellers/electronics"
   ],
-  "maxPages": 1,
   "maxItems": 20
 }
 ```
 
-Output fields: `rank`, `asin`, `title`, `price`, `rating`, `ratingsCount`, `category`, `listType`, `image`, `url`
+Output fields: `rank`, `asin`, `title`, `price`, `rating`, `ratingsCount`, `category`, `listType`, `image`, `url`, `offersCount`, `categoryPath`
 
 ## Alibaba Scraper
 
@@ -147,13 +145,13 @@ Example input:
 
 Output fields: `productId`, `image`, `title`, `priceMin`, `priceMax`, `currency`, `minOrder`, `minOrderUnit`, `sold`, `supplierName`, `supplierCountry`, `verifiedSupplier`, `tradeAssurance`, `supplierReviews`, `productRating`, `leadTimeDays`, `category`, `url`
 
-## Vinted Scraper
+## Vinted Scraper API: New Listings Monitor by Brand and Size
 
 - Actor ID: `v0iddo/vinted-scraper`
 - Store page: https://apify.com/v0iddo/vinted-scraper
 - Price: $0.85 per 1,000 results, nothing per run
 
-Vinted scraper for public listings by search word or catalog link: title, brand, size, condition, price with currency, total with the buyer fee, favourites, photo and link.
+Vinted scraper for public listings: search words or catalog links, filtered by brand, size, condition, colour, category and price.
 
 Example input:
 

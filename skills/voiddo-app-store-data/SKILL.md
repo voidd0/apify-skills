@@ -38,13 +38,13 @@ Out of scope (the boundary): Downloading app binaries: out of scope.
    output fields and price are in [references/actor-index.md](references/actor-index.md).
 2. Fetch the live input schema and build the input from the example, changing only what the user asked for:
 
-       apify actors info "v0iddo/google-play-scraper" --input --json --user-agent voiddo-skills/voiddo-app-store-data 2>/dev/null
+       apify actors info "v0iddo/app-store-reviews-tracker" --input --json --user-agent voiddo-skills/voiddo-app-store-data 2>/dev/null
 
 3. Size the run before it starts: cost is about rows x price per 1,000 / 1,000. Set the row cap
    (`maxItems` on most of these Actors) and tell the user the estimate when it is over $1.
 4. Run the Actor and read the rows:
 
-       apify actors call "v0iddo/google-play-scraper" -i '{"apps": ["com.whatsapp", "com.spotify.music", "com.duolingo", "com.budget.tracker_app", "com.google.android.apps.maps"], "maxItems": 20}' --json --user-agent voiddo-skills/voiddo-app-store-data 2>/dev/null
+       apify actors call "v0iddo/app-store-reviews-tracker" -i '{"appIds": ["389801252", "544007664"]}' --json --user-agent voiddo-skills/voiddo-app-store-data 2>/dev/null
 
 5. Check before you deliver: the row count, empty columns, and rows whose fields say an item failed (several
    Actors return one row per input that could not be read, with the reason). Report what was asked, what came back
@@ -54,11 +54,11 @@ Out of scope (the boundary): Downloading app binaries: out of scope.
 
 | User need | Actor ID | Per 1,000 results |
 | --- | --- | --- |
-| Google Play scraper for app details: title, developer, rating, ratings count, installs, price, genre, conte... | `v0iddo/google-play-scraper` | $0.13 |
 | Scrape Apple App Store reviews and ratings for any iOS app, storefront by storefront. | `v0iddo/app-store-reviews-tracker` | $0.09 |
-| Scrape the Apple App Store in one actor. | `v0iddo/app-store-app-metadata` | $0.41 |
+| Google Play scraper for app details by package name, link, search word or developer: rating, star counts, e... | `v0iddo/google-play-scraper` | $0.50 |
 | Pull every app under an Apple App Store developer identifier (artistId). | `v0iddo/itunes-developer-portfolio` | $2.38 |
 | Pull the Apple App Store top charts of paid apps and apps at no cost for any storefront country, up to 100... | `v0iddo/app-store-top-charts` | $0.10 |
+| iOS app scraper for the Apple App Store: app details, all apps of a developer, similar apps, search results... | `v0iddo/app-store-app-metadata` | $0.41 |
 | Snapshot Android app metadata from Google Play for any package name, in any country. | `v0iddo/google-play-app-metadata` | $0.50 |
 | Snapshot Chrome Web Store extension metadata via the public listing page. | `v0iddo/chrome-webstore-extensions` | $0.50 |
 | Scrape Steam player reviews by App ID. | `v0iddo/steam-game-reviews` | $1.00 |
@@ -67,11 +67,11 @@ Out of scope (the boundary): Downloading app binaries: out of scope.
 
 ## Other ways to call them
 
-- Apify MCP server, only these Actors as tools: `https://mcp.apify.com/?actors=v0iddo/google-play-scraper,v0iddo/app-store-reviews-tracker,v0iddo/app-store-app-metadata,v0iddo/itunes-developer-portfolio,v0iddo/app-store-top-charts,v0iddo/google-play-app-metadata,v0iddo/chrome-webstore-extensions,v0iddo/steam-game-reviews,v0iddo/vscode-marketplace-extensions,v0iddo/jetbrains-marketplace-plugins`
+- Apify MCP server, only these Actors as tools: `https://mcp.apify.com/?actors=v0iddo/app-store-reviews-tracker,v0iddo/google-play-scraper,v0iddo/itunes-developer-portfolio,v0iddo/app-store-top-charts,v0iddo/app-store-app-metadata,v0iddo/google-play-app-metadata,v0iddo/chrome-webstore-extensions,v0iddo/steam-game-reviews,v0iddo/vscode-marketplace-extensions,v0iddo/jetbrains-marketplace-plugins`
 - One HTTP request, any language (returns the JSON rows):
 
-      curl -X POST "https://api.apify.com/v2/acts/v0iddo~google-play-scraper/run-sync-get-dataset-items" \
-        -H "Authorization: Bearer $APIFY_TOKEN" -H 'Content-Type: application/json' -d '{"apps": ["com.whatsapp", "com.spotify.music", "com.duolingo", "com.budget.tracker_app", "com.google.android.apps.maps"], "maxItems": 20}'
+      curl -X POST "https://api.apify.com/v2/acts/v0iddo~app-store-reviews-tracker/run-sync-get-dataset-items" \
+        -H "Authorization: Bearer $APIFY_TOKEN" -H 'Content-Type: application/json' -d '{"appIds": ["389801252", "544007664"]}'
 
 ## Troubleshooting
 

@@ -2,13 +2,13 @@
 
 Every Actor below is public on the Apify Store. The example input is the one on its Store page, run every day by Apify's own test; output fields are the Actor's overview columns.
 
-## News Article Extractor: Full Text from Links and RSS
+## News Article Scraper
 
 - Actor ID: `v0iddo/news-scraper`
 - Store page: https://apify.com/v0iddo/news-scraper
 - Price: $2.12 per 1,000 results, nothing per run
 
-Extract news articles from any publisher.
+News scraper for articles from any publisher.
 
 Example input:
 
@@ -17,7 +17,6 @@ Example input:
   "feedUrls": [
     "https://www.nasa.gov/news-release/feed/"
   ],
-  "maxArticlesPerFeed": 10,
   "maxItems": 20
 }
 ```

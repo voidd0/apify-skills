@@ -44,7 +44,7 @@ Out of scope (the boundary): Paywalled articles: the Actors read public pages on
    (`maxItems` on most of these Actors) and tell the user the estimate when it is over $1.
 4. Run the Actor and read the rows:
 
-       apify actors call "v0iddo/news-scraper" -i '{"feedUrls": ["https://www.nasa.gov/news-release/feed/"], "maxArticlesPerFeed": 10, "maxItems": 20}' --json --user-agent voiddo-skills/voiddo-research-and-news 2>/dev/null
+       apify actors call "v0iddo/news-scraper" -i '{"feedUrls": ["https://www.nasa.gov/news-release/feed/"], "maxItems": 20}' --json --user-agent voiddo-skills/voiddo-research-and-news 2>/dev/null
 
 5. Check before you deliver: the row count, empty columns, and rows whose fields say an item failed (several
    Actors return one row per input that could not be read, with the reason). Report what was asked, what came back
@@ -54,7 +54,7 @@ Out of scope (the boundary): Paywalled articles: the Actors read public pages on
 
 | User need | Actor ID | Per 1,000 results |
 | --- | --- | --- |
-| Extract news articles from any publisher. | `v0iddo/news-scraper` | $2.12 |
+| News scraper for articles from any publisher. | `v0iddo/news-scraper` | $2.12 |
 | Substack scraper for newsletter posts. | `v0iddo/substack-newsletter-posts` | $1.06 |
 | Substack scraper for the posts of any publication: title, subtitle, date, link, paywall flag, reactions, co... | `v0iddo/substack-scraper` | $0.85 |
 | For each query, pull recent works from Crossref's public REST API with a server-side date filter. | `v0iddo/crossref-recent-publications` | $0.20 |
@@ -65,7 +65,7 @@ Out of scope (the boundary): Paywalled articles: the Actors read public pages on
 - One HTTP request, any language (returns the JSON rows):
 
       curl -X POST "https://api.apify.com/v2/acts/v0iddo~news-scraper/run-sync-get-dataset-items" \
-        -H "Authorization: Bearer $APIFY_TOKEN" -H 'Content-Type: application/json' -d '{"feedUrls": ["https://www.nasa.gov/news-release/feed/"], "maxArticlesPerFeed": 10, "maxItems": 20}'
+        -H "Authorization: Bearer $APIFY_TOKEN" -H 'Content-Type: application/json' -d '{"feedUrls": ["https://www.nasa.gov/news-release/feed/"], "maxItems": 20}'
 
 ## Troubleshooting
 

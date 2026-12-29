@@ -60,7 +60,7 @@ Out of scope (the boundary): Placing orders or logging in to a seller account: o
 | Alibaba supplier shortlist for each product you name: Alibaba.com suppliers ranked and scored on price agai... | `v0iddo/alibaba-supplier-shortlist` | $490.00 |
 | Amazon bestsellers scraper for Amazon.com Best Sellers and New Releases lists by category link: rank, ASIN,... | `v0iddo/amazon-bestsellers-scraper` | $1.00 |
 | Alibaba scraper for Alibaba.com product offers by keyword: price tiers, minimum order, units sold, rating,... | `v0iddo/alibaba-scraper` | $0.75 |
-| Vinted scraper for public listings by search word or catalog link: title, brand, size, condition, price wit... | `v0iddo/vinted-scraper` | $0.85 |
+| Vinted scraper for public listings: search words or catalog links, filtered by brand, size, condition, colo... | `v0iddo/vinted-scraper` | $0.85 |
 | Scrape products from any Shopify store: prices, compare-at price and discount, stock per variant, SKU, barc... | `v0iddo/shopify-store-intelligence` | $0.50 |
 
 ## Other ways to call them

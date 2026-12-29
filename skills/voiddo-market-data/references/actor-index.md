@@ -28,7 +28,7 @@ Example input:
     "BTC-USD",
     "EURUSD=X"
   ],
-  "maxItems": 20
+  "maxItems": 100
 }
 ```
 

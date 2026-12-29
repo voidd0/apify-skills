@@ -2,7 +2,7 @@
 
 Every Actor below is public on the Apify Store. The example input is the one on its Store page, run every day by Apify's own test; output fields are the Actor's overview columns.
 
-## Zillow Scraper: Homes for Sale, Rent and Sold
+## Zillow Scraper
 
 - Actor ID: `v0iddo/zillow-scraper`
 - Store page: https://apify.com/v0iddo/zillow-scraper
@@ -22,7 +22,7 @@ Example input:
 }
 ```
 
-Output fields: `address`, `priceText`, `price`, `beds`, `baths`, `livingArea`, `homeType`, `status`, `daysOnZillow`, `brokerName`, `url`
+Output fields: `address`, `priceText`, `price`, `beds`, `baths`, `livingArea`, `homeType`, `status`, `daysOnZillow`, `brokerName`, `url`, `zestimate`, `pricePerSqft`, `priceChange`, `openHouse`
 
 ## Fotocasa Scraper
 
@@ -46,7 +46,7 @@ Example input:
 
 Output fields: `propertyId`, `address`, `price`, `rentPeriod`, `propertyType`, `rooms`, `bathrooms`, `surfaceM2`, `sellerType`, `agency`, `publishedAt`, `url`
 
-## Rightmove Scraper: UK Homes for Sale, Rent and Sold Prices
+## Rightmove Scraper
 
 - Actor ID: `v0iddo/rightmove-scraper`
 - Store page: https://apify.com/v0iddo/rightmove-scraper

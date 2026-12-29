@@ -91,13 +91,13 @@ Example input:
 
 Output fields: `title`, `company`, `city`, `source`, `salaryMin`, `salaryMax`, `salaryCurrency`, `salaryInterval`, `contractTypes`, `seniority`, `workModes`, `postedAt`, `url`
 
-## Remote Jobs Scraper: RemoteOK, WWR + 9,000 Company Sites
+## Remote Jobs Scraper
 
 - Actor ID: `v0iddo/remote-jobs-scraper`
 - Store page: https://apify.com/v0iddo/remote-jobs-scraper
-- Price: $1.90 + $0.005/start per 1,000 results
+- Price: $1.70 + $0.005/start per 1,000 results
 
-Remote jobs scraper: search 9,000 company career sites (Greenhouse, Lever, Ashby, Workable) and Remote OK, We Work Remotely, Jobicy, Working Nomads and Arbeitnow at once.
+Remote jobs scraper: search 9,000 company career sites (Greenhouse, Lever, Ashby, Workable) and Remote OK, We Work Remotely, Jobicy, Working Nomads, Arbeitnow and Built In at once.
 
 Example input:
 
@@ -108,8 +108,7 @@ Example input:
     "developer"
   ],
   "postedWithin": "30days",
-  "maxItems": 20,
-  "maxJobsPerBoard": 5
+  "maxItems": 20
 }
 ```
 
@@ -207,7 +206,7 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `skills`, `companyEmployees`, `postedDate`, `url`
 
-## ATS Jobs Scraper: Career Site Jobs, Greenhouse, Lever, Ashby
+## Greenhouse Jobs Scraper: Lever Jobs, Ashby Jobs, ATS Boards
 
 - Actor ID: `v0iddo/ats-jobs-scraper`
 - Store page: https://apify.com/v0iddo/ats-jobs-scraper
@@ -258,7 +257,7 @@ Output fields: `title`, `company`, `locations`, `workplace`, `salaryMin`, `salar
 
 - Actor ID: `v0iddo/workday-jobs-scraper`
 - Store page: https://apify.com/v0iddo/workday-jobs-scraper
-- Price: $1.44 per 1,000 results, nothing per run
+- Price: $0.90 per 1,000 results, nothing per run
 
 Workday jobs scraper for any company on Workday (myworkdayjobs.com): give a name or a link, or search 2,600 companies at once.
 
@@ -276,7 +275,7 @@ Example input:
 
 Output fields: `title`, `companyName`, `location`, `country`, `workplaceType`, `employmentType`, `salaryMin`, `salaryMax`, `salaryCurrency`, `postedAt`, `url`
 
-## Seek Scraper: Jobs in Australia and New Zealand with Salaries
+## Seek Scraper
 
 - Actor ID: `v0iddo/seek-scraper`
 - Store page: https://apify.com/v0iddo/seek-scraper
@@ -398,13 +397,34 @@ Example input:
 
 Output fields: `title`, `company`, `advertiser`, `location`, `salaryText`, `salaryMin`, `salaryMax`, `salaryPeriod`, `salaryCurrency`, `jobType`, `workingOption`, `postedAt`, `expiresAt`, `url`
 
+## Freelancer Jobs Scraper: Freelancer.com Projects
+
+- Actor ID: `v0iddo/freelancer-jobs-projects-scraper`
+- Store page: https://apify.com/v0iddo/freelancer-jobs-projects-scraper
+- Price: $1.00 per 1,000 results, nothing per run
+
+Freelancer jobs projects scraper for Freelancer.com listings by skill: project title, description, average bid and whether it is hourly, bid count, required skills, payment verification status, and project URL.
+
+Example input:
+
+```json
+{
+  "skills": [
+    "python"
+  ],
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `description`, `avgBid`, `hourly`, `currency`, `bidCount`, `skills`, `paymentVerified`, `daysLeft`, `url`
+
 ## IrishJobs Scraper: IrishJobs.ie and Jobs.ie, Ireland Jobs
 
 - Actor ID: `v0iddo/irishjobs-scraper`
 - Store page: https://apify.com/v0iddo/irishjobs-scraper
 - Price: $1.23 per 1,000 results, nothing per run
 
-Scrape job postings from IrishJobs.ie and Jobs.ie in Ireland: title, company, town, county, salary in EUR with min, max and period, date posted, closing date and snippet; with details, contract, work mode, province, map point and full text.
+IrishJobs scraper for job postings from IrishJobs.ie and Jobs.ie in Ireland: title, company, town, county, salary in EUR with min, max and period, date posted, closing date and snippet; with details, contract, work mode, province, map point and full text.
 
 Example input:
 
@@ -421,28 +441,6 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `county`, `salaryText`, `salaryMin`, `salaryMax`, `salaryInterval`, `datePosted`, `site`, `url`
-
-## Freelancer Jobs Scraper: Freelancer.com Projects
-
-- Actor ID: `v0iddo/freelancer-jobs-projects-scraper`
-- Store page: https://apify.com/v0iddo/freelancer-jobs-projects-scraper
-- Price: $1.00 per 1,000 results, nothing per run
-
-Scrape Freelancer.com job listings by skill: project title, description, average bid and whether it is hourly, bid count, required skills, payment verification status, and project URL.
-
-Example input:
-
-```json
-{
-  "skills": [
-    "python"
-  ],
-  "maxPages": 1,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `description`, `avgBid`, `hourly`, `currency`, `bidCount`, `skills`, `paymentVerified`, `daysLeft`, `url`
 
 ## Pracuj.pl Job Alerts: New Offers to Slack, Telegram, Webhook
 
@@ -557,6 +555,31 @@ Example input:
 
 Output fields: `jobId`, `title`, `department`, `employmentType`, `workplaceType`, `location`, `isRemote`, `publishedAt`, `compensationSummary`, `compensationMin`, `compensationMax`, `compensationCurrency`, `description`, `url`, `applyUrl`
 
+## IIMJobs Scraper
+
+- Actor ID: `v0iddo/iimjobs-scraper`
+- Store page: https://apify.com/v0iddo/iimjobs-scraper
+- Price: $1.69 per 1,000 results, nothing per run
+
+iimjobs scraper for India finance, sales, consulting, HR and operations jobs from iimjobs.com: company, locations, experience, salary in lakhs when shown, skills, category, posting time, the employer's AmbitionBox rating and profile, and the description.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "finance manager"
+  ],
+  "locations": [
+    "Mumbai"
+  ],
+  "includeDetails": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `salaryMinLakhs`, `salaryMaxLakhs`, `skills`, `companyRating`, `postedAt`, `url`
+
 ## No Fluff Jobs Scraper: Polish IT Jobs and Salaries
 
 - Actor ID: `v0iddo/nofluffjobs`
@@ -601,52 +624,6 @@ Example input:
 
 Output fields: `jobId`, `title`, `company`, `category`, `jobType`, `region`, `salary`, `postedDate`, `url`
 
-## IIMJobs Scraper
-
-- Actor ID: `v0iddo/iimjobs-scraper`
-- Store page: https://apify.com/v0iddo/iimjobs-scraper
-- Price: $1.69 per 1,000 results, nothing per run
-
-iimjobs scraper for India finance, sales, consulting, HR and operations jobs from iimjobs.com: company, locations, experience, salary in lakhs when shown, skills, category, posting time, the employer's AmbitionBox rating and profile, and the description.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "finance manager"
-  ],
-  "locations": [
-    "Mumbai"
-  ],
-  "includeDetails": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `salaryMinLakhs`, `salaryMaxLakhs`, `skills`, `companyRating`, `postedAt`, `url`
-
-## RocketJobs.pl Scraper: Jobs, Salaries, Locations
-
-- Actor ID: `v0iddo/rocketjobs-pl-scraper`
-- Store page: https://apify.com/v0iddo/rocketjobs-pl-scraper
-- Price: $0.85 per 1,000 results, nothing per run
-
-rocketjobs.pl scraper that collects Polish job offers: title, company, salary range, city, contract type, category, posting date, expiry date, and a direct link to each offer.
-
-Example input:
-
-```json
-{
-  "startUrls": [
-    "https://rocketjobs.pl/oferty-pracy/wszystkie-lokalizacje/sales"
-  ],
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `companyName`, `category`, `locationCity`, `workMode`, `contractTypes`, `salaryMin`, `salaryMax`, `publishedAt`, `expiresAt`, `url`
-
 ## Catho Scraper: Brazil Jobs with Salaries
 
 - Actor ID: `v0iddo/catho-jobs-scraper`
@@ -670,6 +647,27 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `salaryText`, `salaryMin`, `salaryMax`, `benefitsCount`, `vacancies`, `postedDate`, `url`
+
+## RocketJobs.pl Scraper: Jobs, Salaries, Locations
+
+- Actor ID: `v0iddo/rocketjobs-pl-scraper`
+- Store page: https://apify.com/v0iddo/rocketjobs-pl-scraper
+- Price: $0.85 per 1,000 results, nothing per run
+
+rocketjobs.pl scraper that collects Polish job offers: title, company, salary range, city, contract type, category, posting date, expiry date, and a direct link to each offer.
+
+Example input:
+
+```json
+{
+  "startUrls": [
+    "https://rocketjobs.pl/oferty-pracy/wszystkie-lokalizacje/sales"
+  ],
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `companyName`, `category`, `locationCity`, `workMode`, `contractTypes`, `salaryMin`, `salaryMax`, `publishedAt`, `expiresAt`, `url`
 
 ## JobServe Scraper: UK Contract Jobs, Day Rates and IR35
 
@@ -734,7 +732,6 @@ Example input:
     "developer"
   ],
   "city": "",
-  "maxPages": 1,
   "maxItems": 20
 }
 ```
