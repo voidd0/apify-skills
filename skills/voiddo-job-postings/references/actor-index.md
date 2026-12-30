@@ -114,6 +114,28 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `salaryMin`, `salaryMax`, `salaryCurrency`, `sourceName`, `publishedAt`, `url`
 
+## Lever Jobs API and Scraper: Job Postings by Company
+
+- Actor ID: `v0iddo/lever-public-jobs`
+- Store page: https://apify.com/v0iddo/lever-public-jobs
+- Price: $0.20 per 1,000 results, nothing per run
+
+Lever jobs API and scraper.
+
+Example input:
+
+```json
+{
+  "companies": [
+    "spotify",
+    "palantir"
+  ],
+  "maxJobsPerCompany": 20
+}
+```
+
+Output fields: `company`, `jobId`, `title`, `team`, `department`, `location`, `allLocations`, `country`, `workplaceType`, `commitment`, `createdAtMs`, `createdAt`
+
 ## Greenhouse Jobs API and Scraper: Job Postings by Company
 
 - Actor ID: `v0iddo/greenhouse-public-jobs`
@@ -159,35 +181,13 @@ Example input:
 
 Output fields: `company`, `jobId`, `title`, `location`, `employmentType`, `team`, `department`, `applyUrl`, `publishedAt`, `updatedAt`, `isRemote`, `descriptionPlain`
 
-## Lever Jobs API and Scraper: Job Postings by Company
-
-- Actor ID: `v0iddo/lever-public-jobs`
-- Store page: https://apify.com/v0iddo/lever-public-jobs
-- Price: $0.20 per 1,000 results, nothing per run
-
-Lever jobs API and scraper.
-
-Example input:
-
-```json
-{
-  "companies": [
-    "spotify",
-    "palantir"
-  ],
-  "maxJobsPerCompany": 20
-}
-```
-
-Output fields: `company`, `jobId`, `title`, `team`, `department`, `location`, `allLocations`, `country`, `workplaceType`, `commitment`, `createdAtMs`, `createdAt`
-
 ## Instahyre Scraper
 
 - Actor ID: `v0iddo/instahyre-jobs-scraper`
 - Store page: https://apify.com/v0iddo/instahyre-jobs-scraper
 - Price: $0.82 per 1,000 results, nothing per run
 
-Instahyre jobs scraper for India: title, company, skills, locations, experience in years, posting date, description, apply link, job function and employer website.
+Instahyre jobs scraper for India: title, company, skills, locations, experience in years (freshers too), posting date, description, apply link, job function and employer website.
 
 Example input:
 
@@ -354,7 +354,7 @@ Output fields: `changeType`, `title`, `company`, `city`, `country`, `salaryText`
 - Store page: https://apify.com/v0iddo/computrabajo-scraper
 - Price: $1.39 + $0.000/start per 1,000 results
 
-Computrabajo scraper for jobs in 18 Latin American countries: title, company with rating, city, region, salary with currency and period, contract, schedule, remote or hybrid, education, experience, skills, industry and dates.
+Computrabajo scraper for jobs (empleos) in 18 Latin American countries: title, company with rating, city, region, salary with currency and period, contract, schedule, remote or hybrid, education, experience, skills, industry and dates.
 
 Example input:
 
@@ -422,7 +422,7 @@ Output fields: `title`, `description`, `avgBid`, `hourly`, `currency`, `bidCount
 
 - Actor ID: `v0iddo/irishjobs-scraper`
 - Store page: https://apify.com/v0iddo/irishjobs-scraper
-- Price: $1.23 per 1,000 results, nothing per run
+- Price: $0.50 per 1,000 results, nothing per run
 
 IrishJobs scraper for job postings from IrishJobs.ie and Jobs.ie in Ireland: title, company, town, county, salary in EUR with min, max and period, date posted, closing date and snippet; with details, contract, work mode, province, map point and full text.
 
@@ -495,7 +495,7 @@ Output fields: `title`, `company`, `place`, `canton`, `workload`, `employmentTyp
 - Store page: https://apify.com/v0iddo/pracuj-pl-scraper
 - Price: $0.95 + $0.004/start per 1,000 results
 
-Pracuj.pl scraper for Polish job postings: title, company, workplaces and address, salary per contract type, gross or net, position level, contract, schedule, remote or hybrid, category, technologies, requirements, benefits and dates.
+Pracuj.pl scraper for Poland jobs (praca): title, company, workplaces and address, salary per contract type, gross or net, position level, contract, schedule, remote or hybrid, category, technologies, requirements, benefits and dates.
 
 Example input:
 
@@ -511,6 +511,27 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `salaryText`, `salaryMin`, `salaryMax`, `salaryCurrency`, `salaryInterval`, `positionLevels`, `contractTypes`, `workModes`, `postedAt`, `expiresAt`, `url`
+
+## Handshake Jobs Scraper
+
+- Actor ID: `v0iddo/handshake-jobs`
+- Store page: https://apify.com/v0iddo/handshake-jobs
+- Price: $0.85 per 1,000 results, nothing per run
+
+Scrape open job postings from joinhandshake.com into structured rows: title, department, employment type, location, workplace type, compensation, published date, description, and application link.
+
+Example input:
+
+```json
+{
+  "keyword": "",
+  "employmentType": "",
+  "workplaceType": "",
+  "maxItems": 20
+}
+```
+
+Output fields: `jobId`, `title`, `department`, `employmentType`, `workplaceType`, `location`, `isRemote`, `publishedAt`, `compensationSummary`, `compensationMin`, `compensationMax`, `compensationCurrency`, `description`, `url`, `applyUrl`
 
 ## Kariyer Scraper: Kariyer.net Turkey Job Listings
 
@@ -533,27 +554,6 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `workModel`, `employmentType`, `sector`, `age`, `dateStatus`, `sponsored`, `search`, `url`
-
-## Handshake Jobs Scraper
-
-- Actor ID: `v0iddo/handshake-jobs`
-- Store page: https://apify.com/v0iddo/handshake-jobs
-- Price: $0.85 per 1,000 results, nothing per run
-
-Scrape open job postings from joinhandshake.com into structured rows: title, department, employment type, location, workplace type, compensation, published date, description, and application link.
-
-Example input:
-
-```json
-{
-  "keyword": "",
-  "employmentType": "",
-  "workplaceType": "",
-  "maxItems": 20
-}
-```
-
-Output fields: `jobId`, `title`, `department`, `employmentType`, `workplaceType`, `location`, `isRemote`, `publishedAt`, `compensationSummary`, `compensationMin`, `compensationMax`, `compensationCurrency`, `description`, `url`, `applyUrl`
 
 ## IIMJobs Scraper
 
@@ -580,28 +580,6 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `salaryMinLakhs`, `salaryMaxLakhs`, `skills`, `companyRating`, `postedAt`, `url`
 
-## No Fluff Jobs Scraper: Polish IT Jobs and Salaries
-
-- Actor ID: `v0iddo/nofluffjobs`
-- Store page: https://apify.com/v0iddo/nofluffjobs
-- Price: $0.54 per 1,000 results, nothing per run
-
-Scrape IT job offers from No Fluff Jobs (nofluffjobs.com) in Poland: title, company, category, seniority, must have skills, work mode, city, salary from and to with currency and period, B2B or employment contract, date and link.
-
-Example input:
-
-```json
-{
-  "technologies": [
-    "Python"
-  ],
-  "salaryOnly": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `companyName`, `category`, `seniority`, `workMode`, `city`, `skills`, `salaryFrom`, `salaryTo`, `currency`, `salaryInterval`, `salaryType`, `contractType`, `postedAt`, `url`
-
 ## We Work Remotely Jobs Scraper
 
 - Actor ID: `v0iddo/weworkremotely-jobs-scraper`
@@ -623,6 +601,28 @@ Example input:
 ```
 
 Output fields: `jobId`, `title`, `company`, `category`, `jobType`, `region`, `salary`, `postedDate`, `url`
+
+## No Fluff Jobs Scraper: Polish IT Jobs and Salaries
+
+- Actor ID: `v0iddo/nofluffjobs`
+- Store page: https://apify.com/v0iddo/nofluffjobs
+- Price: $0.54 per 1,000 results, nothing per run
+
+Scrape IT job offers from No Fluff Jobs (nofluffjobs.com) in Poland: title, company, category, seniority, must have skills, work mode, city, salary from and to with currency and period, B2B or employment contract, date and link.
+
+Example input:
+
+```json
+{
+  "technologies": [
+    "Python"
+  ],
+  "salaryOnly": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `companyName`, `category`, `seniority`, `workMode`, `city`, `skills`, `salaryFrom`, `salaryTo`, `currency`, `salaryInterval`, `salaryType`, `contractType`, `postedAt`, `url`
 
 ## Catho Scraper: Brazil Jobs with Salaries
 
@@ -648,27 +648,6 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `salaryText`, `salaryMin`, `salaryMax`, `benefitsCount`, `vacancies`, `postedDate`, `url`
 
-## RocketJobs.pl Scraper: Jobs, Salaries, Locations
-
-- Actor ID: `v0iddo/rocketjobs-pl-scraper`
-- Store page: https://apify.com/v0iddo/rocketjobs-pl-scraper
-- Price: $0.85 per 1,000 results, nothing per run
-
-rocketjobs.pl scraper that collects Polish job offers: title, company, salary range, city, contract type, category, posting date, expiry date, and a direct link to each offer.
-
-Example input:
-
-```json
-{
-  "startUrls": [
-    "https://rocketjobs.pl/oferty-pracy/wszystkie-lokalizacje/sales"
-  ],
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `companyName`, `category`, `locationCity`, `workMode`, `contractTypes`, `salaryMin`, `salaryMax`, `publishedAt`, `expiresAt`, `url`
-
 ## JobServe Scraper: UK Contract Jobs, Day Rates and IR35
 
 - Actor ID: `v0iddo/jobserve-scraper`
@@ -693,50 +672,26 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `rateText`, `rateMin`, `rateMax`, `ratePeriod`, `ir35`, `jobType`, `startDate`, `postedDate`, `url`
 
-## Gupy Jobs Scraper: Brazil Job Vacancies
+## RocketJobs.pl Scraper: Jobs, Salaries, Locations
 
-- Actor ID: `v0iddo/gupy-scraper`
-- Store page: https://apify.com/v0iddo/gupy-scraper
-- Price: $0.50 per 1,000 results, nothing per run
+- Actor ID: `v0iddo/rocketjobs-pl-scraper`
+- Store page: https://apify.com/v0iddo/rocketjobs-pl-scraper
+- Price: $0.85 per 1,000 results, nothing per run
 
-Gupy scraper for Brazilian job postings on the hiring system of most large employers in Brazil: title, company, city, state, job type, remote or hybrid, posted and deadline dates, requirements, hiring steps and the reason for the opening.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "analista de dados"
-  ],
-  "state": "São Paulo",
-  "includeDetails": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `city`, `state`, `jobTypeLabel`, `workplaceType`, `hiringReason`, `publishedAt`, `applicationDeadline`, `url`
-
-## Rozee.pk Scraper: Pakistan Jobs with Salary and Skills
-
-- Actor ID: `v0iddo/rozeepk-jobs-scraper`
-- Store page: https://apify.com/v0iddo/rozeepk-jobs-scraper
-- Price: $1.00 per 1,000 results, nothing per run
-
-Rozee.pk jobs scraper for listings by keyword and optional city.
+rocketjobs.pl scraper that collects Polish job offers: title, company, salary range, city, contract type, category, posting date, expiry date, and a direct link to each offer.
 
 Example input:
 
 ```json
 {
-  "keywords": [
-    "developer"
+  "startUrls": [
+    "https://rocketjobs.pl/oferty-pracy/wszystkie-lokalizacje/sales"
   ],
-  "city": "",
   "maxItems": 20
 }
 ```
 
-Output fields: `jobId`, `title`, `company`, `city`, `jobType`, `experience`, `salaryMin`, `salaryMax`, `currency`, `skills`, `postedDate`, `applyBy`, `url`
+Output fields: `title`, `companyName`, `category`, `locationCity`, `workMode`, `contractTypes`, `salaryMin`, `salaryMax`, `publishedAt`, `expiresAt`, `url`
 
 ## Pracuj.pl Salary Benchmark by Job Title and City
 
@@ -762,13 +717,58 @@ Example input:
 
 Output fields: `jobTitle`, `location`, `listingsOnSite`, `salariesUsed`, `salaryMin`, `salaryMedian`, `salaryMax`, `salarySharePercent`, `directEmployerPercent`, `searchUrl`
 
+## Rozee.pk Scraper: Pakistan Jobs with Salary and Skills
+
+- Actor ID: `v0iddo/rozeepk-jobs-scraper`
+- Store page: https://apify.com/v0iddo/rozeepk-jobs-scraper
+- Price: $1.00 per 1,000 results, nothing per run
+
+Rozee.pk jobs scraper for listings by keyword and optional city.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "developer"
+  ],
+  "city": "",
+  "maxItems": 20
+}
+```
+
+Output fields: `jobId`, `title`, `company`, `city`, `jobType`, `experience`, `salaryMin`, `salaryMax`, `currency`, `skills`, `postedDate`, `applyBy`, `url`
+
+## Gupy Jobs Scraper: Brazil Job Vacancies
+
+- Actor ID: `v0iddo/gupy-scraper`
+- Store page: https://apify.com/v0iddo/gupy-scraper
+- Price: $0.50 per 1,000 results, nothing per run
+
+Gupy scraper for Brazil jobs (vagas) on the hiring system of most large employers there: title, company, city, state, job type, remote or hybrid, posted and deadline dates, requirements, hiring steps and the reason for the opening.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "analista de dados"
+  ],
+  "state": "São Paulo",
+  "includeDetails": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `city`, `state`, `jobTypeLabel`, `workplaceType`, `hiringReason`, `publishedAt`, `applicationDeadline`, `url`
+
 ## Computrabajo Salary Benchmark by Job Title and Country
 
 - Actor ID: `v0iddo/computrabajo-salary-benchmark`
 - Store page: https://apify.com/v0iddo/computrabajo-salary-benchmark
 - Price: $490.00 per 1,000 results, nothing per run
 
-Get a salary benchmark for any job title from Computrabajo postings in 18 Latin American countries: monthly median, quartiles and range in local currency, share of postings showing pay, listings, top employers, cities, work modes and contract types.
+Computrabajo salary benchmark for any job title from postings in 18 Latin American countries: monthly median, quartiles and range in local currency, share of postings showing pay, listings, top employers, cities, work modes and contract types.
 
 Example input:
 
