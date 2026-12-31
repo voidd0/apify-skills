@@ -51,7 +51,7 @@ Output fields: `newsletter`, `newsletterTitle`, `title`, `link`, `author`, `pubD
 - Store page: https://apify.com/v0iddo/substack-scraper
 - Price: $0.85 per 1,000 results, nothing per run
 
-Substack scraper for the posts of any publication: title, subtitle, date, link, paywall flag, reactions, comments, word count and section.
+Substack scraper for newsletters, posts and comments: find newsletters by keyword or category with subscriber count, subscription price and description, read the posts of any publication with reactions, word count and full text, and the comments under each post.
 
 Example input:
 
@@ -64,7 +64,7 @@ Example input:
 }
 ```
 
-Output fields: `title`, `subtitle`, `date`, `audience`, `reactions`, `comments`, `wordCount`, `section`, `url`
+Output fields: `title`, `subtitle`, `date`, `audience`, `reactions`, `comments`, `wordCount`, `section`, `url`, `isNew`, `firstSeenAt`
 
 ## Crossref Scraper: Recent Publications by Query
 

@@ -8,7 +8,7 @@ Every Actor below is public on the Apify Store. The example input is the one on 
 - Store page: https://apify.com/v0iddo/zillow-scraper
 - Price: $1.50 per 1,000 results, nothing per run
 
-Zillow scraper for homes for sale, rentals and recently sold properties from search results: price, address, beds, baths, living area, lot size, home type, days on Zillow, zpid, coordinates and listing brokerage.
+Zillow scraper for homes for sale, rentals and recently sold properties: price, address, beds, baths, living area, lot size, home type, days on Zillow, zpid, coordinates and brokerage.
 
 Example input:
 

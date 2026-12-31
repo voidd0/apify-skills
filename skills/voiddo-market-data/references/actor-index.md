@@ -2,13 +2,13 @@
 
 Every Actor below is public on the Apify Store. The example input is the one on its Store page, run every day by Apify's own test; output fields are the Actor's overview columns.
 
-## Yahoo Finance Scraper
+## Yahoo Finance Scraper: Options Chain, Historical Prices
 
 - Actor ID: `v0iddo/yahoo-finance-scraper`
 - Store page: https://apify.com/v0iddo/yahoo-finance-scraper
 - Price: $0.43 per 1,000 results, nothing per run
 
-Yahoo Finance scraper for stocks, ETFs, indexes, crypto and currencies: quotes and key statistics (price, market cap, P/E, dividend, earnings date), price history with adjusted close and dividends, or options chains with bid, ask, open interest, implied volatility, greeks and max pain.
+Yahoo Finance scraper for stocks, ETFs, crypto and currencies: quotes, historical prices with dividends, options chains with calls, puts and greeks, income statement, balance sheet and cash flow, analyst estimates, price targets, upgrades, institutional holders, news and stock lists.
 
 Example input:
 

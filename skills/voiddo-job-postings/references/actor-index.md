@@ -55,7 +55,7 @@ Output fields: `title`, `company`, `location`, `country`, `source`, `salaryMin`,
 - Store page: https://apify.com/v0iddo/india-jobs-feed
 - Price: $1.50 per 1,000 results, nothing per run
 
-India jobs feed: one scraper run over Instahyre, Apna.co, Hirist, IIMJobs and Internshala.
+India jobs feed: one scraper run over CutShort, Instahyre, Apna.co, Hirist, IIMJobs and Internshala.
 
 Example input:
 
@@ -114,28 +114,6 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `salaryMin`, `salaryMax`, `salaryCurrency`, `sourceName`, `publishedAt`, `url`
 
-## Lever Jobs API and Scraper: Job Postings by Company
-
-- Actor ID: `v0iddo/lever-public-jobs`
-- Store page: https://apify.com/v0iddo/lever-public-jobs
-- Price: $0.20 per 1,000 results, nothing per run
-
-Lever jobs API and scraper.
-
-Example input:
-
-```json
-{
-  "companies": [
-    "spotify",
-    "palantir"
-  ],
-  "maxJobsPerCompany": 20
-}
-```
-
-Output fields: `company`, `jobId`, `title`, `team`, `department`, `location`, `allLocations`, `country`, `workplaceType`, `commitment`, `createdAtMs`, `createdAt`
-
 ## Greenhouse Jobs API and Scraper: Job Postings by Company
 
 - Actor ID: `v0iddo/greenhouse-public-jobs`
@@ -158,6 +136,50 @@ Example input:
 ```
 
 Output fields: `company`, `companyName`, `jobId`, `internalJobId`, `title`, `location`, `departments`, `offices`, `language`, `requisitionId`, `firstPublished`, `updatedAt`
+
+## Lever Jobs API and Scraper: Job Postings by Company
+
+- Actor ID: `v0iddo/lever-public-jobs`
+- Store page: https://apify.com/v0iddo/lever-public-jobs
+- Price: $0.20 per 1,000 results, nothing per run
+
+Lever jobs API and scraper.
+
+Example input:
+
+```json
+{
+  "companies": [
+    "spotify",
+    "palantir"
+  ],
+  "maxJobsPerCompany": 20
+}
+```
+
+Output fields: `company`, `jobId`, `title`, `team`, `department`, `location`, `allLocations`, `country`, `workplaceType`, `commitment`, `createdAtMs`, `createdAt`
+
+## Greenhouse Jobs Scraper: Lever Jobs, Ashby Jobs, ATS Boards
+
+- Actor ID: `v0iddo/ats-jobs-scraper`
+- Store page: https://apify.com/v0iddo/ats-jobs-scraper
+- Price: $1.00 per 1,000 results, nothing per run
+
+ATS jobs scraper for career site jobs.
+
+Example input:
+
+```json
+{
+  "titleKeywords": [
+    "data engineer"
+  ],
+  "includeDescription": true,
+  "maxItems": 50
+}
+```
+
+Output fields: `ats`, `company`, `title`, `department`, `location`, `remote`, `workplaceType`, `employmentType`, `postedAt`, `salaryMin`, `salaryMax`, `salaryCurrency`, `url`
 
 ## Ashby Jobs API and Scraper: Job Postings by Company
 
@@ -205,28 +227,6 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `location`, `experienceMin`, `experienceMax`, `skills`, `companyEmployees`, `postedDate`, `url`
-
-## Greenhouse Jobs Scraper: Lever Jobs, Ashby Jobs, ATS Boards
-
-- Actor ID: `v0iddo/ats-jobs-scraper`
-- Store page: https://apify.com/v0iddo/ats-jobs-scraper
-- Price: $3.00 + $0.005/start per 1,000 results
-
-ATS jobs scraper for career site jobs.
-
-Example input:
-
-```json
-{
-  "titleKeywords": [
-    "data engineer"
-  ],
-  "includeDescription": true,
-  "maxItems": 50
-}
-```
-
-Output fields: `ats`, `company`, `title`, `department`, `location`, `remote`, `workplaceType`, `employmentType`, `postedAt`, `salaryMin`, `salaryMax`, `salaryCurrency`, `url`
 
 ## Wellfound Scraper: Startup Jobs, Salary
 
@@ -401,7 +401,7 @@ Output fields: `title`, `company`, `advertiser`, `location`, `salaryText`, `sala
 
 - Actor ID: `v0iddo/freelancer-jobs-projects-scraper`
 - Store page: https://apify.com/v0iddo/freelancer-jobs-projects-scraper
-- Price: $1.00 per 1,000 results, nothing per run
+- Price: $0.25 per 1,000 results, nothing per run
 
 Freelancer jobs projects scraper for Freelancer.com listings by skill: project title, description, average bid and whether it is hourly, bid count, required skills, payment verification status, and project URL.
 
@@ -471,7 +471,7 @@ Output fields: `changeType`, `title`, `company`, `location`, `salaryText`, `work
 - Store page: https://apify.com/v0iddo/jobs-ch-scraper
 - Price: $0.90 per 1,000 results, nothing per run
 
-Jobs.ch scraper for Swiss job postings from jobs.ch and jobup.ch: title, company, address, canton, workload percent, employment type, position, posting dates, weekly hours, industry, category, occupation, the employer's website and the description.
+Jobs.ch scraper for Swiss job postings from jobs.ch and jobup.ch: title, company, address, canton, workload, employment type, posting dates, weekly hours, industry, category, employer website and description.
 
 Example input:
 
@@ -516,9 +516,9 @@ Output fields: `title`, `company`, `location`, `salaryText`, `salaryMin`, `salar
 
 - Actor ID: `v0iddo/handshake-jobs`
 - Store page: https://apify.com/v0iddo/handshake-jobs
-- Price: $0.85 per 1,000 results, nothing per run
+- Price: $0.25 per 1,000 results, nothing per run
 
-Scrape open job postings from joinhandshake.com into structured rows: title, department, employment type, location, workplace type, compensation, published date, description, and application link.
+Handshake jobs scraper for open job postings from joinhandshake.com: title, department, employment type, location, workplace type, compensation, published date, description and application link.
 
 Example input:
 
@@ -539,7 +539,7 @@ Output fields: `jobId`, `title`, `department`, `employmentType`, `workplaceType`
 - Store page: https://apify.com/v0iddo/kariyer-scraper
 - Price: $0.84 per 1,000 results, nothing per run
 
-Scrape job listings from Kariyer.net, the largest job board in Turkey, by city, keyword or listing link.
+Scrape job listings from Kariyer.net, the largest job board in Turkey: title, company, location, work model, link.
 
 Example input:
 
@@ -699,7 +699,7 @@ Output fields: `title`, `companyName`, `category`, `locationCity`, `workMode`, `
 - Store page: https://apify.com/v0iddo/pracuj-pl-salary-benchmark
 - Price: $490.00 per 1,000 results, nothing per run
 
-Get a salary benchmark for any job title from pracuj.pl postings in Poland: gross monthly median, quartiles and range in PLN, share of postings showing pay, listings, direct employers and agencies, top employers, work modes and contract types.
+Pracuj.pl salary benchmark for any job title from postings in Poland: gross monthly median, quartiles and range in PLN, share of postings showing pay, listings, direct employers and agencies, top employers, work modes and contract types.
 
 Example input:
 

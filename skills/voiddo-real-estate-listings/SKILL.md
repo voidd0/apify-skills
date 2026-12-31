@@ -54,7 +54,7 @@ Out of scope (the boundary): Owner phone numbers or agent contact details: never
 
 | User need | Actor ID | Per 1,000 results |
 | --- | --- | --- |
-| Zillow scraper for homes for sale, rentals and recently sold properties from search results: price, address... | `v0iddo/zillow-scraper` | $1.50 |
+| Zillow scraper for homes for sale, rentals and recently sold properties: price, address, beds, baths, livin... | `v0iddo/zillow-scraper` | $1.50 |
 | Fotocasa scraper for property listings for sale or to rent across Spain: price, price drop, rooms, bathroom... | `v0iddo/fotocasa-scraper` | $0.77 |
 | Rightmove scraper for UK homes for sale, to rent, new homes and sold house prices. | `v0iddo/rightmove-scraper` | $1.00 |
 

@@ -149,7 +149,7 @@ Output fields: `productId`, `image`, `title`, `priceMin`, `priceMax`, `currency`
 
 - Actor ID: `v0iddo/vinted-scraper`
 - Store page: https://apify.com/v0iddo/vinted-scraper
-- Price: $0.85 per 1,000 results, nothing per run
+- Price: $0.17 per 1,000 results, nothing per run
 
 Vinted scraper for public listings: search words or catalog links, filtered by brand, size, condition, colour, category and price.
 
