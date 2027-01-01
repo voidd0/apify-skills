@@ -97,7 +97,7 @@ Output fields: `title`, `company`, `city`, `source`, `salaryMin`, `salaryMax`, `
 - Store page: https://apify.com/v0iddo/remote-jobs-scraper
 - Price: $1.70 + $0.005/start per 1,000 results
 
-Remote jobs scraper: search 9,000 company career sites (Greenhouse, Lever, Ashby, Workable) and Remote OK, We Work Remotely, Jobicy, Working Nomads, Arbeitnow and Built In at once.
+Remote jobs scraper: search 10,000 company career sites (Greenhouse, Lever, Ashby, Workable) and Remote OK, We Work Remotely, Jobicy, Working Nomads, Arbeitnow and Built In at once.
 
 Example input:
 
@@ -137,28 +137,6 @@ Example input:
 
 Output fields: `company`, `companyName`, `jobId`, `internalJobId`, `title`, `location`, `departments`, `offices`, `language`, `requisitionId`, `firstPublished`, `updatedAt`
 
-## Lever Jobs API and Scraper: Job Postings by Company
-
-- Actor ID: `v0iddo/lever-public-jobs`
-- Store page: https://apify.com/v0iddo/lever-public-jobs
-- Price: $0.20 per 1,000 results, nothing per run
-
-Lever jobs API and scraper.
-
-Example input:
-
-```json
-{
-  "companies": [
-    "spotify",
-    "palantir"
-  ],
-  "maxJobsPerCompany": 20
-}
-```
-
-Output fields: `company`, `jobId`, `title`, `team`, `department`, `location`, `allLocations`, `country`, `workplaceType`, `commitment`, `createdAtMs`, `createdAt`
-
 ## Greenhouse Jobs Scraper: Lever Jobs, Ashby Jobs, ATS Boards
 
 - Actor ID: `v0iddo/ats-jobs-scraper`
@@ -172,14 +150,20 @@ Example input:
 ```json
 {
   "titleKeywords": [
-    "data engineer"
+    "software engineer"
+  ],
+  "postedWithinDays": 7,
+  "ats": [
+    "greenhouse",
+    "lever",
+    "ashby"
   ],
   "includeDescription": true,
   "maxItems": 50
 }
 ```
 
-Output fields: `ats`, `company`, `title`, `department`, `location`, `remote`, `workplaceType`, `employmentType`, `postedAt`, `salaryMin`, `salaryMax`, `salaryCurrency`, `url`
+Output fields: `ats`, `company`, `title`, `department`, `location`, `remote`, `workplaceType`, `employmentType`, `postedAt`, `salaryMin`, `salaryMax`, `salaryCurrency`, `seniority`, `experienceYears`, `visaSponsorship`, `url`
 
 ## Ashby Jobs API and Scraper: Job Postings by Company
 
@@ -202,6 +186,28 @@ Example input:
 ```
 
 Output fields: `company`, `jobId`, `title`, `location`, `employmentType`, `team`, `department`, `applyUrl`, `publishedAt`, `updatedAt`, `isRemote`, `descriptionPlain`
+
+## Lever Jobs API and Scraper: Job Postings by Company
+
+- Actor ID: `v0iddo/lever-public-jobs`
+- Store page: https://apify.com/v0iddo/lever-public-jobs
+- Price: $0.20 per 1,000 results, nothing per run
+
+Lever jobs API and scraper.
+
+Example input:
+
+```json
+{
+  "companies": [
+    "spotify",
+    "palantir"
+  ],
+  "maxJobsPerCompany": 20
+}
+```
+
+Output fields: `company`, `jobId`, `title`, `team`, `department`, `location`, `allLocations`, `country`, `workplaceType`, `commitment`, `createdAtMs`, `createdAt`
 
 ## Instahyre Scraper
 
@@ -442,29 +448,6 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `county`, `salaryText`, `salaryMin`, `salaryMax`, `salaryInterval`, `datePosted`, `site`, `url`
 
-## Pracuj.pl Job Alerts: New Offers to Slack, Telegram, Webhook
-
-- Actor ID: `v0iddo/pracuj-pl-job-alerts`
-- Store page: https://apify.com/v0iddo/pracuj-pl-job-alerts
-- Price: $2.00 per 1,000 results, nothing per run
-
-Watch pracuj.pl searches and get only new, changed or expired job offers, with salary and link, in one alert per run to Slack, Telegram or a webhook.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "księgowa"
-  ],
-  "location": "Warszawa",
-  "includeDetails": true,
-  "maxItems": 20
-}
-```
-
-Output fields: `changeType`, `title`, `company`, `location`, `salaryText`, `workModes`, `changedFields`, `firstSeenAt`, `url`
-
 ## Jobs.ch & Jobup.ch Scraper: Swiss Jobs
 
 - Actor ID: `v0iddo/jobs-ch-scraper`
@@ -488,6 +471,29 @@ Example input:
 ```
 
 Output fields: `title`, `company`, `place`, `canton`, `workload`, `employmentType`, `position`, `postedAt`, `weeklyHours`, `industry`, `site`, `url`
+
+## Pracuj.pl Job Alerts: New Offers to Slack, Telegram, Webhook
+
+- Actor ID: `v0iddo/pracuj-pl-job-alerts`
+- Store page: https://apify.com/v0iddo/pracuj-pl-job-alerts
+- Price: $2.00 per 1,000 results, nothing per run
+
+Watch pracuj.pl searches and get only new, changed or expired job offers, with salary and link, in one alert per run to Slack, Telegram or a webhook.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "księgowa"
+  ],
+  "location": "Warszawa",
+  "includeDetails": true,
+  "maxItems": 20
+}
+```
+
+Output fields: `changeType`, `title`, `company`, `location`, `salaryText`, `workModes`, `changedFields`, `firstSeenAt`, `url`
 
 ## Pracuj Scraper: Pracuj.pl Poland Jobs, Salaries, Contracts
 
@@ -624,30 +630,6 @@ Example input:
 
 Output fields: `title`, `companyName`, `category`, `seniority`, `workMode`, `city`, `skills`, `salaryFrom`, `salaryTo`, `currency`, `salaryInterval`, `salaryType`, `contractType`, `postedAt`, `url`
 
-## Catho Scraper: Brazil Jobs with Salaries
-
-- Actor ID: `v0iddo/catho-jobs-scraper`
-- Store page: https://apify.com/v0iddo/catho-jobs-scraper
-- Price: $0.79 per 1,000 results, nothing per run
-
-Catho jobs scraper for Brazilian job postings on catho.com.br: title, company, city, salary in BRL, benefits, openings and the date posted; on request the full description, contract type, schedule and benefit list.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "analista financeiro"
-  ],
-  "locations": [
-    "sao-paulo-sp"
-  ],
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `location`, `salaryText`, `salaryMin`, `salaryMax`, `benefitsCount`, `vacancies`, `postedDate`, `url`
-
 ## JobServe Scraper: UK Contract Jobs, Day Rates and IR35
 
 - Actor ID: `v0iddo/jobserve-scraper`
@@ -672,13 +654,37 @@ Example input:
 
 Output fields: `title`, `company`, `location`, `rateText`, `rateMin`, `rateMax`, `ratePeriod`, `ir35`, `jobType`, `startDate`, `postedDate`, `url`
 
+## Catho Scraper: Brazil Jobs with Salaries
+
+- Actor ID: `v0iddo/catho-jobs-scraper`
+- Store page: https://apify.com/v0iddo/catho-jobs-scraper
+- Price: $0.79 per 1,000 results, nothing per run
+
+Catho jobs scraper for Brazilian job postings on catho.com.br: title, company, city, salary in BRL, benefits, openings and the date posted; on request the full description, contract type, schedule and benefit list.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "analista financeiro"
+  ],
+  "locations": [
+    "sao-paulo-sp"
+  ],
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `location`, `salaryText`, `salaryMin`, `salaryMax`, `benefitsCount`, `vacancies`, `postedDate`, `url`
+
 ## RocketJobs.pl Scraper: Jobs, Salaries, Locations
 
 - Actor ID: `v0iddo/rocketjobs-pl-scraper`
 - Store page: https://apify.com/v0iddo/rocketjobs-pl-scraper
 - Price: $0.85 per 1,000 results, nothing per run
 
-rocketjobs.pl scraper that collects Polish job offers: title, company, salary range, city, contract type, category, posting date, expiry date, and a direct link to each offer.
+rocketjobs.pl scraper for Polish job offers: title, company, salary range gross or net, cities, contract type, work mode, level, skills, full description, dates and link.
 
 Example input:
 
@@ -691,7 +697,29 @@ Example input:
 }
 ```
 
-Output fields: `title`, `companyName`, `category`, `locationCity`, `workMode`, `contractTypes`, `salaryMin`, `salaryMax`, `publishedAt`, `expiresAt`, `url`
+Output fields: `title`, `companyName`, `locationCity`, `workMode`, `seniority`, `contractTypes`, `salaryMin`, `salaryMax`, `salaryType`, `skills`, `publishedAt`, `url`
+
+## Rozee.pk Scraper: Pakistan Jobs with Salary and Skills
+
+- Actor ID: `v0iddo/rozeepk-jobs-scraper`
+- Store page: https://apify.com/v0iddo/rozeepk-jobs-scraper
+- Price: $1.00 per 1,000 results, nothing per run
+
+Rozee.pk jobs scraper for listings by keyword and optional city.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "developer"
+  ],
+  "city": "",
+  "maxItems": 20
+}
+```
+
+Output fields: `jobId`, `title`, `company`, `city`, `jobType`, `experience`, `salaryMin`, `salaryMax`, `currency`, `skills`, `postedDate`, `applyBy`, `url`
 
 ## Pracuj.pl Salary Benchmark by Job Title and City
 
@@ -716,28 +744,6 @@ Example input:
 ```
 
 Output fields: `jobTitle`, `location`, `listingsOnSite`, `salariesUsed`, `salaryMin`, `salaryMedian`, `salaryMax`, `salarySharePercent`, `directEmployerPercent`, `searchUrl`
-
-## Rozee.pk Scraper: Pakistan Jobs with Salary and Skills
-
-- Actor ID: `v0iddo/rozeepk-jobs-scraper`
-- Store page: https://apify.com/v0iddo/rozeepk-jobs-scraper
-- Price: $1.00 per 1,000 results, nothing per run
-
-Rozee.pk jobs scraper for listings by keyword and optional city.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "developer"
-  ],
-  "city": "",
-  "maxItems": 20
-}
-```
-
-Output fields: `jobId`, `title`, `company`, `city`, `jobType`, `experience`, `salaryMin`, `salaryMax`, `currency`, `skills`, `postedDate`, `applyBy`, `url`
 
 ## Gupy Jobs Scraper: Brazil Job Vacancies
 

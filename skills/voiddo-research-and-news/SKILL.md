@@ -54,7 +54,7 @@ Out of scope (the boundary): Paywalled articles: the Actors read public pages on
 
 | User need | Actor ID | Per 1,000 results |
 | --- | --- | --- |
-| News scraper for articles from any publisher. | `v0iddo/news-scraper` | $2.12 |
+| News scraper for articles from any publisher. | `v0iddo/news-scraper` | $2.00 |
 | Substack scraper for newsletter posts. | `v0iddo/substack-newsletter-posts` | $1.06 |
 | Substack scraper for newsletters, posts and comments: find newsletters by keyword or category with subscrib... | `v0iddo/substack-scraper` | $0.85 |
 | For each query, pull recent works from Crossref's public REST API with a server-side date filter. | `v0iddo/crossref-recent-publications` | $0.20 |

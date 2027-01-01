@@ -58,11 +58,11 @@ Out of scope (the boundary): LinkedIn Jobs or Google Jobs: this skill does not c
 | All jobs scraper: one run over the job boards we read for a country, or over company career sites on Greenh... | `v0iddo/all-jobs-scraper` | $1.00 |
 | India jobs feed: one scraper run over CutShort, Instahyre, Apna.co, Hirist, IIMJobs and Internshala. | `v0iddo/india-jobs-feed` | $1.50 |
 | Poland jobs feed: one scraper run over Pracuj.pl, JustJoin.it, No Fluff Jobs and RocketJobs.pl. | `v0iddo/poland-jobs-feed` | $0.95 + $0.005/start |
-| Remote jobs scraper: search 9,000 company career sites (Greenhouse, Lever, Ashby, Workable) and Remote OK,... | `v0iddo/remote-jobs-scraper` | $1.70 + $0.005/start |
+| Remote jobs scraper: search 10,000 company career sites (Greenhouse, Lever, Ashby, Workable) and Remote OK,... | `v0iddo/remote-jobs-scraper` | $1.70 + $0.005/start |
 | Greenhouse jobs API and scraper. | `v0iddo/greenhouse-public-jobs` | $0.20 |
-| Lever jobs API and scraper. | `v0iddo/lever-public-jobs` | $0.20 |
 | ATS jobs scraper for career site jobs. | `v0iddo/ats-jobs-scraper` | $1.00 |
 | Ashby jobs API and scraper. | `v0iddo/ashby-public-jobs` | $1.70 |
+| Lever jobs API and scraper. | `v0iddo/lever-public-jobs` | $0.20 |
 | Instahyre jobs scraper for India: title, company, skills, locations, experience in years (freshers too), po... | `v0iddo/instahyre-jobs-scraper` | $0.82 |
 | Wellfound jobs scraper for startups (AngelList Talent) by role and location, remote jobs or a search page:... | `v0iddo/wellfound-jobs-scraper` | $0.50 |
 | Workday jobs scraper for any company on Workday (myworkdayjobs.com): give a name or a link, or search 2,600... | `v0iddo/workday-jobs-scraper` | $0.90 |
@@ -73,26 +73,26 @@ Out of scope (the boundary): LinkedIn Jobs or Google Jobs: this skill does not c
 | Reed jobs scraper for UK job postings from reed.co.uk: title, company, agency or employer, place, county, r... | `v0iddo/reed-jobs-scraper` | $0.42 |
 | Freelancer jobs projects scraper for Freelancer.com listings by skill: project title, description, average... | `v0iddo/freelancer-jobs-projects-scraper` | $0.25 |
 | IrishJobs scraper for job postings from IrishJobs.ie and Jobs.ie in Ireland: title, company, town, county,... | `v0iddo/irishjobs-scraper` | $0.50 |
-| Watch pracuj.pl searches and get only new, changed or expired job offers, with salary and link, in one aler... | `v0iddo/pracuj-pl-job-alerts` | $2.00 |
 | Jobs.ch scraper for Swiss job postings from jobs.ch and jobup.ch: title, company, address, canton, workload... | `v0iddo/jobs-ch-scraper` | $0.90 |
+| Watch pracuj.pl searches and get only new, changed or expired job offers, with salary and link, in one aler... | `v0iddo/pracuj-pl-job-alerts` | $2.00 |
 | Pracuj.pl scraper for Poland jobs (praca): title, company, workplaces and address, salary per contract type... | `v0iddo/pracuj-pl-scraper` | $0.95 + $0.004/start |
 | Handshake jobs scraper for open job postings from joinhandshake.com: title, department, employment type, lo... | `v0iddo/handshake-jobs` | $0.25 |
 | Scrape job listings from Kariyer.net, the largest job board in Turkey: title, company, location, work model... | `v0iddo/kariyer-scraper` | $0.84 |
 | iimjobs scraper for India finance, sales, consulting, HR and operations jobs from iimjobs.com: company, loc... | `v0iddo/iimjobs-scraper` | $1.69 |
 | WeWorkRemotely jobs scraper for remote job listings from weworkremotely.com by category or keyword. | `v0iddo/weworkremotely-jobs-scraper` | $0.85 |
 | Scrape IT job offers from No Fluff Jobs (nofluffjobs.com) in Poland: title, company, category, seniority, m... | `v0iddo/nofluffjobs` | $0.54 |
-| Catho jobs scraper for Brazilian job postings on catho.com.br: title, company, city, salary in BRL, benefit... | `v0iddo/catho-jobs-scraper` | $0.79 |
 | JobServe scraper for UK IT, engineering and finance jobs: title, agency or employer, location, day rate or... | `v0iddo/jobserve-scraper` | $1.27 |
-| rocketjobs.pl scraper that collects Polish job offers: title, company, salary range, city, contract type, c... | `v0iddo/rocketjobs-pl-scraper` | $0.85 |
-| Pracuj.pl salary benchmark for any job title from postings in Poland: gross monthly median, quartiles and r... | `v0iddo/pracuj-pl-salary-benchmark` | $490.00 |
+| Catho jobs scraper for Brazilian job postings on catho.com.br: title, company, city, salary in BRL, benefit... | `v0iddo/catho-jobs-scraper` | $0.79 |
+| rocketjobs.pl scraper for Polish job offers: title, company, salary range gross or net, cities, contract ty... | `v0iddo/rocketjobs-pl-scraper` | $0.85 |
 | Rozee.pk jobs scraper for listings by keyword and optional city. | `v0iddo/rozeepk-jobs-scraper` | $1.00 |
+| Pracuj.pl salary benchmark for any job title from postings in Poland: gross monthly median, quartiles and r... | `v0iddo/pracuj-pl-salary-benchmark` | $490.00 |
 | Gupy scraper for Brazil jobs (vagas) on the hiring system of most large employers there: title, company, ci... | `v0iddo/gupy-scraper` | $0.50 |
 | Computrabajo salary benchmark for any job title from postings in 18 Latin American countries: monthly media... | `v0iddo/computrabajo-salary-benchmark` | $490.00 |
 | Mercor jobs scraper for the open listings of work.mercor.com: title, field, commitment, hourly rate from an... | `v0iddo/mercor-jobs-scraper` | $1.00 |
 
 ## Other ways to call them
 
-- Apify MCP server, only these Actors as tools: `https://mcp.apify.com/?actors=v0iddo/linkedin-jobs-scraper,v0iddo/all-jobs-scraper,v0iddo/india-jobs-feed,v0iddo/poland-jobs-feed,v0iddo/remote-jobs-scraper,v0iddo/greenhouse-public-jobs,v0iddo/lever-public-jobs,v0iddo/ats-jobs-scraper,v0iddo/ashby-public-jobs,v0iddo/instahyre-jobs-scraper`
+- Apify MCP server, only these Actors as tools: `https://mcp.apify.com/?actors=v0iddo/linkedin-jobs-scraper,v0iddo/all-jobs-scraper,v0iddo/india-jobs-feed,v0iddo/poland-jobs-feed,v0iddo/remote-jobs-scraper,v0iddo/greenhouse-public-jobs,v0iddo/ats-jobs-scraper,v0iddo/ashby-public-jobs,v0iddo/lever-public-jobs,v0iddo/instahyre-jobs-scraper`
 - One HTTP request, any language (returns the JSON rows):
 
       curl -X POST "https://api.apify.com/v2/acts/v0iddo~linkedin-jobs-scraper/run-sync-get-dataset-items" \

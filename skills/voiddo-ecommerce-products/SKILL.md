@@ -55,7 +55,7 @@ Out of scope (the boundary): Placing orders or logging in to a seller account: o
 | User need | Actor ID | Per 1,000 results |
 | --- | --- | --- |
 | Scrape product pages of Amazon.com and 4 more Amazon stores (Brazil, Australia, Japan, Singapore) from ASIN... | `v0iddo/amazon-product-scraper` | $4.99 + $0.003/start |
-| TikTok Shop product scraper for product pages in the United States from product links or IDs: title, price,... | `v0iddo/tiktok-shop-product-scraper` | $2.55 |
+| TikTok Shop product scraper for product pages in the United States from product links or IDs: title, price,... | `v0iddo/tiktok-shop-product-scraper` | $2.18 |
 | AliExpress scraper for search results as product rows: product ID, title, sale price, discount, original pr... | `v0iddo/aliexpress-scraper` | $1.50 |
 | Alibaba supplier shortlist for each product you name: Alibaba.com suppliers ranked and scored on price agai... | `v0iddo/alibaba-supplier-shortlist` | $490.00 |
 | Amazon bestsellers scraper for Amazon.com Best Sellers and New Releases lists by category link: rank, ASIN,... | `v0iddo/amazon-bestsellers-scraper` | $1.00 |
