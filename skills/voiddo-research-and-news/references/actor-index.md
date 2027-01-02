@@ -6,7 +6,7 @@ Every Actor below is public on the Apify Store. The example input is the one on 
 
 - Actor ID: `v0iddo/news-scraper`
 - Store page: https://apify.com/v0iddo/news-scraper
-- Price: $2.00 per 1,000 results, nothing per run
+- Price: $1.70 per 1,000 results, nothing per run
 
 News scraper for articles from any publisher.
 

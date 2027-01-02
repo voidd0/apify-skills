@@ -37,13 +37,13 @@ Out of scope (the boundary): Buying tickets: out of scope.
    output fields and price are in [references/actor-index.md](references/actor-index.md).
 2. Fetch the live input schema and build the input from the example, changing only what the user asked for:
 
-       apify actors info "v0iddo/eventbrite-events-search" --input --json --user-agent voiddo-skills/voiddo-events 2>/dev/null
+       apify actors info "v0iddo/eventbrite-scraper" --input --json --user-agent voiddo-skills/voiddo-events 2>/dev/null
 
 3. Size the run before it starts: cost is about rows x price per 1,000 / 1,000. Set the row cap
    (`maxItems` on most of these Actors) and tell the user the estimate when it is over $1.
 4. Run the Actor and read the rows:
 
-       apify actors call "v0iddo/eventbrite-events-search" -i '{"queries": ["tech-conference", "design-workshop", "startup-pitch"], "maxEventsPerQuery": 20}' --json --user-agent voiddo-skills/voiddo-events 2>/dev/null
+       apify actors call "v0iddo/eventbrite-scraper" -i '{"locations": ["ny--new-york"], "maxItems": 20}' --json --user-agent voiddo-skills/voiddo-events 2>/dev/null
 
 5. Check before you deliver: the row count, empty columns, and rows whose fields say an item failed (several
    Actors return one row per input that could not be read, with the reason). Report what was asked, what came back
@@ -53,16 +53,16 @@ Out of scope (the boundary): Buying tickets: out of scope.
 
 | User need | Actor ID | Per 1,000 results |
 | --- | --- | --- |
-| Search Eventbrite events by keyword and location. | `v0iddo/eventbrite-events-search` | $0.30 |
 | Eventbrite scraper for public events in any city or online: name, start and end, venue and city, online fla... | `v0iddo/eventbrite-scraper` | $0.99 |
+| Search Eventbrite events by keyword and location. | `v0iddo/eventbrite-events-search` | $0.30 |
 
 ## Other ways to call them
 
-- Apify MCP server, only these Actors as tools: `https://mcp.apify.com/?actors=v0iddo/eventbrite-events-search,v0iddo/eventbrite-scraper`
+- Apify MCP server, only these Actors as tools: `https://mcp.apify.com/?actors=v0iddo/eventbrite-scraper,v0iddo/eventbrite-events-search`
 - One HTTP request, any language (returns the JSON rows):
 
-      curl -X POST "https://api.apify.com/v2/acts/v0iddo~eventbrite-events-search/run-sync-get-dataset-items" \
-        -H "Authorization: Bearer $APIFY_TOKEN" -H 'Content-Type: application/json' -d '{"queries": ["tech-conference", "design-workshop", "startup-pitch"], "maxEventsPerQuery": 20}'
+      curl -X POST "https://api.apify.com/v2/acts/v0iddo~eventbrite-scraper/run-sync-get-dataset-items" \
+        -H "Authorization: Bearer $APIFY_TOKEN" -H 'Content-Type: application/json' -d '{"locations": ["ny--new-york"], "maxItems": 20}'
 
 ## Troubleshooting
 

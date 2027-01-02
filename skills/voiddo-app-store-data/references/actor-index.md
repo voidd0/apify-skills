@@ -6,7 +6,7 @@ Every Actor below is public on the Apify Store. The example input is the one on 
 
 - Actor ID: `v0iddo/app-store-reviews-tracker`
 - Store page: https://apify.com/v0iddo/app-store-reviews-tracker
-- Price: $0.09 per 1,000 results, nothing per run
+- Price: $0.08 per 1,000 results, nothing per run
 
 Scrape Apple App Store reviews and ratings for any iOS app, storefront by storefront.
 
@@ -94,6 +94,27 @@ Example input:
 
 Output fields: `rank`, `trackName`, `artistName`, `price`, `currency`, `rating`, `ratingCount`, `chart`, `country`, `appUrl`, `chartUpdatedAt`, `snapshotAt`
 
+## Android App Metadata Scraper: Google Play Details, Ratings
+
+- Actor ID: `v0iddo/google-play-app-metadata`
+- Store page: https://apify.com/v0iddo/google-play-app-metadata
+- Price: $0.50 per 1,000 results, nothing per run
+
+Snapshot Android app metadata from Google Play for any package name, in any country.
+
+Example input:
+
+```json
+{
+  "packageNames": [
+    "com.instagram.android",
+    "com.openai.chatgpt"
+  ]
+}
+```
+
+Output fields: `snapshotAt`, `packageName`, `country`, `language`, `name`, `description`, `applicationCategory`, `operatingSystem`, `contentRating`, `developerName`, `developerUrl`, `imageUrl`
+
 ## iOS App Scraper: App Store Details, Developer Apps, Charts
 
 - Actor ID: `v0iddo/app-store-app-metadata`
@@ -120,27 +141,6 @@ Example input:
 ```
 
 Output fields: `type`, `country`, `appId`, `trackName`, `appName`, `rank`, `price`, `averageUserRating`, `userRatingCount`, `rating`, `ratingCount`, `title`
-
-## Android App Metadata Scraper: Google Play Details, Ratings
-
-- Actor ID: `v0iddo/google-play-app-metadata`
-- Store page: https://apify.com/v0iddo/google-play-app-metadata
-- Price: $0.50 per 1,000 results, nothing per run
-
-Snapshot Android app metadata from Google Play for any package name, in any country.
-
-Example input:
-
-```json
-{
-  "packageNames": [
-    "com.instagram.android",
-    "com.openai.chatgpt"
-  ]
-}
-```
-
-Output fields: `snapshotAt`, `packageName`, `country`, `language`, `name`, `description`, `applicationCategory`, `operatingSystem`, `contentRating`, `developerName`, `developerUrl`, `imageUrl`
 
 ## Chrome Web Store Scraper: Extension Details and Ratings
 

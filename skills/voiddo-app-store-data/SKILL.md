@@ -54,12 +54,12 @@ Out of scope (the boundary): Downloading app binaries: out of scope.
 
 | User need | Actor ID | Per 1,000 results |
 | --- | --- | --- |
-| Scrape Apple App Store reviews and ratings for any iOS app, storefront by storefront. | `v0iddo/app-store-reviews-tracker` | $0.09 |
+| Scrape Apple App Store reviews and ratings for any iOS app, storefront by storefront. | `v0iddo/app-store-reviews-tracker` | $0.08 |
 | Google Play scraper for app details by package name, link, search word or developer: rating, star counts, e... | `v0iddo/google-play-scraper` | $0.50 |
 | Pull every app under an Apple App Store developer identifier (artistId). | `v0iddo/itunes-developer-portfolio` | $2.38 |
 | Pull the Apple App Store top charts of paid apps and apps at no cost for any storefront country, up to 100... | `v0iddo/app-store-top-charts` | $0.10 |
-| iOS app scraper for the Apple App Store: app details, all apps of a developer, similar apps, search results... | `v0iddo/app-store-app-metadata` | $0.41 |
 | Snapshot Android app metadata from Google Play for any package name, in any country. | `v0iddo/google-play-app-metadata` | $0.50 |
+| iOS app scraper for the Apple App Store: app details, all apps of a developer, similar apps, search results... | `v0iddo/app-store-app-metadata` | $0.41 |
 | Snapshot Chrome Web Store extension metadata via the public listing page. | `v0iddo/chrome-webstore-extensions` | $0.50 |
 | Scrape Steam player reviews by App ID. | `v0iddo/steam-game-reviews` | $1.00 |
 | Fetches extension metadata (downloads, version, publisher, repo, license, tags, timestamps) from the Open V... | `v0iddo/vscode-marketplace-extensions` | $1.00 |
@@ -67,7 +67,7 @@ Out of scope (the boundary): Downloading app binaries: out of scope.
 
 ## Other ways to call them
 
-- Apify MCP server, only these Actors as tools: `https://mcp.apify.com/?actors=v0iddo/app-store-reviews-tracker,v0iddo/google-play-scraper,v0iddo/itunes-developer-portfolio,v0iddo/app-store-top-charts,v0iddo/app-store-app-metadata,v0iddo/google-play-app-metadata,v0iddo/chrome-webstore-extensions,v0iddo/steam-game-reviews,v0iddo/vscode-marketplace-extensions,v0iddo/jetbrains-marketplace-plugins`
+- Apify MCP server, only these Actors as tools: `https://mcp.apify.com/?actors=v0iddo/app-store-reviews-tracker,v0iddo/google-play-scraper,v0iddo/itunes-developer-portfolio,v0iddo/app-store-top-charts,v0iddo/google-play-app-metadata,v0iddo/app-store-app-metadata,v0iddo/chrome-webstore-extensions,v0iddo/steam-game-reviews,v0iddo/vscode-marketplace-extensions,v0iddo/jetbrains-marketplace-plugins`
 - One HTTP request, any language (returns the JSON rows):
 
       curl -X POST "https://api.apify.com/v2/acts/v0iddo~app-store-reviews-tracker/run-sync-get-dataset-items" \

@@ -34,7 +34,7 @@ Output fields: `asin`, `title`, `brand`, `price`, `listPrice`, `discountPercent`
 - Store page: https://apify.com/v0iddo/tiktok-shop-product-scraper
 - Price: $2.18 per 1,000 results, nothing per run
 
-TikTok Shop product scraper for product pages in the United States from product links or IDs: title, price, original price, discount, units sold, rating, review count, stock, variants, images, category, shipping and shop details.
+TikTok Shop product scraper for product pages in the United States: title, price, discount, units sold, rating, stock, variants, shop.
 
 Example input:
 
@@ -148,7 +148,7 @@ Output fields: `productId`, `image`, `title`, `priceMin`, `priceMax`, `currency`
 
 - Actor ID: `v0iddo/vinted-scraper`
 - Store page: https://apify.com/v0iddo/vinted-scraper
-- Price: $0.17 per 1,000 results, nothing per run
+- Price: $0.15 per 1,000 results, nothing per run
 
 Vinted scraper for public listings: search words or catalog links, filtered by brand, size, condition, colour, category and price.
 

@@ -55,7 +55,7 @@ Out of scope (the boundary): LinkedIn Jobs or Google Jobs: this skill does not c
 | User need | Actor ID | Per 1,000 results |
 | --- | --- | --- |
 | LinkedIn jobs scraper for the public job search, no login: title, company, place, date posted, salary as sh... | `v0iddo/linkedin-jobs-scraper` | $0.31 |
-| All jobs scraper: one run over the job boards we read for a country, or over company career sites on Greenh... | `v0iddo/all-jobs-scraper` | $1.00 |
+| All jobs scraper: search a country's job boards and company career sites (Greenhouse, Lever, Ashby, Workabl... | `v0iddo/all-jobs-scraper` | $1.00 |
 | India jobs feed: one scraper run over CutShort, Instahyre, Apna.co, Hirist, IIMJobs and Internshala. | `v0iddo/india-jobs-feed` | $1.50 |
 | Poland jobs feed: one scraper run over Pracuj.pl, JustJoin.it, No Fluff Jobs and RocketJobs.pl. | `v0iddo/poland-jobs-feed` | $0.95 + $0.005/start |
 | Remote jobs scraper: search 10,000 company career sites (Greenhouse, Lever, Ashby, Workable) and Remote OK,... | `v0iddo/remote-jobs-scraper` | $1.70 + $0.005/start |
@@ -72,11 +72,11 @@ Out of scope (the boundary): LinkedIn Jobs or Google Jobs: this skill does not c
 | Computrabajo scraper for jobs (empleos) in 18 Latin American countries: title, company with rating, city, r... | `v0iddo/computrabajo-scraper` | $1.39 + $0.000/start |
 | Reed jobs scraper for UK job postings from reed.co.uk: title, company, agency or employer, place, county, r... | `v0iddo/reed-jobs-scraper` | $0.42 |
 | Freelancer jobs projects scraper for Freelancer.com listings by skill: project title, description, average... | `v0iddo/freelancer-jobs-projects-scraper` | $0.25 |
-| IrishJobs scraper for job postings from IrishJobs.ie and Jobs.ie in Ireland: title, company, town, county,... | `v0iddo/irishjobs-scraper` | $0.50 |
 | Jobs.ch scraper for Swiss job postings from jobs.ch and jobup.ch: title, company, address, canton, workload... | `v0iddo/jobs-ch-scraper` | $0.90 |
 | Watch pracuj.pl searches and get only new, changed or expired job offers, with salary and link, in one aler... | `v0iddo/pracuj-pl-job-alerts` | $2.00 |
+| IrishJobs scraper for job postings from IrishJobs.ie and Jobs.ie in Ireland: title, company, town, county,... | `v0iddo/irishjobs-scraper` | $0.50 |
 | Pracuj.pl scraper for Poland jobs (praca): title, company, workplaces and address, salary per contract type... | `v0iddo/pracuj-pl-scraper` | $0.95 + $0.004/start |
-| Handshake jobs scraper for open job postings from joinhandshake.com: title, department, employment type, lo... | `v0iddo/handshake-jobs` | $0.25 |
+| Handshake jobs scraper for open job postings from joinhandshake.com: title, department, employment type, lo... | `v0iddo/handshake-jobs` | $0.13 |
 | Scrape job listings from Kariyer.net, the largest job board in Turkey: title, company, location, work model... | `v0iddo/kariyer-scraper` | $0.84 |
 | iimjobs scraper for India finance, sales, consulting, HR and operations jobs from iimjobs.com: company, loc... | `v0iddo/iimjobs-scraper` | $1.69 |
 | WeWorkRemotely jobs scraper for remote job listings from weworkremotely.com by category or keyword. | `v0iddo/weworkremotely-jobs-scraper` | $0.85 |

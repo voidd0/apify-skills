@@ -2,6 +2,27 @@
 
 Every Actor below is public on the Apify Store. The example input is the one on its Store page, run every day by Apify's own test; output fields are the Actor's overview columns.
 
+## Eventbrite Scraper
+
+- Actor ID: `v0iddo/eventbrite-scraper`
+- Store page: https://apify.com/v0iddo/eventbrite-scraper
+- Price: $0.99 per 1,000 results, nothing per run
+
+Eventbrite scraper for public events in any city or online: name, start and end, venue and city, online flag, ticket prices, organizer name, link and image.
+
+Example input:
+
+```json
+{
+  "locations": [
+    "ny--new-york"
+  ],
+  "maxItems": 20
+}
+```
+
+Output fields: `name`, `start`, `end`, `venueName`, `city`, `isOnline`, `isFree`, `priceMin`, `organizerName`, `url`, `image`
+
 ## Eventbrite Scraper: Events by Query and Location
 
 - Actor ID: `v0iddo/eventbrite-events-search`
@@ -24,24 +45,3 @@ Example input:
 ```
 
 Output fields: `query`, `title`, `startDate`, `endDate`, `isOnline`, `venueName`, `city`, `url`, `id`
-
-## Eventbrite Scraper
-
-- Actor ID: `v0iddo/eventbrite-scraper`
-- Store page: https://apify.com/v0iddo/eventbrite-scraper
-- Price: $0.99 per 1,000 results, nothing per run
-
-Eventbrite scraper for public events in any city or online: name, start and end, venue and city, online flag, ticket prices, organizer name, link and image.
-
-Example input:
-
-```json
-{
-  "locations": [
-    "ny--new-york"
-  ],
-  "maxItems": 20
-}
-```
-
-Output fields: `name`, `start`, `end`, `venueName`, `city`, `isOnline`, `isFree`, `priceMin`, `organizerName`, `url`, `image`

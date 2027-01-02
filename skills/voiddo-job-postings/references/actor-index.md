@@ -33,7 +33,7 @@ Output fields: `title`, `company`, `location`, `datePosted`, `salaryText`, `insi
 - Store page: https://apify.com/v0iddo/all-jobs-scraper
 - Price: $1.00 per 1,000 results, nothing per run
 
-All jobs scraper: one run over the job boards we read for a country, or over company career sites on Greenhouse, Lever, Ashby and Workday.
+All jobs scraper: search a country's job boards and company career sites (Greenhouse, Lever, Ashby, Workable) in one run.
 
 Example input:
 
@@ -424,30 +424,6 @@ Example input:
 
 Output fields: `title`, `description`, `avgBid`, `hourly`, `currency`, `bidCount`, `skills`, `paymentVerified`, `daysLeft`, `url`
 
-## IrishJobs Scraper: IrishJobs.ie and Jobs.ie, Ireland Jobs
-
-- Actor ID: `v0iddo/irishjobs-scraper`
-- Store page: https://apify.com/v0iddo/irishjobs-scraper
-- Price: $0.50 per 1,000 results, nothing per run
-
-IrishJobs scraper for job postings from IrishJobs.ie and Jobs.ie in Ireland: title, company, town, county, salary in EUR with min, max and period, date posted, closing date and snippet; with details, contract, work mode, province, map point and full text.
-
-Example input:
-
-```json
-{
-  "keywords": [
-    "accountant"
-  ],
-  "location": "Dublin",
-  "site": "irishjobs.ie",
-  "includeDetails": false,
-  "maxItems": 20
-}
-```
-
-Output fields: `title`, `company`, `location`, `county`, `salaryText`, `salaryMin`, `salaryMax`, `salaryInterval`, `datePosted`, `site`, `url`
-
 ## Jobs.ch & Jobup.ch Scraper: Swiss Jobs
 
 - Actor ID: `v0iddo/jobs-ch-scraper`
@@ -495,6 +471,30 @@ Example input:
 
 Output fields: `changeType`, `title`, `company`, `location`, `salaryText`, `workModes`, `changedFields`, `firstSeenAt`, `url`
 
+## IrishJobs Scraper: IrishJobs.ie and Jobs.ie, Ireland Jobs
+
+- Actor ID: `v0iddo/irishjobs-scraper`
+- Store page: https://apify.com/v0iddo/irishjobs-scraper
+- Price: $0.50 per 1,000 results, nothing per run
+
+IrishJobs scraper for job postings from IrishJobs.ie and Jobs.ie in Ireland: title, company, town, county, salary in EUR with min, max and period, date posted, closing date and snippet; with details, contract, work mode, province, map point and full text.
+
+Example input:
+
+```json
+{
+  "keywords": [
+    "accountant"
+  ],
+  "location": "Dublin",
+  "site": "irishjobs.ie",
+  "includeDetails": false,
+  "maxItems": 20
+}
+```
+
+Output fields: `title`, `company`, `location`, `county`, `salaryText`, `salaryMin`, `salaryMax`, `salaryInterval`, `datePosted`, `site`, `url`
+
 ## Pracuj Scraper: Pracuj.pl Poland Jobs, Salaries, Contracts
 
 - Actor ID: `v0iddo/pracuj-pl-scraper`
@@ -522,7 +522,7 @@ Output fields: `title`, `company`, `location`, `salaryText`, `salaryMin`, `salar
 
 - Actor ID: `v0iddo/handshake-jobs`
 - Store page: https://apify.com/v0iddo/handshake-jobs
-- Price: $0.25 per 1,000 results, nothing per run
+- Price: $0.13 per 1,000 results, nothing per run
 
 Handshake jobs scraper for open job postings from joinhandshake.com: title, department, employment type, location, workplace type, compensation, published date, description and application link.
 

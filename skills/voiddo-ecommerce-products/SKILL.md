@@ -55,12 +55,12 @@ Out of scope (the boundary): Placing orders or logging in to a seller account: o
 | User need | Actor ID | Per 1,000 results |
 | --- | --- | --- |
 | Scrape product pages of Amazon.com and 4 more Amazon stores (Brazil, Australia, Japan, Singapore) from ASIN... | `v0iddo/amazon-product-scraper` | $4.99 + $0.003/start |
-| TikTok Shop product scraper for product pages in the United States from product links or IDs: title, price,... | `v0iddo/tiktok-shop-product-scraper` | $2.18 |
+| TikTok Shop product scraper for product pages in the United States: title, price, discount, units sold, rat... | `v0iddo/tiktok-shop-product-scraper` | $2.18 |
 | AliExpress scraper for search results as product rows: product ID, title, sale price, discount, original pr... | `v0iddo/aliexpress-scraper` | $1.50 |
 | Alibaba supplier shortlist for each product you name: Alibaba.com suppliers ranked and scored on price agai... | `v0iddo/alibaba-supplier-shortlist` | $490.00 |
 | Amazon bestsellers scraper for Amazon.com Best Sellers and New Releases lists by category link: rank, ASIN,... | `v0iddo/amazon-bestsellers-scraper` | $1.00 |
 | Alibaba scraper for Alibaba.com product offers by keyword: price tiers, minimum order, units sold, rating,... | `v0iddo/alibaba-scraper` | $0.75 |
-| Vinted scraper for public listings: search words or catalog links, filtered by brand, size, condition, colo... | `v0iddo/vinted-scraper` | $0.17 |
+| Vinted scraper for public listings: search words or catalog links, filtered by brand, size, condition, colo... | `v0iddo/vinted-scraper` | $0.15 |
 | Scrape products from any Shopify store: prices, compare-at price and discount, stock per variant, SKU, barc... | `v0iddo/shopify-store-intelligence` | $0.50 |
 
 ## Other ways to call them
